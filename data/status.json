@@ -1110,10 +1110,10 @@
   "tried_at": "2026-12-08T06:47:46Z"
  },
  "yoy:eye of horus slot": {
-  "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
-  "ok_at": "2026-12-07T03:36:50Z",
+  "error": null,
+  "ok_at": "2026-12-08T14:11:33Z",
   "source": "google",
-  "tried_at": "2026-12-08T10:50:42Z"
+  "tried_at": "2026-12-08T14:10:04Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1299,7 +1299,7 @@
   "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
   "ok_at": "2026-12-05T14:01:04Z",
   "source": "google",
-  "tried_at": "2026-12-08T10:53:16Z"
+  "tried_at": "2026-12-08T14:11:45Z"
  },
  "yoy:online slots": {
   "error": null,
