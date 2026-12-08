@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UKI Gaming Search Demand</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="data/trends.js"></script>
+<script src="data/drivers.js"></script>
+<script id="live-boot">
+/* If this browser has already fetched newer data with "Get latest data", use it instead of the data built into the file */
+(function(){ try{ var c=null; try{ c=localStorage.getItem('ukgd-live-v1'); }catch(e){} if(!c){ try{ c=sessionStorage.getItem('ukgd-live-v1'); }catch(e){} } if(!c) return; var L=JSON.parse(c); var cur=(window.TRENDS||{}).pulled||'';
+  if(L && L.trends && L.trends.pulled && L.trends.pulled>cur){ window.TRENDS=L.trends; window.DRIVERS=L.drivers||window.DRIVERS; window.LIVE=true; } }catch(e){} })();
+</script>
+<style>
+:root{
+  color-scheme: light;
+  --page:#f3f5f8; --surface:#ffffff; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --grid:#e9e8e3; --axis:#c3c2b7; --ring:rgba(11,11,11,0.09);
+  --nav1:#0b1f3a; --nav2:#123f73; --navink:#dfe7f2; --navmuted:#8ea3bf;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#6250d6; --s8:#e34948;
+  --comp:#c3c2b7; --up:#006300; --upbg:#e4f3e4; --down:#b42323; --downbg:#fbe5e5; --flat:#52514e; --flatbg:#efeeea;
+  --band:rgba(42,120,214,0.08); --band2:rgba(235,104,52,0.09); --warnbg:#fff4d6; --warnline:#f1c75b;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--page);color:var(--ink);font:13.5px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;align-items:flex-start;min-height:100vh}
+aside{width:228px;flex:none;background:linear-gradient(180deg,var(--nav1),var(--nav2));color:var(--navink);display:flex;flex-direction:column;position:sticky;top:0;height:100vh;overflow:auto}
+.brand{padding:18px 18px 14px;border-bottom:1px solid rgba(255,255,255,.08)}
+.brand b{display:block;font-size:14.5px;color:#fff}
+.brand span{font-size:11.5px;color:var(--navmuted)}
+.navsec{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--navmuted);padding:16px 18px 6px}
+aside a{display:flex;gap:10px;align-items:baseline;color:var(--navink);text-decoration:none;padding:7px 18px;font-size:13px;border-left:3px solid transparent}
+aside a i{font-style:normal;font-size:10.5px;color:var(--navmuted);width:16px}
+aside a:hover{background:rgba(255,255,255,.06)}
+aside a.on{background:rgba(255,255,255,.10);border-left-color:#7fb2f0;color:#fff;font-weight:600}
+.navfoot{margin-top:auto;padding:14px 18px;font-size:11px;color:var(--navmuted);border-top:1px solid rgba(255,255,255,.08)}
+.navfoot a{display:inline;padding:0;border:0;color:#b8cbe4;font-size:11px}
+.main{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{background:var(--surface);border-bottom:1px solid var(--ring);padding:12px 26px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:4}
+.topbar h1{font-size:14px;margin:0;font-weight:650}
+.topbar .st{margin-left:auto;font-size:12px;color:var(--ink2)}
+.page{display:none;padding:22px 26px 60px;max-width:1360px}
+.page.on{display:block}
+.eyebrow{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+h2{font-size:20px;margin:0 0 4px;font-weight:650;letter-spacing:-.01em}
+h3{font-size:13.5px;margin:0 0 2px;font-weight:620}
+.lede{color:var(--ink2);margin:0 0 16px;max-width:860px}
+.note{font-size:12px;color:var(--ink2);margin:0 0 10px}
+.muted{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:14px 16px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.g2e{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:14px}
+.tiles.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tiles.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tiles.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+tr.catrow td{background:var(--surface-2,rgba(127,127,127,.06))}
+.pager{display:flex;gap:6px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:10px;font-size:12px}
+.pager span{margin-right:auto}
+.pager button{font:inherit;font-size:12px;min-width:30px;border:1px solid var(--axis);background:var(--surface);color:var(--ink2);border-radius:6px;padding:3px 9px;cursor:pointer}
+.pager button[aria-pressed="true"]{background:var(--nav1);border-color:var(--nav1);color:#fff;font-weight:600}
+.pager button:disabled{opacity:.4;cursor:default}
+.pngoverlay{position:fixed;inset:0;background:rgba(11,11,11,.55);z-index:50;display:flex;align-items:center;justify-content:center;padding:24px}
+.pngoverlay div{background:var(--surface);border-radius:10px;padding:14px;max-width:min(1100px,96vw);max-height:92vh;overflow:auto;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.pngoverlay img{max-width:100%;display:block;margin-top:8px;border:1px solid var(--ring)}
+.tile .lab{font-size:12px;color:var(--ink2);font-weight:600}
+.tile .big{font-size:30px;font-weight:680;letter-spacing:-.02em;margin:4px 0 2px}
+.tile .sub{font-size:12px;color:var(--ink2)}
+.tile .rows{margin-top:6px;font-size:12.5px}
+.tile .rows div{display:flex;justify-content:space-between;padding:2px 0}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip.up{background:var(--upbg)} .chip.down{background:var(--downbg)} .chip.flat{background:var(--flatbg)}
+.sig{font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid var(--axis);color:var(--ink2);white-space:nowrap}
+.sig.above{border-color:#9bd39b;color:var(--up);background:var(--upbg)}
+.sig.below{border-color:#efb1b1;color:var(--down);background:var(--downbg)}
+.pill{display:inline-block;font-size:11px;padding:0 7px;border-radius:999px;border:1px solid var(--axis);color:var(--ink2);margin-left:4px;vertical-align:1px}
+.warn{background:var(--warnbg);border:1px solid var(--warnline);border-radius:8px;padding:7px 12px;font-size:12px;color:#5c4400;margin:0 0 14px}
+ul.bul{margin:0;padding-left:18px} ul.bul li{margin:5px 0}
+.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin:0 0 14px}
+.ctl label{display:block;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+select{font:inherit;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:7px;padding:5px 8px;max-width:340px}
+.seg{display:inline-flex;border:1px solid var(--axis);border-radius:7px;overflow:hidden}
+.seg button{font:inherit;font-size:12.5px;border:0;background:var(--surface);color:var(--ink2);padding:5px 10px;cursor:pointer;border-right:1px solid var(--axis)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:#e6eefb;color:#174a8b;font-weight:600}
+button.btn{font:inherit;font-size:12.5px;border:1px solid var(--axis);background:var(--surface);border-radius:7px;padding:5px 11px;cursor:pointer;color:var(--ink)}
+button.btn.dark{background:#0b1f3a;color:#fff;border-color:#0b1f3a}
+.chartbox{position:relative;height:300px}
+.chartbox.tall{height:360px} .chartbox.short{height:230px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--grid);vertical-align:middle}
+th{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.ours td:first-child{font-weight:650}
+tr.grp td{background:#f7f8fa;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink2);margin-top:6px}
+.evlist{list-style:none;margin:0;padding:0}
+.evlist li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--grid);font-size:12.5px}
+.evlist .d{min-width:112px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.evlist .n{flex:1}
+.evlist.m li{padding:4px 0}
+.evlist.m .d{min-width:74px}
+.evlist.m .muted{font-size:11px;white-space:nowrap}
+.evlist li > b:last-child{min-width:40px;text-align:right;flex-shrink:0}
+.evlist .n{min-width:0}
+.empty{padding:28px;text-align:center;color:var(--down)}
+pre.flash{white-space:pre-wrap;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#f7f8fa;border:1px solid var(--grid);border-radius:8px;padding:12px;margin:0}
+.secgap{margin-top:14px}
+.vtabs{display:inline-flex;background:#e9edf3;border-radius:9px;padding:3px;gap:2px}
+.vtabs button{font:inherit;font-size:13px;font-weight:600;border:0;background:transparent;color:var(--ink2);padding:6px 16px;border-radius:7px;cursor:pointer}
+.vtabs button[aria-pressed="true"]{background:#0b1f3a;color:#fff}
+input[type=date],input[type=url],input[type=text]{font:inherit;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:7px;padding:5px 8px}
+.pngbar{display:flex;justify-content:flex-end;margin:-4px 0 4px}
+.pngbar button{font:inherit;font-size:11.5px;border:1px solid var(--axis);background:var(--surface);color:var(--ink2);border-radius:6px;padding:2px 9px;cursor:pointer}
+.pngbar button:hover{color:var(--ink);border-color:var(--ink2)}
+.drop{display:block;border:2px dashed var(--axis);border-radius:10px;padding:18px;text-align:center;color:var(--ink2);background:#fafbfc;cursor:pointer}
+.drop.over{border-color:#2a78d6;background:#eef4fd}
+.ds{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--grid);font-size:12.5px}
+.ds .src{font-size:11px;color:var(--muted)}
+@media (max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.g2,.g2e{grid-template-columns:1fr}}
+
+i.info{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;border:1px solid var(--axis);color:var(--muted);font:italic 600 10px/1 Georgia,serif;margin-left:6px;cursor:help;position:relative;vertical-align:1px;text-transform:none;letter-spacing:0}
+i.info:hover,i.info:focus{color:#fff;background:#174a8b;border-color:#174a8b;outline:none}
+i.info:hover::after,i.info:focus::after{content:attr(data-tip);position:absolute;left:-10px;top:21px;width:300px;max-width:70vw;background:#0b1f3a;color:#fff;font:400 12px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;padding:9px 11px;border-radius:8px;z-index:30;box-shadow:0 6px 18px rgba(0,0,0,.18);white-space:normal}
+.tiles .card:nth-child(4) i.info:hover::after,.tiles .card:nth-child(4) i.info:focus::after,.g2 > .card:last-child i.info:hover::after,.g2e > .card:last-child i.info:hover::after{left:auto;right:-10px}
+.pill.warnp{border-color:var(--warnline);background:var(--warnbg)}
+.pngbar{gap:6px}
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand"><b id="brandTitle">UKI Gaming Search Demand</b><span id="brandSub">Casino · Slots · Bingo · Poker · Lottery · Google Trends · United Kingdom</span></div>
+  <div class="navsec">Demand</div>
+  <a data-k="overview" href="#overview"><i>01</i>Overview</a>
+  <a data-k="weekly" href="#weekly"><i>02</i>Weekly Analysis</a>
+  <a data-k="monthly" href="#monthly"><i>03</i>Monthly Analysis</a>
+  <a data-k="drivers" href="#drivers"><i>04</i>Demand Drivers</a>
+  <a data-k="events" href="#events"><i>05</i>TV &amp; Events</a>
+  <a data-k="brand" href="#brand"><i>06</i>Brand</a>
+  <a data-k="outlook" href="#outlook"><i>07</i>Outlook (26 weeks)</a>
+  <div class="navsec">Outputs</div>
+  <a data-k="reporting" href="#reporting"><i>08</i>Reporting &amp; Exports</a>
+  <div class="navfoot">Google Trends index values are relative interest (0–100), not search volumes. UK only (geo GB). Weeks run Monday to Sunday.<br><a data-k="reporting" href="#reporting">Data status &amp; limitations</a><br><br><span id="credit"></span></div>
+</aside>
+
+<div class="main">
+<div class="topbar"><h1 id="pageTitle">Overview</h1><span class="st"><span id="status"></span> <button class="btn" id="getLatest" type="button" title="Download the newest data (refreshed daily on GitHub) into this dashboard">⟳ Get latest data</button></span></div>
+
+<!-- ============ 01 OVERVIEW ============ -->
+<section class="page" id="p-overview">
+  <p class="eyebrow">01 · Monday-morning view</p>
+  <h2>UKI Gaming Search Demand</h2>
+  <p class="lede" id="ovLede"></p>
+  <div class="controls">
+    <div class="ctl"><label>Period</label><div class="seg" id="ovPeriod"><button data-v="week" aria-pressed="true">Last completed week</button><button data-v="mtd" aria-pressed="false">Month to date</button></div></div>
+  </div>
+  <div class="tiles two" id="ovTiles"></div>
+  <div class="grid g2">
+    <div class="card"><h3 id="ovChartTitle">Combined demand, daily<i class="info" data-tip="The headline topics combined (listed in the topics table below). Each topic is a Google Trends topic, UK, daily. The % figures on this page come from a separate Google Trends pull of just the compared periods (as on the Google Trends site), so low-volume topics are not rounded away. The chart uses the 120-day daily series: each topic is indexed so its last-year average over the same 120 days = 100, then they are averaged with equal weight. Lines are simple daily values (no smoothing), as Google Trends shows them. Last year is the same weekdays 364 days earlier. Last completed week shows the last 8 weeks with the selected week shaded; Month to date shows the current month."></i></h3>
+      <div class="chartbox"><canvas id="ovChart"></canvas></div><div class="legend" id="ovLegend"></div></div>
+    <div class="card"><h3>What changed<i class="info" data-tip="Written automatically from the numbers on this page for the selected period. Topic-level Google Trends, UK."></i></h3><ul class="bul" id="ovBullets"></ul></div>
+  </div>
+  <div class="card secgap"><h3>Topics<i class="info" data-tip="Google Trends topic interest, UK. Each topic is compared with its own history on one scale, so read the % changes, not the index levels across rows. Low index = the topic sits under 3 on its own scale that period (common for small topics such as Baccarat or Megaways), so whole-number rounding makes the % jumpy. Too sparse = Google returned zero days."></i></h3><div style="overflow-x:auto"><table id="ovTopics"></table></div></div>
+</section>
+
+<!-- ============ 02 WEEKLY ============ -->
+<section class="page" id="p-weekly">
+  <p class="eyebrow">02 · Week in search</p>
+  <h2>Weekly analysis</h2>
+  <p class="lede">Any completed Monday–Sunday week in the last 120 days, at topic level: week on week, YOY and 2YOY.</p>
+  <div class="controls">
+    <div class="ctl"><label>Week</label><select id="wkWeek"></select></div>
+    <div class="ctl"><label>Topic</label><select id="wkTopic"></select></div>
+  </div>
+  <div class="tiles" id="wkTiles"></div>
+  <div class="grid g2e">
+    <div class="card"><h3 id="wkDayTitle">Day by day<i class="info" data-tip="Drawn like Google Trends' compare time periods: the selected week, the week before and the same weekdays last year (364 days earlier), day by day. For a single topic the three lines come from one Google pull on a shared 0-100 scale (most recent week); for combined views or older weeks they come from the daily series."></i></h3>
+      <div class="chartbox"><canvas id="wkDay"></canvas></div><div class="legend" id="wkDayLegend"></div></div>
+      <div class="card"><h3 id="wkLongTitle">Topic, last 120 days, daily<i class="info" data-tip="Google Trends topic interest, UK, simple daily values (no smoothing), with the same weekdays last year. Shaded: the selected week; behind the lines, the calendar drivers (paydays, holidays, Christmas, jackpots, TV)."></i></h3>
+    <div class="chartbox"><canvas id="wkLong"></canvas></div><div class="legend" id="wkLongLegend"></div></div>
+  </div>
+  <div class="card secgap"><h3>Example queries for selected week<i class="info" data-tip="A handful of example gaming queries under the selected topic (listed in config.json). They are examples only: the topic figures above come from Google's whole topic, which counts every search about it, not from these queries. Columns run week on week, YOY, then 2YOY. Google Trends, UK, daily. 10 per page."></i></h3>
+      <div style="overflow-x:auto"><table id="wkTerms"></table></div><div class="pager" id="wkTermsPager"></div></div>
+  <div class="grid g2e secgap">
+    <div class="card"><h3 id="wkDrvTitle">Calendar drivers that week<i class="info" data-tip="Paydays, bank and school holidays, Christmas and New Year, lottery draws and TV moments in the selected week. See Demand Drivers for the method and the lift each one gives."></i></h3><div id="wkDrv" style="max-height:420px;overflow:auto"></div></div>
+    <div class="card"><h3>Same week last year<i class="info" data-tip="The same calendar drivers in the same week last year (364 days earlier), so you can see whether the YOY comparison is like for like."></i></h3><div id="wkDrvLY" style="max-height:420px;overflow:auto"></div></div>
+  </div>
+</section>
+
+<!-- ============ 03 MONTHLY ============ -->
+<section class="page" id="p-monthly">
+  <p class="eyebrow">03 · Month in search</p>
+  <h2>Monthly analysis</h2>
+  <p class="lede">Topic-level months: the long-term monthly average, and month to date against the same days last year.</p>
+  <div class="controls">
+    <div class="ctl"><label>Topic</label><select id="moTopic"></select></div>
+    <div class="ctl"><label>Month</label><select id="moMonth"></select></div>
+  </div>
+  <div class="tiles three" id="moTiles"></div>
+  <div class="grid g2">
+    <div class="card"><h3 id="moLongTitle">Monthly average, last 24 months<i class="info" data-tip="Google Trends topic interest, UK, weekly (five-year series), averaged by month. The latest bar is month to date (MTD) and only uses completed weeks. One scale per topic."></i></h3>
+      <div class="chartbox"><canvas id="moLong"></canvas></div><div class="legend" id="moLongLegend"></div></div>
+    <div class="card"><h3>Example queries in this topic<i class="info" data-tip="Examples only: the topic figures come from Google's whole topic, not from these queries. Each example query under the selected topic for the selected month (or month to date), against the same days last year. Google Trends, UK, daily."></i></h3><div style="overflow-x:auto"><table id="moQueries"></table></div></div>
+  </div>
+  <div class="card secgap"><h3 id="moDailyTitle">Month to date, daily<i class="info" data-tip="Google Trends topic interest, UK, daily, for the selected month against the same weekdays last year and two years ago."></i></h3>
+    <div class="chartbox short"><canvas id="moDaily"></canvas></div><div class="legend" id="moDailyLegend"></div></div>
+</section>
+
+<!-- ============ 04 DEMAND DRIVERS ============ -->
+<section class="page" id="p-drivers">
+  <p class="eyebrow">04 · Calendar drivers</p>
+  <h2>Demand Drivers</h2>
+  <p class="lede">Gaming has no fixture list, so this tab shows the calendar moments that move gaming search: weekends in the month and the month-end payday, bank and school holidays, Christmas and New Year, Safer Gambling Week, lottery jackpots and big TV moments. Each one is compared with the period before (WOW or MOM) and the same period last year (YOY), next to the demand change for the chosen topic. TV shows, sponsorships and big events have their own tab.</p>
+  <div class="controls">
+    <div class="ctl"><label>View</label><div class="seg" id="drView"><button data-v="week" aria-pressed="true">Weekly</button><button data-v="month" aria-pressed="false">Monthly</button></div></div>
+    <div class="ctl" id="drWeekCtl"><label>Week</label><select id="drWeek"></select></div>
+    <div class="ctl" id="drMonthCtl" style="display:none"><label>Month</label><select id="drMonth"></select></div>
+    <div class="ctl"><label>Topic</label><select id="drTopic"></select></div>
+  </div>
+  <div class="tiles" id="drTiles"></div>
+  <div class="grid g2">
+    <div class="card"><h3 id="drChartTitle">Daily demand with calendar drivers<i class="info" data-tip="Google Trends, UK, simple daily values for the selected topic. Solid line: this year. Dotted grey line: the same weekdays last year (364 days earlier). Each driver is labelled on the chart where it happens: bank holidays and Christmas as shaded columns, Safer Gambling Week in green, TV shows as named bars along the top, school holidays as a named strip along the bottom, and big lottery jackpots as a purple tag with the jackpot size. Hover a day to see everything on it."></i></h3>
+      <div class="chartbox"><canvas id="drChart"></canvas></div><div class="legend" id="drLegend"></div></div>
+    <div class="card"><h3>Drivers in this period and last year<i class="info" data-tip="Every calendar driver in the selected period, then the same period last year, so you can tell whether a YOY change is like for like."></i></h3><div id="drList" style="max-height:420px;overflow:auto"></div></div>
+  </div>
+  <div class="grid g2e secgap">
+    <div class="card"><h3 id="drUpTitle">How much each driver lifts demand<i class="info" data-tip="Average demand on driver days against ordinary days of the same weekday nearby, this year and last year, for the selected topic. Positive = search is higher on those days."></i></h3><div style="overflow-x:auto"><table id="drUplift"></table></div><p class="note" id="drUpNote" style="margin-top:8px"></p></div>
+    <div class="card"><h3>EuroMillions and Lotto jackpots<i class="info" data-tip="Jackpot on offer at each draw over the same 120 days as the daily data, with EuroMillions for the same draws a year earlier. The table lists the draws in the selected period. Source: lottery.co.uk results archive."></i></h3><div class="chartbox short"><canvas id="drLot"></canvas></div><div class="legend" id="drLotLegend"></div><div id="drLotTable" style="max-height:220px;overflow:auto;margin-top:8px"></div></div>
+  </div>
+  <div class="grid g2e secgap">
+    <div class="card"><h3>Rising games and topics<i class="info" data-tip="Two signals to help prioritise SEO and PPC. 1) Our tracked topics, game titles and providers ranked by momentum: the last 4 completed weeks against the 8 weeks before and against the same 4 weeks last year (weekly five-year series). Rising = up at least 15% on both. 2) Rising related searches Google reports for the seed terms (slots, online slots, live casino, casino games, online bingo) over the last 3 months: the queries growing fastest, which is where new game names show up first. Breakout = grew more than 5,000%."></i></h3>
+      <div style="overflow-x:auto;max-height:300px"><table id="drRise"></table></div>
+      <h3 style="margin-top:14px">Rising searches Google reports (last 3 months)</h3><div id="drRiseRel" style="max-height:260px;overflow:auto"></div></div>
+    <div class="card"><h3 id="drSgwTitle">Safer Gambling Week: during and after<i class="info" data-tip="Safer Gambling Week (the UK industry's responsible gambling week, usually November). Weekly Google Trends for the selected topic in the week itself and each of the three weeks after, against the median of the six weeks before. Read the after-weeks too: the effect of responsible-gambling messaging can lag."></i></h3>
+      <div style="overflow-x:auto"><table id="drSgw"></table></div><p class="note" id="drSgwNote" style="margin-top:8px"></p></div>
+  </div>
+  <div class="grid g2e secgap">
+    <div class="card"><h3>Coming up: next 8 weeks<i class="info" data-tip="Paydays, holidays, Christmas and TV moments in the next eight weeks, for planning content and campaigns. Jackpots are not known in advance."></i></h3><div id="drNext" style="max-height:360px;overflow:auto"></div></div>
+    <div class="card note" id="drHow"></div>
+  </div>
+</section>
+
+<!-- ============ 05 TV & EVENTS ============ -->
+<section class="page" id="p-events">
+  <p class="eyebrow">05 · Entertainment calendar</p>
+  <h2>TV &amp; Events</h2>
+  <p class="lede">Big UK TV shows, who sponsors them, rough audience sizes, and big sporting and seasonal events, back-tested against gaming and brand search: how much demand moved in the event week against the six weeks before.</p>
+  <div class="controls">
+    <div class="ctl"><label>Topic</label><select id="evTopic"></select></div>
+    <div class="ctl"><label>Brand</label><select id="evBrand"></select></div>
+  </div>
+  <div class="tiles" id="evTiles"></div>
+  <div class="card secgap"><h3 id="evChartTitle">Weekly demand with TV runs and events<i class="info" data-tip="Weekly Google Trends (five-year series) for the selected topic and brand, each indexed to its own average over the chart = 100. TV runs are named bars along the top (with the sponsor where known); sporting and seasonal events are shaded columns with their names."></i></h3>
+    <div class="chartbox tall"><canvas id="evChart"></canvas></div><div class="legend" id="evLegend"></div></div>
+  <div class="card secgap"><h3>TV shows: sponsor, audience and search lift<i class="info" data-tip="Each TV run in the calendar. Sponsor: the gambling or gaming brand that sponsored the programme, where reported (researched from public sources, confidence shown; check before quoting). Audience: average UK viewers per episode where published, otherwise an estimate, marked. Lift: average weekly demand during the run against the median of the six weeks before, for the selected topic and brand."></i></h3>
+    <div style="overflow-x:auto;max-height:520px"><table id="evTv"></table></div></div>
+  <div class="card secgap"><h3>Event back-test: spike events against gaming and brand demand<i class="info" data-tip="For each big event (boxing, football finals, racing, Christmas) the change in weekly demand in the event week against the median of the six weeks before. Positive = search was higher that week. Columns: the headline, the main categories, our gaming brands combined, and prize-competition brands combined. The bottom line tests whether bigger audiences go with bigger lifts (R², 0 to 1; with few events it is only indicative)."></i></h3>
+    <div style="overflow-x:auto;max-height:560px"><table id="evBt"></table></div><p class="note" id="evBtNote" style="margin-top:8px"></p></div>
+</section>
+
+<!-- ============ 06 BRAND ============ -->
+<section class="page" id="p-brand">
+  <p class="eyebrow">06 · Who is being searched</p>
+  <h2>Brand</h2>
+  <p class="lede">Branded search for gaming operators and prize-competition brands on one scale, the Above the Line moments (TV sponsorships and campaigns) behind it, and whether competition brands are taking wallet share from gaming.</p>
+  <div class="controls">
+    <div class="ctl"><label>Range</label><div class="seg" id="brRange"><button data-v="1" aria-pressed="false">1 year</button><button data-v="2" aria-pressed="true">2 years</button><button data-v="5" aria-pressed="false">5 years</button></div></div>
+    <div class="ctl"><label>Show</label><div class="seg" id="brSet"><button data-v="all" aria-pressed="true">All brands</button><button data-v="operator" aria-pressed="false">Operators</button><button data-v="competition" aria-pressed="false">Competitions</button></div></div>
+    <div class="ctl"><label>Highlight</label><select id="brHi"></select></div>
+  </div>
+  <div class="tiles" id="brTiles"></div>
+  <div class="grid g2">
+    <div class="card"><h3 id="brChartTitle">Brand demand, weekly<i class="info" data-tip="Google Trends, UK, weekly, five years. All brands sit on one scale: several Google requests are joined through PokerStars, which appears in each. Shaded behind the lines: the highlighted brand's Above the Line sponsorships and campaigns, named."></i></h3>
+      <div class="chartbox tall"><canvas id="brChart"></canvas></div><div class="legend" id="brLegend"></div></div>
+    <div class="card"><h3>Brands<i class="info" data-tip="4-wk level: average weekly index over the last 4 completed weeks, on the shared scale. vs LY: the same 4 weeks last year. 13-wk momentum: the last 13 weeks against the 13 before. Ambiguous: the name has other meanings, so the numbers run high."></i></h3><div style="overflow-x:auto;max-height:560px"><table id="brTable"></table></div></div>
+  </div>
+  <div class="card secgap"><h3>Above the Line: sponsorships and TV campaigns<i class="info" data-tip="Programme and event sponsorships and big TV campaigns by gaming, lottery and prize-competition brands, researched from public reports. Each row links its source and shows a confidence level; check unverified rows before quoting them. Audience: average UK viewers per episode or event where published, else an estimate. Lift: the brand's weekly search during the flight against the median of the six weeks before. YOY: the same weeks against last year. Edit the list in config.json under atl."></i></h3>
+    <div style="overflow-x:auto;max-height:560px"><table id="brAtl"></table></div></div>
+  <div class="grid g2e secgap">
+    <div class="card"><h3>Does ATL move branded search?<i class="info" data-tip="For each brand with sponsorships: R² of its weekly search (last three years) against an on-air indicator (1 in sponsored weeks, else 0), and against the same indicator weighted by audience size. R² runs 0 to 1: the share of week-to-week movement in branded search that lines up with being on air. It shows association, not cause: sponsored shows run in the same weeks every year, so some of it is seasonality."></i></h3><div style="overflow-x:auto"><table id="brCorr"></table></div><p class="note" id="brCorrNote" style="margin-top:8px"></p></div>
+    <div class="card"><h3>Wallet share: competition brands vs gaming<i class="info" data-tip="Year-on-year change (each week against the same week last year, 4-week average) in prize-competition brands combined (Elite Competitions, Omaze, 7days, BOTB, Raffily) and in the gaming headline. If competitions grow while gaming contracts, the correlation is negative: a sign the same wallet is moving across. Pearson r runs -1 to 1."></i></h3>
+      <div class="chartbox short"><canvas id="brWallet"></canvas></div><div class="legend" id="brWalletLegend"></div><p class="note" id="brWalletNote" style="margin-top:8px"></p></div>
+  </div>
+  <div class="card secgap note"><h3>Notes</h3><ul class="bul" id="brNotes"></ul></div>
+</section>
+
+<!-- ============ 07 OUTLOOK ============ -->
+<section class="page" id="p-outlook">
+  <p class="eyebrow">07 · Next six months</p>
+  <h2>Outlook (26 weeks)</h2>
+  <p class="lede"><b>Estimated Google Trends interest, next 26 weeks.</b> A directional seasonal forecast of each topic for planning content and campaigns, not a prediction of search volumes.</p>
+  <div class="controls"><div class="ctl"><label>Topic</label><select id="fcTopic"></select></div></div>
+  <div class="tiles" id="fcTiles"></div>
+  <div class="grid g2">
+    <div class="card"><h3 id="fcTitle">Forecast<i class="info" data-tip="Google Trends topic interest, UK, weekly. Solid line: actual. Dashed line: forecast. Shaded band: the range implied by the two previous years."></i></h3>
+      <div class="chartbox tall"><canvas id="fcChart"></canvas></div><div class="legend" id="fcLegend"></div></div>
+    <div class="card"><h3>What it is and how it is made<i class="info" data-tip="Method note for the forecast."></i></h3>
+      <div class="note" id="fcHow"></div>
+      <h3 style="margin-top:12px">Biggest weeks ahead</h3><div id="fcPeaks"></div></div>
+  </div>
+</section>
+
+
+<!-- ============ 07 REPORTING ============ -->
+<section class="page" id="p-reporting">
+  <p class="eyebrow">08 · Share it</p>
+  <h2>Reporting &amp; Exports</h2>
+  <p class="lede">Copy-ready weekly flash and CSV exports. Every chart also has PNG buttons to copy or download it.</p>
+  <div class="grid g2e">
+    <div class="card"><h3>Weekly flash (plain text)<i class="info" data-tip="Written from the Overview numbers for the last completed week. Plain characters only, so it pastes cleanly into email, Slack or Teams."></i></h3>
+      <div style="display:flex;justify-content:flex-end;margin:-4px 0 6px"><button class="btn dark" id="copyFlash">Copy</button></div><pre class="flash" id="flash"></pre></div>
+    <div class="card"><h3>Exports (CSV)<i class="info" data-tip="Raw data behind the dashboard. Google Trends, UK."></i></h3><div id="exports" style="display:flex;flex-direction:column;gap:8px"></div></div>
+  </div>
+  <div class="card secgap"><h3>Data status<i class="info" data-tip="When each dataset last refreshed. If Google blocks a request the last good data is kept and the row shows as stale."></i></h3><p class="note" id="statusNote"></p><div style="overflow-x:auto;max-height:420px"><table id="statusTable"></table></div></div>
+  <div class="card secgap note"><h3>Limitations</h3><ul class="bul">
+    <li>Google Trends is relative interest, not search volume. A falling index can sit alongside flat absolute searches.</li>
+    <li>Each topic and query is on its own scale. Compare % changes across rows, not index levels.</li>
+    <li>Some topics are search terms, not Google Trends topics, because Google has no topic for them (Live Casino, Online Slots, Megaways, Free Spins). They count only that exact phrase.</li>
+    <li>Low-volume queries come back with zero days and are marked too sparse to compare.</li>
+    <li>Calendar drivers explain timing, not cause. School holiday and TV dates are approximate where marked.</li>
+    <li>Sponsorships, TV campaigns and audience figures are researched from public reports and marked with a confidence level. Check unverified rows before quoting them. Audience estimates are rough.</li>
+    <li>Lottery and EuroMillions are tracked only as a demand-influence signal (to explain softness in casino and gaming). Lottery is a Sportsbook fixed-odds product, so it sits outside the headline.</li>
+    <li>On a Monday, when Sunday is not yet complete in Google's data, the last week uses an estimated Sunday (this Saturday × the Sunday/Saturday ratio from recent weeks and last year), marked "Sun est.".</li>
+  </ul></div>
+</section>
+</div>
+
+<script id="analytics">
+/* ---------- pure analytics (no DOM) ---------- */
+const WEEK = 7*864e5, DAY = 864e5;
+function groupSeries(G, gid, term){
+  const g = G[gid]; if(!g) return null;
+  const i = g.terms.indexOf(term); if(i<0) return null;
+  return g.t.map((t,k)=>({x:t*1000, y:g.v[k][i], partial:!!g.p[k]}));
+}
+function complete(s){ return s.filter(p=>!p.partial); }
+function mean(a){ a=a.filter(v=>v!==undefined && v!==null && !Number.isNaN(v)); return a.length? a.reduce((x,y)=>x+y,0)/a.length : NaN; }
+function median(a){ if(!a.length) return NaN; const b=[...a].sort((x,y)=>x-y); const m=b.length>>1; return b.length%2?b[m]:(b[m-1]+b[m])/2; }
+function pct(a,b){ return (b>0 && isFinite(a)) ? (a/b-1)*100 : NaN; }
+function smooth(s,n){ if(n<=1) return s; return s.map((p,i)=>{ const w=s.slice(Math.max(0,i-n+1),i+1).map(q=>q.y); return {...p, y: mean(w)}; }); }
+function yoy(s, n=4){
+  const c = complete(s); const L=c.length;
+  if(L < 52+n) return {now:NaN, ly:NaN, chg:NaN};
+  const now = mean(c.slice(L-n).map(p=>p.y)), ly = mean(c.slice(L-n-52, L-52).map(p=>p.y));
+  return {now, ly, chg:pct(now,ly)};
+}
+function momentum(s, n=13){
+  const c = complete(s), L=c.length; if(L<2*n) return NaN;
+  return pct(mean(c.slice(L-n).map(p=>p.y)), mean(c.slice(L-2*n,L-n).map(p=>p.y)));
+}
+function stitchBrands(G, gids, anchor){
+  const base = G[gids[0]]; const baseIdx = base.terms.indexOf(anchor);
+  const baseMap = new Map(base.t.map((t,k)=>[t, base.v[k][baseIdx]]));
+  const out = {};
+  for(const gid of gids){
+    const g = G[gid]; if(!g) continue;
+    const ai = g.terms.indexOf(anchor); let sb=0, sg=0;
+    g.t.forEach((t,k)=>{ if(baseMap.has(t) && !g.p[k]){ sb+=baseMap.get(t); sg+=g.v[k][ai]; } });
+    const f = sg>0 ? sb/sg : 1;
+    g.terms.forEach((term,i)=>{ if(out[term]) return; out[term] = g.t.map((t,k)=>({x:t*1000, y:g.v[k][i]*f, partial:!!g.p[k]})); });
+  }
+  return out;
+}
+function shareOfSearch(brandSeries, brands, n=4, offset=0){
+  const vals = {}; let tot=0;
+  for(const b of brands){ const c = complete(brandSeries[b]); const L=c.length; const v = mean(c.slice(L-n-offset, L-offset).map(p=>p.y)); vals[b]=v; tot+=v; }
+  const sh={}; for(const b of brands) sh[b]= tot>0 ? vals[b]/tot*100 : NaN; return sh;
+}
+function forecast(s, H=26, years=2, originBack=0){
+  const c = complete(s); const L = c.length - originBack; if(L < 52*years+12) return null;
+  const a = c.map(p=>p.y); const last = L-1;
+  const win = (idx)=> mean([a[idx-1],a[idx],a[idx+1]]);
+  const lyRecent=[]; for(let k=1;k<=years;k++) lyRecent.push(mean(a.slice(L-8-52*k, L-52*k)));
+  let r = mean(a.slice(L-8, L)) / mean(lyRecent); if(!isFinite(r)||r<=0) r=1; r = Math.min(2, Math.max(0.5, r));
+  const out=[];
+  for(let h=1; h<=H; h++){
+    const per=[]; for(let k=1;k<=years;k++){ const idx = last + h - 52*k; if(idx>=1) per.push(win(idx)); }
+    if(!per.length) break;
+    out.push({x: c[last].x + h*WEEK, y: mean(per)*r, lo: Math.min(...per)*r, hi: Math.max(...per)*r});
+  }
+  return {points:out, trend:r};
+}
+function backtest(s, H=26){
+  const f = forecast(s, H, 2, H); if(!f) return NaN;
+  const act = new Map(complete(s).map(p=>[p.x,p.y])); let sa=0, sf=0;
+  for(const p of f.points){ const y = act.get(p.x); if(y===undefined) continue; sa+=y; sf+=p.y; }
+  return sa>0 ? Math.abs(sf-sa)/sa*100 : NaN;
+}
+function weekOverlaps(wx, ev){ const s = Date.parse(ev.start), e = Date.parse(ev.end||ev.start) + DAY - 1; return wx <= e && wx + WEEK - 1 >= s; }
+function eventUplift(s, ev, pre=6){
+  const c = complete(s); const idx = c.map((p,i)=>weekOverlaps(p.x,ev)?i:-1).filter(i=>i>=0);
+  if(!idx.length || idx[0] < pre) return NaN;
+  return pct(mean(idx.map(i=>c[i].y)), median(c.slice(idx[0]-pre, idx[0]).map(p=>p.y)));
+}
+function cleanRelated(list){ return (list||[]).filter(([q])=> !/www\.|https?:|\.blog|\.sbs|\.xyz|\.top\b|[\u{1F1E6}-\u{1F1FF}]/u.test(q)); }
+
+/* ----- daily year-on-year (multi-range) ----- */
+function yoyDaily(Y){ /* Y = {t:[start s x3], v:[[...]x3], p:[[...]x3]} */
+  const n = Y.v[0].length; let last = n-1; while(last>0 && Y.p[0][last]) last--;
+  const x0 = Y.t[0]*1000; let ty = Y.v[0], est = -1; const ly = Y.v[1]||[];
+  /* Monday latency: if Sunday is still filling in, estimate it from Saturday x the Sunday/Saturday ratio
+     of the last four weeks and of the same weekend last year (median), and flag it as an estimate */
+  const e = last+1;
+  if(e<n && e>=29 && new Date(x0+e*DAY).getUTCDay()===0){
+    const r=[]; for(const k of [e-7,e-14,e-21,e-28]) if(ty[k-1]>0 && isFinite(ty[k])) r.push(ty[k]/ty[k-1]);
+    if(ly[e-1]>0 && isFinite(ly[e])) r.push(ly[e]/ly[e-1]);
+    const rr = median(r); if(isFinite(rr) && ty[last]>0){ ty = ty.slice(); ty[e] = Math.round(ty[last]*rr*10)/10; est = e; last = e; } }
+  return {n, last, est, x:i=>x0+i*DAY, ty, ly, ly2:Y.v[2]||[]};
+}
+function mondays(D){ /* start indices of complete Mon-Sun weeks */
+  const out=[]; for(let i=0;i+6<=D.last;i++){ if(new Date(D.x(i)).getUTCDay()===1) out.push(i); } return out;
+}
+function avgRange(arr,a,b){ return mean(arr.slice(Math.max(0,a), b+1)); }
+function weekStats(D, s){
+  const e=s+6; const cur=avgRange(D.ty,s,e);
+  const prev = s-7>=0 ? avgRange(D.ty,s-7,s-1) : NaN;
+  const prev4 = s-28>=0 ? avgRange(D.ty,s-28,s-1) : NaN;
+  const ly=avgRange(D.ly,s,e), ly2=avgRange(D.ly2,s,e);
+  const zeros = D.ty.slice(s,e+1).concat(D.ly.slice(s,e+1)).filter(v=>v===0).length;
+  return {cur, prev, prev4, ly, ly2, zeros, vsPrev:pct(cur,prev), vsPrev4:pct(cur,prev4), vsLY:pct(cur,ly), vsLY2:pct(cur,ly2)};
+}
+function monthStats(D, y, m, toIdx){ /* calendar month (UTC) within series; returns null if month start not covered */
+  let a=-1, b=-1;
+  for(let i=0;i<=D.last;i++){ const d=new Date(D.x(i)); if(d.getUTCFullYear()===y && d.getUTCMonth()===m){ if(a<0) a=i; b=i; } }
+  if(a<0) return null;
+  if(new Date(D.x(a)).getUTCDate()!==1) return null;
+  if(toIdx!==undefined) b=Math.min(b,toIdx);
+  const cur=avgRange(D.ty,a,b), ly=avgRange(D.ly,a,b), ly2=avgRange(D.ly2,a,b);
+  const span=D.ty.slice(a,b+1).concat(D.ly.slice(a,b+1)); const zeroShare=span.filter(v=>v===0).length/span.length;
+  return {a,b,cur,ly,ly2,zeroShare,vsLY:pct(cur,ly),vsLY2:pct(cur,ly2)};
+}
+function signal(st){
+  /* low-volume terms come back from Google with zero days (privacy threshold): too sparse to compare */
+  if(!isFinite(st.cur) || st.cur < 3 || st.zeros >= 2) return 'insufficient';
+  const v = st.vsLY; if(!isFinite(v)) return 'insufficient';
+  return v >= 15 ? 'above' : v <= -15 ? 'below' : 'normal';
+}
+function pearson(x,y){ const P=x.map((v,i)=>[v,y[i]]).filter(([a,b])=>isFinite(a)&&isFinite(b)); const n=P.length; if(n<4) return NaN;
+  const mx=mean(P.map(q=>q[0])), my=mean(P.map(q=>q[1])); let sxy=0,sxx=0,syy=0; for(const [a,b] of P){ sxy+=(a-mx)*(b-my); sxx+=(a-mx)**2; syy+=(b-my)**2; }
+  return sxx>0&&syy>0 ? sxy/Math.sqrt(sxx*syy) : NaN; }
+/* week k after the event week (0 = the event week) against the median of the six weeks before */
+function eventLag(s, ev, k, pre=6){ const c=complete(s); const i0=c.findIndex(p=>weekOverlaps(p.x,ev)); if(i0<pre||i0+k>=c.length) return NaN;
+  return pct(c[i0+k].y, median(c.slice(i0-pre,i0).map(p=>p.y))); }
+/* a flight (sponsorship run, TV run): average week during it vs the six weeks before, and vs the same weeks last year */
+function flightStats(s, ev, pre=6){ if(!s) return {lift:NaN,yoy:NaN,n:0}; const c=complete(s); const idx=c.map((p,i)=>weekOverlaps(p.x,ev)?i:-1).filter(i=>i>=0); if(!idx.length) return {lift:NaN,yoy:NaN,n:0};
+  const cur=mean(idx.map(i=>c[i].y)); const base=idx[0]>=pre?median(c.slice(idx[0]-pre,idx[0]).map(p=>p.y)):NaN; const ly=idx[0]>=52?mean(idx.map(i=>c[i-52].y)):NaN;
+  return {lift:pct(cur,base), yoy:pct(cur,ly), n:idx.length}; }
+function isoWeek(ms){ const d=new Date(ms); const t=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())); const day=t.getUTCDay()||7; t.setUTCDate(t.getUTCDate()+4-day); const y0=new Date(Date.UTC(t.getUTCFullYear(),0,1)); return {w:Math.ceil(((t-y0)/864e5+1)/7), y:t.getUTCFullYear()}; }
+</script>
+<script>
+/* ======================= rendering ======================= */
+const T = window.TRENDS;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const SER = [1,2,3,4,5,6,7,8].map(i=>css('--s'+i));
+const esc = s => String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* clean text from Google (odd spacing, control characters, mis-encoded punctuation) */
+const clean = s => String(s).normalize('NFKC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028\u2029\ufeff]/g,'').replace(/\u00e2\u20ac\u2122|\u2019|\u2018/g,"'").replace(/\u00e2\u20ac\u0153|\u201c|\u201d/g,'"').replace(/\u00e2\u20ac\u201c|\u00e2\u20ac\u201d|\u2013|\u2014/g,'-').replace(/\u00c2(?=\s|$)/g,'').replace(/\s+/g,' ').trim();
+const sgn = v => !isFinite(v) ? '–' : (v>0?'▲ +':v<0?'▼ ':'')+(Math.abs(v)<10?v.toFixed(1):v.toFixed(0))+'%';
+const sgnPlain = v => !isFinite(v) ? 'n/a' : (v>0?'+':'')+(Math.abs(v)<10?v.toFixed(1):v.toFixed(0))+'%';
+const cls = v => !isFinite(v) ? 'flat' : v>0.5 ? 'up' : v<-0.5 ? 'down' : 'flat';
+const chip = v => `<span class="chip ${cls(v)}">${sgn(v)}</span>`;
+const fmtD = (x,o={day:'numeric',month:'short'}) => new Date(x).toLocaleDateString('en-GB',{...o,timeZone:'UTC'});
+const fmtDY = x => fmtD(x,{day:'numeric',month:'short',year:'numeric'});
+const fmtM = x => fmtD(x,{month:'short',year:'numeric'});
+const ascii = s => String(s).replace(/£/g,'GBP ').replace(/[–—]/g,'-').replace(/·/g,'|').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/…/g,'...').replace(/[^\x20-\x7e\n]/g,'');
+const NOW = Date.now(), YEAR = 364*DAY;
+const G = T.groups||{}, Y = T.yoy||{}, CFG = T.config||{}, REL = T.related||{};
+const TOPICS = (CFG.topics||[]).filter(t=>Y[t.term]);
+const COMB = TOPICS.filter(t=>t.in_combined!==false); /* topics in the combined headline (all of them unless a topic sets in_combined:false) */
+const BRANDLIST = CFG.brands||[];
+const BLABEL = Object.fromEntries(BRANDLIST.map(b=>[b.term,b.label]));
+const OURS = CFG.our_brands||[];
+const PORT = CFG.portfolio_label||'Our brands';
+const AMBIG = CFG.ambiguous_terms||['coral'];
+const DD = {}; for(const t of Object.keys(Y)){ DD[t]=yoyDaily(Y[t]); DD[t].term=t; }
+const REF = TOPICS.length ? DD[TOPICS[0].term] : DD[Object.keys(DD)[0]];
+const aligned = t => DD[t] && REF && DD[t].x(0)===REF.x(0) && DD[t].n===REF.n;
+const WEEKS = REF ? mondays(REF) : [];
+const LASTW = WEEKS[WEEKS.length-1];
+const label = t => { const tp=(CFG.topics||[]).find(x=>x.term===t); return tp?tp.label:(BLABEL[t]||t); };
+
+Chart.defaults.font.family='system-ui,-apple-system,"Segoe UI",sans-serif'; Chart.defaults.font.size=11.5;
+Chart.defaults.color=css('--muted'); Chart.defaults.borderColor=css('--grid');
+
+document.getElementById('brandTitle').textContent=(CFG.title||'UKI Gaming Search Demand').replace(/ Dashboard$/,'');
+document.getElementById('brandSub').textContent=CFG.subtitle||'Gaming · Google Trends · United Kingdom';
+document.getElementById('credit').textContent=CFG.credit||'';
+
+/* status pill */
+(function(){
+  const st=T.status||{}; const stale=Object.entries(st).filter(([k,v])=>v.error).map(([k])=>k);
+  const p = T.pulled? new Date(T.pulled):null; const age = p?(Date.now()-p)/864e5:0;
+  document.getElementById('status').innerHTML = `UK · Google Trends · ${p? 'refreshed '+p.toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'})+' UTC':''} ` +
+    (window.LIVE? '<span class="pill" title="Using the newest data downloaded from GitHub">✓ latest data</span> ' : '') + (stale.length? `<span class="pill warnp" title="${esc(stale.join(', '))}">⚠ ${stale.length} stale</span>` : age>1.5 ? `<span class="pill warnp" title="${window.SNAPSHOT?'Press Get latest data to load the newest daily refresh.':'The refresh has not run recently.'}">⚠ data ${Math.floor(age)} day${Math.floor(age)>1?'s':''} old${window.SNAPSHOT?' · snapshot':''}</span>` : (window.LIVE?'':`<span class="pill">✓ fresh${window.SNAPSHOT?' · snapshot':''}</span>`));
+})();
+
+/* info icons: hover / focus tooltips */
+document.querySelectorAll('i.info').forEach(el=>{ el.setAttribute('tabindex','0'); el.setAttribute('role','note'); el.setAttribute('aria-label',el.dataset.tip); el.textContent='i'; });
+
+/* ---------- calendar drivers (gaming has no fixture list) ---------- */
+const DRV = window.DRIVERS||{}; const DCFG = CFG.drivers||{};
+const dParse = s => Date.parse(String(s).slice(0,10)+'T00:00:00Z');
+const dIso = x => new Date(x).toISOString().slice(0,10);
+const DTYPES = {
+  payday:{label:'Month-end payday', col:'#1baf7a', single:true},
+  bank:{label:'Bank holiday', col:'#2a78d6', single:true},
+  xmas:{label:'Christmas & New Year', col:'#e34948', single:false},
+  school:{label:'School holidays', col:'#eda100', single:false},
+  jackpot:{label:'Big lottery jackpot', col:'#6250d6', single:true},
+  tv:{label:'TV show', col:'#e87ba4', single:false},
+  sgw:{label:'Safer Gambling Week', col:'#008300', single:false},
+  flag:{label:'One-off cultural moment', col:'#52514e', single:true},
+  event:{label:'Sporting or seasonal event', col:'#174a8b', single:false},
+  atl:{label:'ATL flight', col:'#eb6834', single:false}};
+const ATL = (CFG.atl||[]).map(r=>({...r, s:Date.parse(r.start+'T00:00:00Z'), e:Date.parse((r.end||r.start)+'T00:00:00Z')})).filter(r=>isFinite(r.s));
+const VIEW = (CFG.viewership||[]).map(r=>({...r, s:Date.parse((r.start||r.date)+'T00:00:00Z'), e:Date.parse((r.end||r.date||r.start)+'T00:00:00Z')}));
+const norm = t => String(t||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+/* sponsor and audience for a TV run or event: matched on the show name and overlapping dates */
+const sponsorsOf = ev => ATL.filter(r=>r.show && norm(ev.name).startsWith(norm(r.show)) && r.s<=ev.e+DAY && r.e>=ev.s-DAY);
+const viewersOf = ev => { /* audience for a TV run or event: every published figure for that show inside its dates (launch, final, series average), averaged */
+  const n=norm(ev.name).replace(/ \d{4}$/,''); let hit=VIEW.filter(v=>{ const sh=norm(v.show||v.name.replace(/ \d{4}.*$/,'')); return sh && (n.startsWith(sh)||sh.startsWith(n)) && isFinite(v.s) && v.s<=ev.e+3*DAY && v.e>=ev.s-3*DAY; });
+  if(!hit.length) return null; if(hit.some(v=>!/overnight/i.test(v.name))) hit=hit.filter(v=>!/overnight/i.test(v.name)); /* overnight figures only when nothing consolidated exists */ const av=hit.map(v=>v.avg_viewers_m).filter(x=>x!==null&&x!==undefined&&isFinite(x)), pk=hit.map(v=>v.peak_viewers_m).filter(x=>x!==null&&x!==undefined&&isFinite(x));
+  const best=hit.find(v=>v.confidence==='high')||hit[0];
+  return {avg_viewers_m: av.length?mean(av):null, peak_viewers_m: pk.length?Math.max(...pk):null, basis: hit.every(v=>v.basis==='estimate')?'estimate':best.basis, source: best.source, confidence: hit.some(v=>v.confidence==='low')?'low':best.confidence, n: hit.length, rows: hit.map(v=>v.name).join(', ')}; };
+const fmtGBP = v => !isFinite(v)||!v ? '–' : v>=1e6 ? '£'+(v/1e6).toFixed(v>=1e7?0:1)+'m' : '£'+Math.round(v/1e3)+'k';
+/* lottery draws with their rollover streak (R = rolled over, D = must-be-won roll-down, W = won) */
+const DRAWS = Object.fromEntries(Object.entries(DRV.lottery||{}).map(([g,rows])=>{ let streak=0;
+  return [g, (rows||[]).map(([d,j,st])=>{ const r={g, x:dParse(d), jackpot:j, st, rolls:streak}; streak = st==='R' ? streak+1 : 0; return r; })]; }));
+const GAME = {euromillions:'EuroMillions', lotto:'Lotto'};
+const BIG_EM = (DCFG.lottery||{}).big_euromillions_gbp || 1e8;
+const EVS = (()=>{ const out=[]; const y0=new Date(NOW).getUTCFullYear()-4, y1=new Date(NOW).getUTCFullYear()+1;
+  for(let y=y0;y<=y1;y++){ for(let m=0;m<12;m++){
+    let d=new Date(Date.UTC(y,m+1,0)); while(d.getUTCDay()!==5) d=new Date(d-DAY); out.push({type:'payday',name:'Month-end payday (last Friday)',start:dIso(d)}); }
+    out.push({type:'xmas',name:`Christmas & New Year ${y}/${String(y+1).slice(2)}`,start:`${y}-12-24`,end:`${y+1}-01-01`}); }
+  for(const b of DRV.bank_holidays||[]) out.push({type:'bank',name:b.title.replace(/’/g,"'"),start:b.date});
+  for(const s of DRV.school_holidays||[]) out.push({type:'school',name:s.name,start:s.start,end:s.end,approx:s.approx});
+  for(const t of DRV.tv_moments||[]) out.push({type:'tv',name:t.name,start:t.start,end:t.end,approx:t.approx});
+  for(const w of DRV.safer_gambling_week||DCFG.safer_gambling_week||[]) out.push({type:'sgw',name:w.name,start:w.start,end:w.end,approx:w.confidence==='low'});
+  for(const f of DRV.flags||DCFG.flags||[]) out.push({type:'flag',name:f.name,start:f.date||f.start,end:f.end||f.date||f.start,note:f.note,approx:f.confidence==='low'});
+  for(const o of DRV.other||[]) out.push({type:o.type||'tv',name:o.name,start:o.start,end:o.end,approx:o.approx});
+  for(const r of DRAWS.euromillions||[]) if(r.jackpot>=BIG_EM) out.push({type:'jackpot',name:`EuroMillions ${fmtGBP(r.jackpot)} jackpot${r.rolls?` (${r.rolls}x rollover)`:''}`,start:dIso(r.x)});
+  for(const r of DRAWS.lotto||[]) if(r.st==='D') out.push({type:'jackpot',name:`Lotto must-be-won draw ${fmtGBP(r.jackpot)}`,start:dIso(r.x)});
+  return out.map(e=>({...e, s:dParse(e.start), e:dParse(e.end||e.start)})).map(e=>{ if(e.type==='tv'){ const sp=sponsorsOf(e); if(sp.length) e.sponsor=[...new Set(sp.map(r=>r.brand))].join(', '); } return e; }).sort((a,b)=>a.s-b.s); })();
+/* sporting and seasonal events for the back-test (TV & Events tab) */
+const EVT = (CFG.events||[]).map(r=>({type:'event', name:r.name, kind:r.kind, start:r.start, end:r.end||r.start, s:dParse(r.start), e:dParse(r.end||r.start), confidence:r.confidence, source:r.source})).filter(e=>isFinite(e.s)).map(e=>({...e, view:viewersOf(e)})).sort((a,b)=>a.s-b.s);
+const satCount = (a,b) => { let n=0; for(let x=Math.floor(a/DAY)*DAY; x<=b; x+=DAY) if(new Date(x).getUTCDay()===6) n++; return n; };
+const FX = EVS;
+const typesOn = x => new Set(EVS.filter(e=>e.s<=x && e.e>=x).map(e=>e.type));
+/* all drivers in a period (a, b inclusive ms) */
+function drvPeriod(a,b){
+  const inR=e=>e.s<=b && e.e>=a; const days=e=>Math.max(0,Math.round((Math.min(b,e.e)-Math.max(a,e.s))/DAY)+1);
+  const by=t=>EVS.filter(e=>e.type===t&&inR(e)); const draws=g=>(DRAWS[g]||[]).filter(d=>d.x>=a&&d.x<=b);
+  const em=draws('euromillions'), lo=draws('lotto'); const top=l=>l.length?l.reduce((p,q)=>q.jackpot>p.jackpot?q:p):null;
+  const P={a,b,pay:by('payday'),bank:by('bank'),school:by('school'),xmas:by('xmas'),tv:by('tv'),jack:by('jackpot'),sgw:by('sgw'),flag:by('flag'),em,lo,emTop:top(em),loTop:top(lo),sat:satCount(a,b)};
+  P.schoolDays=P.school.reduce((t,e)=>t+days(e),0); P.xmasDays=P.xmas.reduce((t,e)=>t+days(e),0); P.tvDays=P.tv.reduce((t,e)=>t+days(e),0);
+  P.loMbw=lo.filter(d=>d.st==='D'); return P; }
+const listNames = (l,max=3) => { const n=[...new Set(l.map(e=>e.name))]; return n.slice(0,max).join(', ')+(n.length>max?` +${n.length-max}`:''); };
+const dayList = l => l.map(e=>fmtD(e.s,{weekday:'short',day:'numeric',month:'short'})).join(', ');
+/* the calendar differences between two periods, written as phrases. dir: 'prev' (what changed) or 'ly' (is YOY like for like) */
+function calDiff(c,p,dir,unit){
+  const out=[]; const other = dir==='ly' ? `the same ${unit} last year` : `the ${unit} before`;
+  const eff = good => dir==='ly' ? (good?', which flatters YOY':', which drags YOY') : '';
+  if(c.sat!==p.sat) out.push(c.sat>p.sat ? `this ${unit} had ${c.sat} weekends against ${p.sat} in ${other}${eff(true)}` : `${other} had ${p.sat} weekends against ${c.sat} now${eff(false)}`);
+  if(c.pay.length!==p.pay.length) out.push(c.pay.length>p.pay.length ? `this ${unit} included the month-end payday weekend (${dayList(c.pay)}) and ${other} did not${eff(true)}` : `${other} included the month-end payday weekend and this ${unit} did not${eff(false)}`);
+  if(c.sgw.length!==p.sgw.length) out.push(c.sgw.length>p.sgw.length ? `Safer Gambling Week ran this ${unit} and not in ${other}` : `Safer Gambling Week ran in ${other}, not this ${unit}`);
+  if(c.flag.length&&!p.flag.length) out.push(`one-off: ${listNames(c.flag,2)} (anecdotal, not a regular driver)`);
+  if(c.bank.length!==p.bank.length) out.push(c.bank.length>p.bank.length ? `this ${unit} included ${listNames(c.bank)}${p.bank.length?'':` and ${other} had no bank holiday`}${eff(true)}` : `${other} included ${listNames(p.bank)}${eff(false)}`);
+  if(Math.abs(c.schoolDays-p.schoolDays)>=3) out.push(c.schoolDays>p.schoolDays ? `${c.schoolDays} days of school holidays (${listNames(c.school,2)}, England, approx.) against ${p.schoolDays} ${dir==='ly'?'last year':'before'}` : `school holidays ${dir==='ly'?'covered more days in the same '+unit+' last year':'ended'} (${p.schoolDays} days ${dir==='ly'?'last year':'before'}, ${c.schoolDays} now)`);
+  if(c.xmasDays!==p.xmasDays) out.push(c.xmasDays>p.xmasDays ? `it covered ${c.xmasDays} days of the Christmas and New Year period` : `${other} covered ${p.xmasDays} days of Christmas and New Year`);
+  const ce=c.emTop, pe=p.emTop;
+  if(ce&&pe&&(ce.jackpot>=1.4*pe.jackpot||pe.jackpot>=1.4*ce.jackpot)) out.push(ce.jackpot>pe.jackpot ? `the EuroMillions jackpot reached ${fmtGBP(ce.jackpot)}${ce.rolls?` (${ce.rolls}x rollover)`:''} against ${fmtGBP(pe.jackpot)}${dir==='ly'?' last year':''}${dir==='ly'?', which lifts lottery search':''}` : `the EuroMillions jackpot was ${fmtGBP(ce.jackpot)} against ${fmtGBP(pe.jackpot)}${dir==='ly'?' last year':' the '+unit+' before'}${dir==='ly'?', which holds lottery search back':''}`);
+  if(c.loMbw.length&&!p.loMbw.length) out.push(`Lotto had a must-be-won draw (${fmtGBP(c.loMbw[0].jackpot)})`);
+  if(!c.loMbw.length&&p.loMbw.length) out.push(`${other} had a Lotto must-be-won draw`);
+  if(Math.abs(c.tvDays-p.tvDays)>=3) out.push(c.tvDays>p.tvDays ? `${listNames(c.tv,2)} was on air (${c.tvDays} days)${p.tvDays?'':` and nothing comparable in ${other}`}` : `${listNames(p.tv,2)} was on air in ${other} (${p.tvDays} days) but not now`);
+  return out; }
+/* driver lift: demand on driver days against ordinary days (same weekday, within a few weeks, no other single-day driver) */
+function driverLift(D, type, which){
+  if(!D) return {n:0,up:NaN}; const off = which==='ly'?YEAR:0; const v=D[which]; const res=[]; const span=DTYPES[type].single?28:56;
+  const single=Object.keys(DTYPES).filter(k=>DTYPES[k].single||k==='xmas');
+  for(let i=0;i<=D.last;i++){ const x=D.x(i)-off; if(!typesOn(x).has(type)||!isFinite(v[i])) continue; const dow=new Date(x).getUTCDay(); const base=[];
+    for(let j=Math.max(0,i-span);j<=Math.min(D.last,i+span);j++){ const xj=D.x(j)-off; if(j===i||new Date(xj).getUTCDay()!==dow) continue; const ts=typesOn(xj); if(ts.has(type)||single.some(k=>ts.has(k))) continue; if(isFinite(v[j])) base.push(v[j]); }
+    const bm=mean(base); if(base.length>=2&&bm>0) res.push(v[i]/bm); }
+  return {n:res.length, up:res.length?(mean(res)-1)*100:NaN}; }
+/* chart overlay: every driver is drawn and named where it happens (no separate key needed).
+   Columns: bank holidays, Christmas, Safer Gambling Week, events, ATL flights. Bars along the top: TV runs (with sponsor).
+   Strip along the bottom: school holidays. Tags at the top: big lottery jackpots and one-off cultural moments. */
+const shortName = n => n.replace(/ \(.*\)/,'').replace(/ bank holiday$/i,'').replace(/Christmas & New Year/,'Christmas');
+const fixturePlugin = { id:'fixtures',
+  beforeDatasetsDraw(chart,_a,opts){
+    if(!opts||!opts.show) return;
+    const {ctx, chartArea:{top,bottom,left,right}, scales:{x}} = chart; if(!x || x.type!=='linear') return;
+    ctx.save(); const px=v=>x.getPixelForValue(v); const ink=css('--ink2');
+    if(opts.hl){ const x0=Math.max(left,px(opts.hl[0])), x1=Math.min(right,px(opts.hl[1])); if(x1>x0){ ctx.fillStyle='rgba(235,104,52,0.13)'; ctx.fillRect(x0,top,x1-x0,bottom-top); } }
+    const weekly = (x.max-x.min) > 400*DAY;
+    const skip = new Set(opts.skip||[]); skip.add('payday');
+    if(weekly) ['school','jackpot'].forEach(t=>skip.add(t));
+    const vis=[]; for(const ev of [...(opts.list||FX), ...(opts.extra||[])]){ if(skip.has(ev.type)) continue;
+      let x0=px(ev.s), x1=px(ev.e+DAY); if(x1<left||x0>right) continue; vis.push({ev, x0:Math.max(left,x0), x1:Math.min(right,Math.max(x1,x0+2))}); }
+    ctx.font='10px system-ui,-apple-system,"Segoe UI",sans-serif'; ctx.textBaseline='middle';
+    /* TV lanes along the top, each run named (and its sponsor) */
+    const lanes=[]; const LH=12, MAXL=3;
+    for(const v of vis.filter(v=>v.ev.type==='tv')){ const txt=shortName(v.ev.name)+(v.ev.sponsor?' · '+v.ev.sponsor:''); const w=ctx.measureText(txt).width;
+      let k=lanes.findIndex(end=>end<v.x0-3); if(k<0){ if(lanes.length<MAXL){ k=lanes.length; lanes.push(0); } else { k=lanes.indexOf(Math.min(...lanes)); v.noText=true; } }
+      lanes[k]=Math.max(lanes[k], v.x1, v.noText?0:v.x0+w+6); v.k=k; v.txt=txt; v.tw=w; }
+    const lanesH = lanes.length*LH + (lanes.length?3:0);
+    for(const v of vis.filter(v=>v.ev.type==='tv')){ const y=top+v.k*LH; ctx.fillStyle=DTYPES.tv.col; ctx.globalAlpha=.45; ctx.fillRect(v.x0,y+1,v.x1-v.x0,LH-3); ctx.globalAlpha=1;
+      ctx.fillStyle=ink; if(!v.noText && v.x0+v.tw+4<right) ctx.fillText(v.txt, v.x0+3, y+LH/2); }
+    /* school holidays: named strip along the bottom */
+    const SH=11; let lastS=-1e9;
+    for(const v of vis.filter(v=>v.ev.type==='school')){ ctx.fillStyle=DTYPES.school.col; ctx.globalAlpha=.35; ctx.fillRect(v.x0,bottom-SH,v.x1-v.x0,SH); ctx.globalAlpha=1;
+      const t=shortName(v.ev.name).replace(/ \d{4}$/,''); const w=ctx.measureText(t).width; if(v.x0>lastS && v.x0+w+4<right){ ctx.fillStyle=ink; ctx.fillText(t, v.x0+3, bottom-SH/2); lastS=v.x0+w+6; } }
+    const hasS = vis.some(v=>v.ev.type==='school');
+    /* columns with a rotated name */
+    let lastC=-1e9;
+    for(const v of vis.filter(v=>['bank','xmas','sgw','event','atl'].includes(v.ev.type)).sort((p,q)=>p.x0-q.x0)){ const c=v.ev.col||DTYPES[v.ev.type].col;
+      ctx.fillStyle=c; ctx.globalAlpha=v.ev.type==='atl'?.09:.13; ctx.fillRect(v.x0,top+lanesH,v.x1-v.x0,bottom-top-lanesH-(hasS?SH:0)); ctx.globalAlpha=1;
+      if(opts.labels!==false && v.x0-lastC>=12){ lastC=v.x0; ctx.fillStyle=c; ctx.save(); ctx.translate(v.x0+4,top+lanesH+4); ctx.rotate(Math.PI/2); ctx.textBaseline='top'; ctx.fillText(shortName(v.ev.name)+(v.ev.approx?' (approx.)':''),0,0); ctx.restore(); } }
+    /* tags at the top: jackpots (size) and one-off moments */
+    let lastT=-1e9;
+    for(const v of vis.filter(v=>v.ev.type==='jackpot'||v.ev.type==='flag').sort((p,q)=>p.x0-q.x0)){ const m=(v.x0+v.x1)/2, y=top+lanesH; const c=DTYPES[v.ev.type].col;
+      ctx.fillStyle=c; ctx.beginPath(); if(v.ev.type==='jackpot'){ ctx.moveTo(m-4,y); ctx.lineTo(m+4,y); ctx.lineTo(m,y+7); } else { ctx.moveTo(m,y); ctx.lineTo(m+4,y+4); ctx.lineTo(m,y+8); ctx.lineTo(m-4,y+4); } ctx.fill();
+      const t = v.ev.type==='jackpot' ? (v.ev.name.match(/£[\d.]+m/)||[''])[0].replace('£','EM £').replace(/^EM (£\d+(\.\d)?m)$/, (_,a)=>(/Lotto/.test(v.ev.name)?'Lotto ':'EM ')+a) : shortName(v.ev.name);
+      const w=ctx.measureText(t).width; if(m-2>lastT && m+6+w<right){ ctx.fillStyle=c; ctx.fillText(t, m+6, y+4); lastT=m+8+w; } }
+    if(opts.today){ const xt=px(NOW); if(xt>left&&xt<right){ ctx.strokeStyle=ink; ctx.setLineDash([3,3]); ctx.beginPath(); ctx.moveTo(xt,top); ctx.lineTo(xt,bottom); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle=ink; ctx.font='11px system-ui'; ctx.fillText('today',xt+4,bottom-8);} }
+    ctx.restore();
+  }};
+/* names the lines at their right-hand end, so "this year" and the dotted "last year" line are never ambiguous */
+const endLabelPlugin = { id:'endlabels',
+  afterDatasetsDraw(chart,_a,opts){ if(!opts||!opts.show) return; const {ctx, chartArea:{right}} = chart; ctx.save(); ctx.font='600 10.5px system-ui,-apple-system,"Segoe UI",sans-serif'; ctx.textBaseline='middle'; const used=[];
+    chart.data.datasets.forEach((d,i)=>{ if(!d.endLabel) return; const m=chart.getDatasetMeta(i); if(m.hidden||!m.data.length) return; const pt=m.data[m.data.length-1]; let y=pt.y;
+      for(let g=0; g<6 && used.some(u=>Math.abs(u-y)<12); g++) y += (y<chart.chartArea.bottom-20?12:-12); used.push(y); ctx.fillStyle=d.borderColor; ctx.fillText(d.endLabel, right+6, y); });
+    ctx.restore(); }};
+Chart.register(fixturePlugin, endLabelPlugin);
+const eventsAt = (a,b,skip=[]) => FX.filter(ev=>ev.s<=b && ev.e+DAY-1>=a && !skip.includes(ev.type));
+const DRV_LEGEND = [['Calendar drivers are named on the chart · hover a day for detail','transparent']];
+
+const tip = ()=>({backgroundColor:'#fff', titleColor:css('--ink'), bodyColor:css('--ink2'), borderColor:css('--ring'), borderWidth:1, padding:9});
+function lineChart(el, datasets, o={}){
+  const old=Chart.getChart(el); if(old) old.destroy();
+  const xs=datasets.flatMap(d=>d.data.map(p=>p.x));
+  const xmin=o.xmin??Math.min(...xs), xmax=o.xmax??Math.max(...xs);
+  return new Chart(el,{type:'line',data:{datasets},options:{responsive:true,maintainAspectRatio:false,animation:false,parsing:false,normalized:true,
+    interaction:{mode:'index',intersect:false}, elements:{point:{radius:0,hoverRadius:4,hitRadius:8},line:{borderWidth:2,tension:o.tension??.25}}, layout:{padding:{right:o.endLabels?118:0}},
+    scales:{x:{type:'linear',min:xmin,max:xmax,grid:{display:false},border:{color:css('--axis')},ticks:{maxTicksLimit:o.daily?8:10,callback:v=>fmtD(v,o.daily?{day:'numeric',month:'short'}:{month:'short',year:'2-digit'})}},
+            y:{beginAtZero:!o.yFree,grace:o.fixtures!==false?'16%':0,grid:{color:css('--grid')},border:{display:false},ticks:{maxTicksLimit:6,callback:o.yPct?(v=>v+'%'):undefined}}},
+    plugins:{legend:{display:false}, fixtures:{show:o.fixtures!==false,labels:o.labels!==false,today:!!o.today,tier:o.tier||1,hl:o.hl,list:o.fxList,extra:o.fxExtra,skip:o.fxSkip}, endlabels:{show:!!o.endLabels},
+      tooltip:{...tip(), filter:it=>it.dataset.label&&!it.dataset.hideTip,
+        callbacks:{title:it=>it.length?(o.daily?fmtD(it[0].parsed.x,{weekday:'short',day:'numeric',month:'short',year:'numeric'}):'w/c '+fmtDY(it[0].parsed.x)):'',
+          label:it=>` ${it.dataset.label}: ${it.parsed.y.toFixed(1)}`,
+          afterBody:it=>{ if(!it.length) return ''; const x=it[0].parsed.x, x1=x+(o.daily?DAY:WEEK)-1; const ev=[...eventsAt(x,x1), ...(o.fxExtra||[]).filter(e=>e.s<=x1&&e.e+DAY-1>=x)]; const est=o.daily&&EST>=0&&REF&&Math.abs(x-REF.x(EST))<DAY/2;
+            return (ev.length||est)?['',...(est?['Sunday estimated (not complete in Google yet)']:[]),...ev.map(e=>'● '+e.name+(e.sponsor?` (sponsor: ${e.sponsor})`:''))]:''; }}}}}});
+}
+function barChart(el, labels, datasets, o={}){
+  const old=Chart.getChart(el); if(old) old.destroy();
+  return new Chart(el,{type:'bar',data:{labels,datasets},options:{indexAxis:o.horizontal?'y':'x',responsive:true,maintainAspectRatio:false,animation:false,
+    scales:{x:{stacked:!!o.stacked,grid:{display:!!o.horizontal,color:css('--grid')},border:{color:css('--axis')},ticks:(o.horizontal&&o.pct)?{callback:v=>v+'%'}:{}},
+            y:{stacked:!!o.stacked,beginAtZero:true,grid:{display:!o.horizontal,color:css('--grid')},border:{display:false},ticks:(!o.horizontal&&o.pct)?{color:css('--ink2'),callback:v=>v+'%'}:{color:css('--ink2')}}},
+    plugins:{legend:{display:false},fixtures:{show:false},tooltip:{...tip(),callbacks:{label:it=>` ${it.dataset.label||''}${it.dataset.label?': ':''}${(o.horizontal?it.parsed.x:it.parsed.y).toFixed(o.dp??1)}${o.pct?'%':''}`}}}}});
+}
+const legend=(el,items)=>{ document.getElementById(el).innerHTML=items.map(([n,c,f])=>`<span><span class="dot" style="background:${c};${f?'opacity:.45':''}"></span>${esc(n)}</span>`).join(''); };
+const weekText = a => { const w=isoWeek(a); return `Wk ${w.w} ${w.y} · ${fmtD(a)} – ${fmtD(a+6*DAY)}`; };
+const segVal = id => document.querySelector(`#${id} button[aria-pressed="true"]`).dataset.v;
+document.querySelectorAll('.seg').forEach(s=>s.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; s.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b)); route(); }));
+
+/* ---------- topic aggregate: each topic indexed to its own last-year average = 100, then averaged ---------- */
+function rebase(D){ const base=mean(D.ly.slice(0,D.last+1)); const f=v=>isFinite(base)&&base>0?v/base*100:NaN; return {n:D.n,last:D.last,est:D.est,x:D.x,ty:D.ty.map(f),ly:D.ly.map(f),ly2:D.ly2.map(f)}; }
+function aggOf(list){ const ds=list.filter(t=>aligned(t.term)).map(t=>rebase(DD[t.term])); if(!ds.length||!REF) return null;
+  const avg=k=>REF.ty.map((_,i)=>mean(ds.map(d=>d[k][i]))); return {n:REF.n,last:REF.last,est:REF.est,x:REF.x,ty:avg('ty'),ly:avg('ly'),ly2:avg('ly2'),k:ds.length,agg:true,list}; }
+const CATS = CFG.topic_categories||{}; const catOf = t => t.category||'other';
+const HEADNAME = CFG.headline_name || (TOPICS.every(t=>t.in_combined!==false||t.category==='games') ? 'All Topics' : 'Headline Topics'); /* set in config.json; context categories (lottery, providers, game titles) sit outside it */
+const CTX = CFG.context_categories||{};
+const EST = REF && REF.est>=0 ? REF.est : -1; /* index of an estimated Sunday, if any */
+const estIn = (a,b) => EST>=0 && EST>=a && EST<=b;
+const EST_PILL = '<span class="pill warnp" title="Sunday was not complete in Google\'s data at refresh time, so it is estimated from Saturday and the usual Sunday/Saturday ratio">Sun est.</span>';
+/* combined options: the headline set, then one per category. Each topic is indexed to itself (its own last-year
+   average = 100) before averaging, so a big topic does not swamp a small one and 0-100 scaling never mixes topics. */
+const AGGLIST = [['__all',`${HEADNAME} (Combined)`,COMB], ...Object.entries(CATS).map(([k,n])=>['__cat_'+k,`${n} (Combined)`,TOPICS.filter(t=>catOf(t)===k)]).filter(x=>x[2].length>1)];
+const AGGS = Object.fromEntries(AGGLIST.map(([k,n,l])=>[k,aggOf(l)]));
+const AGG = AGGS['__all'];
+const isAgg = t => typeof t==='string' && t.startsWith('__');
+const listOf = t => (AGGLIST.find(x=>x[0]===t)||[])[2] || null;
+const aggName = t => (AGGLIST.find(x=>x[0]===t)||[])[1] || label(t);
+const DOF = t => isAgg(t) ? AGGS[t] : DD[t];
+const topicOpts = (withAll=true) => (withAll?['<optgroup label="Combined">'+AGGLIST.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join('')+'</optgroup>']:[])
+  .concat(Object.entries(CATS).map(([k,n])=>{ const ts=TOPICS.filter(t=>catOf(t)===k); return ts.length?`<optgroup label="${esc(n)}">`+ts.map(t=>`<option value="${esc(t.term)}">${esc(t.label)}</option>`).join('')+'</optgroup>':''; }))
+  .concat(TOPICS.filter(t=>!CATS[catOf(t)]).map(t=>`<option value="${esc(t.term)}">${esc(t.label)}</option>`)).join('');
+const queriesOf = term => isAgg(term) ? (listOf(term)||[]).flatMap(t=>(t.queries||[]).map(q=>[q,t.label])) : ((TOPICS.find(t=>t.term===term)||{}).queries||[]).map(q=>[q,label(term)]);
+const roll = (arr,n=7)=>arr.map((_,i)=>i<n-1?NaN:mean(arr.slice(i-n+1,i+1)));
+
+/* exact-period comparisons: each topic pulled for just the compared weeks (or month to date), so Google
+   scales only those days, as the Google Trends site does. Used for the last completed week and month to date. */
+const CMP = T.compare||{};
+const isoD = x => new Date(x).toISOString().slice(0,10);
+function cmpOne(term, per, a, b){
+  const c=(CMP[per]||{})[term]; if(!c||!c.ranges||c.ranges[0]!==`${isoD(REF.x(a))} ${isoD(REF.x(b))}`) return null;
+  if((c.p||[]).some(r=>r.some(Boolean))) return null; /* a partial (still-filling) day: use the 120-day data instead */
+  const [cur,prev,ly,ly2]=c.v.map(r=>mean(r)); const zeros=c.v[0].concat(c.v[2]).filter(v=>v===0).length;
+  return {cur,prev,ly,ly2,zeros,vsPrev:pct(cur,prev),vsLY:pct(cur,ly),vsLY2:pct(cur,ly2),precise:true};
+}
+function cmpStats(D, per, a, b){
+  if(D.term) return cmpOne(D.term, per, a, b);
+  if(!D.agg) return null;
+  const L=D.list||COMB; const parts=L.map(t=>cmpOne(t.term,per,a,b)).filter(c=>c&&c.ly>0); if(parts.length!==L.length) return null;
+  /* combined: each topic indexed to its own same-period-last-year = 100, then averaged with equal weight */
+  const avg=k=>mean(parts.map(c=>c[k]/c.ly*100)); const cur=avg('cur'), prev=avg('prev'), ly2=avg('ly2');
+  return {cur,prev,ly:100,ly2,zeros:0,vsPrev:pct(cur,prev),vsLY:pct(cur,100),vsLY2:pct(cur,ly2),precise:true};
+}
+/* period stats for any daily series: last completed week, or month to date */
+function curMonth(){ const d=new Date(REF.x(REF.last)); return {y:d.getUTCFullYear(), m:d.getUTCMonth()}; }
+function periodStats(D, per, s){
+  if(!D) return null;
+  if(per==='mtd'){ const {y,m}=curMonth(); const ms=monthStats(D,y,m,D.last); if(!ms) return null; const days=ms.b-ms.a+1;
+    const prev = ms.a-days>=0 ? avgRange(D.ty,ms.a-days,ms.a-1) : NaN; const zeros=D.ty.slice(ms.a,ms.b+1).concat(D.ly.slice(ms.a,ms.b+1)).filter(v=>v===0).length;
+    const base={cur:ms.cur, ly:ms.ly, ly2:ms.ly2, vsLY:ms.vsLY, vsLY2:ms.vsLY2, vsPrev:pct(ms.cur,prev), vsPrev4:NaN, zeros:zeros>days/3?2:0, a:ms.a, b:ms.b};
+    const c=cmpStats(D,'mtd',ms.a,ms.b); return c? {...base, ...c, zeros:c.zeros>days/3?2:0} : base; }
+  const a=s??LASTW; const st=weekStats(D, a); const c=cmpStats(D,'week',a,a+6); return {...st, ...(c||{}), a, b:a+6};
+}
+const tsignal = st => { if(!st||!isFinite(st.cur)||st.zeros>=2||!isFinite(st.vsLY)) return 'insufficient'; if(st.cur<3) return 'low'; return st.vsLY>=15?'above':st.vsLY<=-15?'below':'normal'; }; /* topics: low index values are still shown, flagged */
+const SIG = {low:'<span class="sig" title="Index under 3: whole-number rounding makes % changes jumpy, read with care">Low index</span>', above:'<span class="sig above">▲ Above last year</span>', below:'<span class="sig below">▼ Below last year</span>', normal:'<span class="sig">In line</span>', insufficient:'<span class="sig">Too sparse</span>'};
+/* queries: daily data when Google returns enough of it, otherwise the weekly (Sunday-Saturday) series for the same week */
+const slugQ = q => q.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');
+const QW = q => groupSeries(G,'q_'+slugQ(q),q);
+function weeklyAt(S, mon, n=1){ if(!S) return null; const i=S.findIndex(p=>Math.abs(p.x-(mon-DAY))<13*3600e3); if(i<0||i+n-1>=S.length||S[i+n-1].partial||i<56) return null;
+  const v=a=>mean(S.slice(a,a+n).map(p=>p.y)); const cur=v(i), ly=v(i-52), ly2=i>=104?v(i-104):NaN, prev=v(i-n), prev4=mean(S.slice(i-4,i).map(p=>p.y));
+  const zeros=S.slice(i,i+n).concat(S.slice(i-52,i-52+n)).filter(p=>p.y===0).length;
+  return {cur, ly, ly2, vsLY:pct(cur,ly), vsLY2:pct(cur,ly2), vsPrev:pct(cur,prev), vsPrev4:pct(cur,prev4), zeros, weekly:true}; }
+function qStats(q, per, s){
+  const daily = aligned(q) ? periodStats(DD[q],per,s) : null; const ds = daily ? signal(daily) : 'insufficient';
+  if(ds!=='insufficient') return {st:daily, sig:ds, src:'daily'};
+  const S=QW(q); let w=null;
+  if(S){ if(per==='week') w=weeklyAt(S, REF.x(s??LASTW));
+    else { const [a,b]=mtdRange(); const mons=[]; for(let x=a;x<=b;x+=DAY) if(new Date(x).getUTCDay()===1 && x+6*DAY<=b) mons.push(x); if(mons.length) w=weeklyAt(S, mons[0], mons.length); } }
+  if(w && w.cur>=3 && w.zeros===0 && isFinite(w.vsLY)) return {st:w, sig: w.vsLY>=15?'above':w.vsLY<=-15?'below':'normal', src:'weekly'};
+  return {st:daily||w||{}, sig:'insufficient', src:'none'};
+}
+const WKPILL = '<span class="pill" title="Daily data for this query is too sparse, so this uses the Google Trends weekly series (Sunday-Saturday week, one day earlier than the Monday-Sunday week)">weekly</span>';
+const perLabel = per => { if(per==='mtd'){ const {y,m}=curMonth(); return `${fmtD(Date.UTC(y,m,1),{day:'numeric',month:'short'})} – ${fmtDY(REF.x(REF.last))} (month to date)`; } return weekText(REF.x(LASTW)); };
+const vsPrevLabel = per => per==='mtd' ? 'vs previous period' : 'vs previous week';
+
+/* brands on one scale (weekly, five years) */
+const BRAND_GIDS = Object.entries(CFG.groups||{}).filter(([gid,g])=>g.family==='brand'&&G[gid]).map(([gid])=>gid);
+const BRANDS = BRAND_GIDS.length ? stitchBrands(G, BRAND_GIDS, CFG.anchor||'bet365') : {};
+const BCOL = (()=>{ const c={}; let i=0; for(const b of OURS) c[b]=SER[[1,2,0][i++]%SER.length]; return c; })(); /* orange, green, blue for our brands */
+const bColor = (b,hi) => b===hi ? css('--s8') : (BCOL[b] || css('--comp'));
+const brandRow = (b, per) => { const st = aligned(b) ? periodStats(DD[b], per) : null; const s=BRANDS[b]; const y4 = s? yoy(s,4) : {now:NaN,chg:NaN};
+  return {b, label:BLABEL[b]||b, ours:OURS.includes(b), st, sig: st?signal(st):'insufficient', lvl:y4.now, lvlYoY:y4.chg, mom: s?momentum(s,13):NaN}; };
+
+/* ======================= 01 OVERVIEW ======================= */
+let OVERVIEW=null;
+function topicRows(per){ return TOPICS.filter(t=>aligned(t.term)).map(t=>{ const st=periodStats(DD[t.term],per); return {t:t.term, label:t.label, st, sig:tsignal(st)}; }); }
+function renderOverview(){
+  const per=segVal('ovPeriod'); if(!AGG||LASTW===undefined){ document.getElementById('ovTiles').innerHTML='<div class="card empty">No topic data yet. Run the refresh.</div>'; return; }
+  const A=periodStats(AGG,per);
+  const rows=topicRows(per), brows=CFG.brand_intelligence?BRANDLIST.map(b=>brandRow(b.term,per)):[];
+  const ours=[], oursYoY=NaN, mktYoY=NaN;
+  const [ca,cb] = per==='week' ? [REF.x(LASTW), REF.x(LASTW)+WEEK-1] : mtdRange(); const dC=drvPeriod(ca,cb), dL=drvPeriod(ca-YEAR,cb-YEAR), dDiff=calDiff(dC,dL,'ly',per==='week'?'week':'period');
+  document.getElementById('ovLede').innerHTML = `${per==='mtd'?'Month to date':'Last completed week'}: <b>${esc(perLabel(per))}</b>${estIn(A.a,A.b)?' '+EST_PILL:''}. Topic-level Google Trends, UK. Compared with the same weekdays last year.`;
+  const ok=rows.filter(r=>r.sig!=='insufficient'&&r.sig!=='low').sort((x,y)=>y.st.vsLY-x.st.vsLY);
+  document.getElementById('ovTiles').innerHTML=[
+    `<div class="card tile"><div class="lab">Combined Demand - ${HEADNAME} · ${per==='mtd'?'vs previous period':'WOW'}<i class="info" tabindex="0" data-tip="${COMB.length} gaming topics (${esc(COMB.map(t=>t.label).join(', '))}) combined with equal weight (Google Trends topics, UK). Headline is week on week (month to date: vs the same number of days before); YOY and 2YOY compare the same weekdays last year and two years ago. Kept out of the headline: ${esc(Object.entries(CTX).filter(([k])=>CATS[k]).map(([k])=>CATS[k]).join(', ')||'none')}.${CTX.lottery?' '+esc(CTX.lottery):''}">i</i></div><div class="big ${cls(A.vsPrev)}">${sgnPlain(A.vsPrev)}</div><div class="sub">${per==='mtd'?'vs the same number of days before':'vs the week before'} · ${COMB.length} topics</div>
+      <div class="rows"><div><span>YOY</span>${chip(A.vsLY)}</div><div><span>2YOY</span>${chip(A.vsLY2)}</div></div></div>`,
+    `<div class="card tile"><div class="lab">Calendar drivers · vs same ${per==='mtd'?'days':'week'} last year<i class="info" tabindex="0" data-tip="Paydays, bank and school holidays, Christmas and New Year, lottery jackpots and TV moments in this period against the same period last year. When they differ, the YOY comparison is not like for like. Demand Drivers has the detail.">i</i></div><div class="big" style="font-size:22px">${dDiff.length?'Not like for like':'Like for like'}</div><div class="sub">${dDiff.length?`${dDiff.length} calendar difference${dDiff.length>1?'s':''} vs last year`:'same calendar drivers as last year'}</div>
+      <div class="rows"><div><span>Weekends<i class="info" tabindex="0" data-tip="Weekends (Saturdays) in the period, last year in brackets. In gaming the number of weekends in a month (4 or 5) moves demand more than payday dates.">i</i></span><span>${dC.sat} <span class="muted">(LY ${dL.sat})</span></span></div><div><span>Month-end payday<i class="info" tabindex="0" data-tip="Whether the period includes the last Friday of the month (the main UK payday) and the weekend after it.">i</i></span><span>${dC.pay.length?'yes':'no'} <span class="muted">(LY ${dL.pay.length?'yes':'no'})</span></span></div>${dC.sgw.length||dL.sgw.length?`<div><span>Safer Gambling Week<i class="info" tabindex="0" data-tip="The UK industry's responsible gambling week. Its effect can lag into the weeks after: see Demand Drivers.">i</i></span><span>${dC.sgw.length?'yes':'no'} <span class="muted">(LY ${dL.sgw.length?'yes':'no'})</span></span></div>`:''}<div><span>Bank holidays<i class="info" tabindex="0" data-tip="England and Wales bank holidays, this period (last year in brackets).">i</i></span><span>${dC.bank.length} <span class="muted">(LY ${dL.bank.length})</span></span></div><div><span>School holiday days<i class="info" tabindex="0" data-tip="Typical England school holiday dates, approximate.">i</i></span><span>${dC.schoolDays} <span class="muted">(LY ${dL.schoolDays})</span></span></div><div><span>Top EuroMillions jackpot<i class="info" tabindex="0" data-tip="Biggest EuroMillions jackpot on offer in the period, against the same period last year.">i</i></span><span>${fmtGBP(dC.emTop&&dC.emTop.jackpot)} <span class="muted">(LY ${fmtGBP(dL.emTop&&dL.emTop.jackpot)})</span></span></div><div><span>TV show-days<i class="info" tabindex="0" data-tip="Show-days on air of big UK TV shows (Love Island, I&#39;m a Celebrity, Strictly, The Traitors, Big Brother and others), added up across shows, so two shows on the same night count twice. Approximate where not confirmed.">i</i></span><span>${dC.tvDays} <span class="muted">(LY ${dL.tvDays})</span></span></div></div></div>`].join('');
+  /* chart: simple daily values. Last completed week = last 8 weeks with the week shaded; month to date = this month */
+  const s=AGG; const pts=k=>s[k].map((y,i)=>({x:s.x(i),y})).slice(0,s.last+1).filter(p=>isFinite(p.y));
+  const hl = per==='mtd' ? null : [REF.x(A.a),REF.x(A.b)+DAY]; /* month to date: the whole chart is the period, so no shading */
+  const xmin = per==='mtd' ? REF.x(A.a) : REF.x(Math.max(0,A.a-49)), xmax = REF.x(A.b);
+  const inR=d=>d.filter(p=>p.x>=xmin&&p.x<=xmax);
+  lineChart(document.getElementById('ovChart'),[
+    {label:'This year',data:inR(pts('ty')),borderColor:SER[0],endLabel:'This year'},
+    {label:'Last year (same weekdays)',data:inR(pts('ly')),borderColor:css('--ink2'),borderDash:[2,3],borderWidth:1.6,endLabel:'Last year (dotted)'}],{daily:true,hl,xmin,xmax,tension:0,endLabels:true});
+  document.getElementById('ovChartTitle').firstChild.textContent = per==='mtd' ? `Combined Demand - ${HEADNAME}, daily: ${fmtM(REF.x(A.a))} to date vs last year` : `Combined Demand - ${HEADNAME}, daily: last 8 weeks vs last year`;
+  legend('ovLegend',[['This year, daily',SER[0]],['Dotted: the same weekdays last year (364 days earlier, so Mondays line up with Mondays)',css('--ink2')],...(per==='mtd'?[]:[['Selected week','rgba(235,104,52,.5)']]),...DRV_LEGEND]);
+  /* bullets */
+  const b=[];
+  b.push(`Combined demand (${HEADNAME.toLowerCase()}) is <b>${sgnPlain(A.vsPrev)}</b> ${vsPrevLabel(per)} and ${sgnPlain(A.vsLY)} against the same ${per==='mtd'?'days':'week'} last year.`);
+  const drv=wowDrivers(rows.filter(r=>COMB.some(t=>t.term===r.t)),A,per); if(drv) b.push(drv.html);
+  if(ok.length) b.push(`Strongest topic: <b>${esc(ok[0].label)}</b> ${sgnPlain(ok[0].st.vsLY)}. Weakest: <b>${esc(ok[ok.length-1].label)}</b> ${sgnPlain(ok[ok.length-1].st.vsLY)}.`);
+  if(!drv&&dDiff.length) b.push(`Calendar vs the same ${per==='week'?'week':'days'} last year: ${dDiff.join('; ')}.`); else if(!drv) b.push(`The calendar (weekends, payday, holidays, jackpots, TV) matches the same ${per==='week'?'week':'days'} last year, so YOY is like for like.`);
+  const lotT=(CFG.topics||[]).filter(t=>t.category==='lottery'&&aligned(t.term)).map(t=>periodStats(DD[t.term],per)).filter(Boolean);
+  if(lotT.length&&CTX.lottery){ const lv=mean(lotT.map(x=>x.vsLY)); if(isFinite(lv)&&Math.abs(lv)>=15) b.push(`Context: lottery search is ${sgnPlain(lv)} YOY${dC.emTop?` (top EuroMillions jackpot ${fmtGBP(dC.emTop.jackpot)})`:''}. Lottery sits outside the headline; a big jackpot can pull attention and spend from casino and gaming.`); }
+  if(estIn(A.a,A.b)) b.push(`Sunday ${fmtD(REF.x(EST),{day:'numeric',month:'short'})} is estimated: Google's data for it was not complete at refresh time.`);
+  const qs=queriesOf('__all').map(([q])=>({q,...qStats(q,per)})).filter(r=>r.sig!=='insufficient').sort((x,y)=>y.st.vsLY-x.st.vsLY);
+  if(false&&qs.length>1) b.push(`Queries: best <b>${esc(qs[0].q)}</b> ${sgnPlain(qs[0].st.vsLY)}, worst <b>${esc(qs[qs.length-1].q)}</b> ${sgnPlain(qs[qs.length-1].st.vsLY)} vs last year.`);
+  document.getElementById('ovBullets').innerHTML=b.map(x=>`<li>${x}</li>`).join('');
+  /* topic table: week-on-week, year-on-year, two-year-on-year */
+  const head=`<thead><tr><th>Topic</th><th class="num">${vsPrevLabel(per)}</th><th class="num">YOY</th><th class="num">2YOY</th><th>Signal</th></tr></thead>`;
+  const grp=[{label:`${HEADNAME} (Combined)`,st:A,sig:signal({...A,cur:99}),all:1}];
+  for(const [k,n,l] of AGGLIST.filter(x=>x[0]!=='__all')){ const st=periodStats(AGGS[k],per); grp.push({label:n,st,sig:signal({...st,cur:99}),cat:1}); grp.push(...rows.filter(r=>l.some(t=>t.term===r.t)).map(r=>({...r,label:'\u00a0\u00a0\u00a0'+r.label}))); }
+  const inGrp=new Set(AGGLIST.filter(x=>x[0]!=='__all').flatMap(x=>x[2].map(t=>t.term))); grp.push(...rows.filter(r=>!inGrp.has(r.t)));
+  document.getElementById('ovTopics').innerHTML=head+'<tbody>'+grp.map(r=>`<tr${r.all?' class="ours"':r.cat?' class="catrow"':''}><td>${r.cat?'<b>'+esc(r.label)+'</b>':esc(r.label)}${r.sig==='low'?' <span class="muted" title="Index under 3: read with care">(low index)</span>':''}</td><td class="num">${chip(r.st.vsPrev)}</td><td class="num">${chip(r.st.vsLY)}</td><td class="num">${chip(r.st.vsLY2)}</td><td>${SIG[r.sig]}</td></tr>`).join('')+'</tbody>';
+  /* queries (paged) */
+  OVERVIEW={per,A,rows,brows,qs,drv,dC,dL,dDiff};
+}
+/* ---------- pagination for long query lists (10 per page) ---------- */
+const PAGE={}, PAGE_SIZE=10;
+function paged(id, headHtml, rowHtml, key){
+  const el=document.getElementById(id), pg=document.getElementById(id+'Pager');
+  if(!PAGE[id]||PAGE[id].key!==key) PAGE[id]={key,p:0};
+  const pages=Math.max(1,Math.ceil(rowHtml.length/PAGE_SIZE)); const cur=Math.min(PAGE[id].p,pages-1); PAGE[id].p=cur;
+  el.innerHTML=headHtml+'<tbody>'+rowHtml.slice(cur*PAGE_SIZE,(cur+1)*PAGE_SIZE).join('')+'</tbody>';
+  if(!pg) return;
+  if(pages<2){ pg.innerHTML=`<span class="muted">${rowHtml.length} quer${rowHtml.length===1?'y':'ies'}</span>`; return; }
+  pg.innerHTML=`<span class="muted">${cur*PAGE_SIZE+1}–${Math.min(rowHtml.length,(cur+1)*PAGE_SIZE)} of ${rowHtml.length}</span>`+
+    `<button type="button" data-p="${cur-1}" ${cur===0?'disabled':''}>‹ Prev</button>`+
+    [...Array(pages).keys()].map(i=>`<button type="button" data-p="${i}" aria-pressed="${i===cur}">${i+1}</button>`).join('')+
+    `<button type="button" data-p="${cur+1}" ${cur===pages-1?'disabled':''}>Next ›</button>`;
+  pg.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{ PAGE[id].p=+btn.dataset.p; paged(id, headHtml, rowHtml, key); });
+}
+function queryTable(id, list, per, grouped, s){
+  const head=`<thead><tr><th>Query</th><th class="num">${per==='mtd'?'vs previous period':'vs previous week'}</th><th class="num">YOY</th><th class="num">2YOY</th><th>Signal</th></tr></thead>`;
+  const rows=list.map(([q,tl])=>({q,tl,...qStats(q,per,s)}));
+  rows.sort((x,y)=>(x.sig==='insufficient')-(y.sig==='insufficient') || (y.st.vsLY||-1e9)-(x.st.vsLY||-1e9));
+  const na=r=>r.sig==='insufficient';
+  const html=rows.map(r=>`<tr><td>${esc(r.q)} ${na(r)?'':r.st.vsLY>0?'<span class="up">▲</span>':'<span class="down">▼</span>'}${r.src==='weekly'?' '+WKPILL:''}${grouped?`<br><span class="muted" style="font-size:11px">${esc(r.tl)}</span>`:''}</td><td class="num">${na(r)?'–':chip(r.st.vsPrev)}</td><td class="num">${na(r)?'–':chip(r.st.vsLY)}</td><td class="num">${na(r)?'–':chip(r.st.vsLY2)}</td><td>${SIG[r.sig]}</td></tr>`);
+  paged(id, head, html, [per,s,list.map(x=>x[0]).join('|')].join('#'));
+}
+function brandChart(el, years, hi, legendId){
+  const brands=BRANDLIST.map(b=>b.term).filter(b=>BRANDS[b]); if(!brands.length) return;
+  const last=Math.max(...brands.map(b=>BRANDS[b][BRANDS[b].length-1].x)); const from=last-years*52*WEEK;
+  const order=[...brands].sort((a,b)=>(OURS.includes(a)||a===hi)-(OURS.includes(b)||b===hi)); /* coloured lines drawn last, on top */
+  lineChart(el, order.map(b=>({label:BLABEL[b]||b, data:complete(BRANDS[b]).filter(p=>p.x>=from), borderColor:bColor(b,hi), borderWidth:(OURS.includes(b)||b===hi)?2.4:1.3})), {xmin:from, fixtures:false});
+  legend(legendId, brands.map(b=>[BLABEL[b]||b, bColor(b,hi), !(OURS.includes(b)||b===hi)]));
+}
+
+/* ======================= calendar drivers in a period ======================= */
+/* What drove the move vs the previous week/period: the topics that moved most, and the calendar differences behind them */
+function wowDrivers(rows, A, per){
+  if(!A||!isFinite(A.vsPrev)) return null;
+  const [ca,cb] = per==='week' ? [REF.x(LASTW), REF.x(LASTW)+WEEK-1] : mtdRange(); const len=cb-ca+1;
+  const cur=drvPeriod(ca,cb), prev=drvPeriod(ca-len,cb-len), ly=drvPeriod(ca-YEAR,cb-YEAR);
+  const unit = per==='week'?'week':'period';
+  const up=A.vsPrev>=0;
+  const movers=rows.filter(r=>r.st&&isFinite(r.st.vsPrev)&&r.sig!=='insufficient'&&r.sig!=='low'&&(up?r.st.vsPrev>=15:r.st.vsPrev<=-15))
+    .sort((x,y)=>up?y.st.vsPrev-x.st.vsPrev:x.st.vsPrev-y.st.vsPrev).slice(0,3);
+  const join=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0]||'';
+  const lead=movers.slice(0,2), rest=movers.slice(2);
+  const why=calDiff(cur,prev,'prev',unit), lyNote=calDiff(cur,ly,'ly',unit);
+  if(!lead.length&&!why.length&&!lyNote.length) return null;
+  const leadTxt=lead.length?`, led by ${join(lead.map(r=>`<b>${esc(r.label)}</b> ${sgnPlain(r.st.vsPrev)}`))}`:'';
+  const restTxt=rest.length?` ${join(rest.map(r=>`${esc(r.label)} ${sgnPlain(r.st.vsPrev)}`))} also ${up?'rose':'fell'}.`:'';
+  const whyTxt=why.length?` Calendar: ${join(why)}.`:` Calendar: no payday, holiday, jackpot or TV difference from the ${unit} before.`;
+  const lyTxt=lyNote.length?` YOY: ${join(lyNote)}.`:` YOY is like for like on the calendar.`;
+  return {html:`<b>What drove it:</b> ${sgnPlain(A.vsPrev)} ${vsPrevLabel(per)}${leadTxt}.${whyTxt}${restTxt}${lyTxt}`};
+}
+const monthRange = (y,m) => [Date.UTC(y,m,1), Date.UTC(y,m+1,1)-1];
+function mtdRange(){ const {y,m}=curMonth(); return [Date.UTC(y,m,1), REF.x(REF.last)+DAY-1]; }
+const itip = t => `<i class="info" tabindex="0" data-tip="${esc(t)}">i</i>`;
+/* list of every driver in a period, by type */
+function drvListHtml(P, empty='No calendar drivers.'){
+  const li=(d,n,t,approx)=>`<li><span class="d">${d}</span><span class="n"><span class="dot" style="background:${DTYPES[t].col}"></span>${esc(n)}${approx?' <span class="pill">approx.</span>':''}</span></li>`;
+  const span=e=>e.e>e.s?`${fmtD(e.s)} – ${fmtD(e.e)}`:fmtD(e.s,{weekday:'short',day:'numeric',month:'short'});
+  const items=[...P.pay,...P.bank,...P.xmas,...P.school,...P.tv,...P.sgw,...P.flag].sort((a,b)=>a.s-b.s).map(e=>li(span(e),e.name+(e.sponsor?` (sponsor: ${e.sponsor})`:''),e.type,e.approx));
+  for(const d of [...P.em,...P.lo].sort((a,b)=>a.x-b.x)) items.push(li(fmtD(d.x,{weekday:'short',day:'numeric',month:'short'}),`${GAME[d.g]} draw: ${fmtGBP(d.jackpot)} jackpot, ${d.st==='W'?'won':d.st==='D'?'must be won (rolled down)':`rolled over${d.rolls?' ('+(d.rolls+1)+' in a row)':''}`}`, d.jackpot>=BIG_EM||d.st==='D'?'jackpot':'jackpot'));
+  return items.length?'<ul class="evlist m">'+items.join('')+'</ul>':`<p class="note">${empty}</p>`; }
+/* one-line summary of a period's calendar vs another */
+const calCount = P => ({pay:P.pay.length, bank:P.bank.length, school:P.schoolDays, xmas:P.xmasDays, tv:P.tvDays, em:P.emTop?P.emTop.jackpot:0});
+
+/* Google Trends "compare time periods" style chart: the period, the period before and the same weekdays last year.
+   Uses the exact Google compare pull when it covers this period (single topics), else the 120-day daily series. */
+function compareChart(el, legId, term, D, a, b, per){
+  const TCOL=[SER[0],'#e34948','#eda100'];
+  const old=Chart.getChart(el); if(old) old.destroy();
+  const rng=x=>{ const [p,q]=x.split(' '); return [Date.parse(p+'T00:00:00Z'),Date.parse(q+'T00:00:00Z')]; };
+  const rlab=x=>{ const [p,q]=rng(x); return `${fmtD(p)} – ${fmtDY(q)}`; };
+  const names=per==='mtd'?['Month to date','Period before','Same days last year']:['Selected week','Previous week','Same week last year'];
+  const c=isAgg(term)?null:(CMP[per]||{})[term]; let sets, labels, rl;
+  if(c&&c.v&&c.ranges&&c.ranges[0]===`${isoD(REF.x(a))} ${isoD(REF.x(b))}`){
+    sets=[c.v[0],c.v[1],c.v[2]]; rl=c.ranges.slice(0,3).map(rlab); const s0=rng(c.ranges[0])[0];
+    labels=c.v[0].map((_,k)=>fmtD(s0+k*DAY,{weekday:'short',day:'numeric',month:'short'}));
+  } else {
+    const len=b-a+1, r1=x=>Math.round(x*10)/10; sets=[D.ty.slice(a,b+1), D.ty.slice(Math.max(0,a-len),a), D.ly.slice(a,b+1)].map(x=>x.map(r1));
+    labels=sets[0].map((_,k)=>fmtD(REF.x(a+k),{weekday:'short',day:'numeric',month:'short'}));
+    rl=[[REF.x(a),REF.x(b)],[REF.x(a)-len*DAY,REF.x(a)-DAY],[REF.x(a)-YEAR,REF.x(b)-YEAR]].map(([p,q])=>`${fmtD(p)} – ${fmtDY(q)}`); }
+  new Chart(el,{type:'line',data:{labels,datasets:sets.map((d,k)=>({label:names[k],data:d,borderColor:TCOL[k],backgroundColor:TCOL[k],borderWidth:k?1.8:2.4,pointRadius:per==='mtd'?0:2.5,tension:0}))},
+    options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},
+      scales:{x:{grid:{display:false},border:{color:css('--axis')},ticks:{maxTicksLimit:per==='mtd'?8:7,maxRotation:0}},y:{beginAtZero:true,grid:{color:css('--grid')},border:{display:false},ticks:{maxTicksLimit:6}}},
+      plugins:{legend:{display:false},fixtures:{show:false},tooltip:{...tip(),callbacks:{title:it=>`Day ${it[0].dataIndex+1}`,label:it=>` ${names[it.datasetIndex]}: ${it.parsed.y}`}}}}});
+  legend(legId,names.map((n,k)=>[`${n} · ${rl[k]}`,TCOL[k]]));
+}
+
+/* ======================= 02 WEEKLY ======================= */
+const wkWeek=document.getElementById('wkWeek'), wkTopic=document.getElementById('wkTopic');
+wkWeek.innerHTML=[...WEEKS].reverse().map(s=>`<option value="${s}">${weekText(REF.x(s))}${estIn(s,s+6)?' (Sun est.)':''}</option>`).join('');
+wkTopic.innerHTML=topicOpts(true);
+[wkWeek,wkTopic].forEach(e=>e.onchange=()=>route());
+function renderWeekly(){
+  if(!WEEKS.length) return;
+  const s=+wkWeek.value, term=wkTopic.value, D=DOF(term), a=REF.x(s); const st=periodStats(D,'week',s); const sig=isAgg(term)?'normal':tsignal(st);
+  const name=aggName(term);
+  const dC=drvPeriod(a,a+WEEK-1), dP=drvPeriod(a-WEEK,a-1), dL=drvPeriod(a-YEAR,a-YEAR+WEEK-1), dDiff=calDiff(dC,dL,'ly','week');
+  document.getElementById('wkTiles').innerHTML=[
+    `<div class="card tile"><div class="lab">${esc(name)} · WOW</div><div class="big ${cls(st.vsPrev)}">${sgnPlain(st.vsPrev)}</div><div class="sub">${esc(weekText(a))} vs the week before${estIn(s,s+6)?' '+EST_PILL:''}</div></div>`,
+    `<div class="card tile"><div class="lab">YOY</div><div class="big ${cls(st.vsLY)}">${sgnPlain(st.vsLY)}</div><div class="sub">vs same week last year ${sig==='insufficient'?'(too sparse)':''}</div></div>`,
+    `<div class="card tile"><div class="lab">2YOY</div><div class="big ${cls(st.vsLY2)}">${sgnPlain(st.vsLY2)}</div><div class="sub">same weekdays, 728 days earlier</div></div>`,
+    `<div class="card tile"><div class="lab">Calendar drivers<i class="info" tabindex="0" data-tip="Month-end payday, bank holidays, school holiday days and the top EuroMillions jackpot this week, with the same week last year in brackets. Not like for like = at least one driver differs from last year.">i</i></div><div class="big" style="font-size:22px">${dDiff.length?'Not like for like':'Like for like'}</div><div class="sub">vs same week last year</div><div class="rows"><div><span>Month-end payday</span><span>${dC.pay.length?'yes':'no'} <span class="muted">(LY ${dL.pay.length?'yes':'no'})</span></span></div><div><span>Bank / school holiday days</span><span>${dC.bank.length} / ${dC.schoolDays} <span class="muted">(LY ${dL.bank.length} / ${dL.schoolDays})</span></span></div><div><span>Top EuroMillions</span><span>${fmtGBP(dC.emTop&&dC.emTop.jackpot)} <span class="muted">(LY ${fmtGBP(dL.emTop&&dL.emTop.jackpot)})</span></span></div></div></div>`].join('');
+  compareChart(document.getElementById('wkDay'),'wkDayLegend',term,D,s,s+6,'week');
+  document.getElementById('wkDayTitle').firstChild.textContent=`${name}: last week vs previous week vs same week last year`;
+  queryTable('wkTerms', queriesOf(term),'week',isAgg(term),s);
+  const pts=k=>D[k].map((y,i)=>({x:D.x(i),y})).slice(0,D.last+1).filter(p=>isFinite(p.y));
+  lineChart(document.getElementById('wkLong'),[{label:'This year',data:pts('ty'),borderColor:SER[0],endLabel:'This year'},{label:'Last year (same weekdays)',data:pts('ly'),borderColor:css('--ink2'),borderDash:[2,3],borderWidth:1.6,endLabel:'Last year (dotted)'}],{daily:true,hl:[a,a+WEEK],tension:0,endLabels:true});
+  document.getElementById('wkLongTitle').firstChild.textContent=`${name}: last 120 days, daily`;
+  legend('wkLongLegend',[['This year, daily',SER[0]],['Dotted: same weekdays last year',css('--ink2')],['Selected week','rgba(235,104,52,.5)'],...DRV_LEGEND]);
+  const dPrev=calDiff(dC,dP,'prev','week');
+  document.getElementById('wkDrv').innerHTML=`<p class="note">${dPrev.length?'Vs the week before: '+esc(dPrev.join('; '))+'.':'Same calendar drivers as the week before.'}</p>`+drvListHtml(dC);
+  document.getElementById('wkDrvLY').innerHTML=`<p class="note">${dDiff.length?esc(dDiff.join('; '))+'.':'Same calendar drivers as this week, so YOY is like for like.'}</p>`+drvListHtml(dL);
+}
+
+/* ======================= 03 MONTHLY ======================= */
+const moTopic=document.getElementById('moTopic'), moMonth=document.getElementById('moMonth');
+moTopic.innerHTML=topicOpts(true);
+const MONTHS = (()=>{ if(!REF) return []; const out=[]; for(let i=0;i<=REF.last;i++){ const d=new Date(REF.x(i)); if(d.getUTCDate()===1) out.push([d.getUTCFullYear(),d.getUTCMonth()]); } return out.reverse(); })();
+moMonth.innerHTML=MONTHS.map(([y,m],i)=>`<option value="${y}-${m}">${fmtM(Date.UTC(y,m,1))}${i===0&&monthStats(REF,y,m).b===REF.last&&new Date(REF.x(REF.last)+DAY).getUTCDate()!==1?' (month to date)':''}</option>`).join('');
+[moTopic,moMonth].forEach(e=>e.onchange=()=>route());
+function topicWeekly(term){ if(isAgg(term)){ const ss=(listOf(term)||[]).map(t=>groupSeries(G,'topic_'+t.id,t.term)).filter(Boolean); if(!ss.length) return null;
+    const base=ss.map(s=>mean(complete(s).slice(-104).map(p=>p.y))); return ss[0].map((p,k)=>({x:p.x,partial:p.partial,y:mean(ss.map((s,j)=>s[k]?s[k].y/base[j]*100:NaN))})); }
+  const t=TOPICS.find(x=>x.term===term); return t? groupSeries(G,'topic_'+t.id,t.term) : null; }
+function renderMonthly(){
+  if(!MONTHS.length) return;
+  const term=moTopic.value, D=DOF(term), [y,m]=moMonth.value.split('-').map(Number); const ms=monthStats(D,y,m,D.last); const name=aggName(term);
+  const mtd = ms && ms.b===D.last && new Date(D.x(D.last)+DAY).getUTCDate()!==1;
+  const days=ms?ms.b-ms.a+1:0;
+  /* MOM: same day numbers last month (e.g. 1-25 Nov vs 1-25 Oct; a full month vs the whole previous month) */
+  const pmLen=new Date(Date.UTC(y,m,0)).getUTCDate(), pa=ms?ms.a-pmLen:-1, pb=ms?pa+(mtd?Math.min(days,pmLen):pmLen)-1:-1;
+  const prev = ms&&pa>=0 ? avgRange(D.ty,pa,pb) : NaN;
+  const W=topicWeekly(term); const mon=W?monthlyAvg(W):[];
+  const thisM=mon.find(r=>r.y===y&&r.m===m), lyM=mon.find(r=>r.y===y-1&&r.m===m);
+  document.getElementById('moTiles').innerHTML=ms?[
+    `<div class="card tile"><div class="lab">${esc(name)} · ${fmtM(Date.UTC(y,m,1))}${mtd?' to date':''}</div><div class="big ${cls(ms.vsLY)}">${sgnPlain(ms.vsLY)}</div><div class="sub">vs same days last year (${fmtD(D.x(ms.a))} – ${fmtD(D.x(ms.b))})</div></div>`,
+    `<div class="card tile"><div class="lab">2YOY</div><div class="big ${cls(ms.vsLY2)}">${sgnPlain(ms.vsLY2)}</div><div class="sub">same weekdays</div></div>`,
+    `<div class="card tile"><div class="lab">MOM</div><div class="big ${cls(pct(ms.cur,prev))}">${isFinite(prev)?sgnPlain(pct(ms.cur,prev)):'n/a'}</div><div class="sub">${isFinite(prev)?`vs ${fmtD(D.x(pa))} – ${fmtD(D.x(pb))}`:'previous month not in daily data'}</div></div>`].join(''):'<div class="card empty">Month not covered by daily data.</div>';
+  const last24=mon.slice(-25);
+  barChart(document.getElementById('moLong'), last24.map(r=>fmtD(Date.UTC(r.y,r.m,1),{month:'short',year:'2-digit'})+(r.partial?' (MTD)':'')), [
+    {label:'Monthly average',data:last24.map(r=>r.v),backgroundColor:last24.map(r=>r.partial?css('--s2'):(r.y===y&&r.m===m?css('--s1'):'rgba(42,120,214,.55)')),borderRadius:3}]);
+  legend('moLongLegend',[['Monthly average',SER[0]],['Month to date (completed weeks)',css('--s2')]]);
+  document.getElementById('moLongTitle').firstChild.textContent=`${name}: monthly average, last 24 months`;
+  document.getElementById('moQueries').innerHTML=moQueryTable(queriesOf(term), y, m, isAgg(term));
+  if(ms){ const pts=k=>[...Array(ms.b-ms.a+1).keys()].map(i=>({x:D.x(ms.a+i),y:D[k][ms.a+i]}));
+    lineChart(document.getElementById('moDaily'),[{label:'This year',data:pts('ty'),borderColor:SER[0]},{label:'Last year',data:pts('ly'),borderColor:css('--comp'),borderDash:[5,4]},{label:'Two years ago',data:pts('ly2'),borderColor:css('--s4'),borderDash:[2,3],borderWidth:1.5}],{daily:true});
+    legend('moDailyLegend',[['This year',SER[0]],['Same weekdays last year',css('--comp')],['Two years ago',css('--s4')]]);
+    document.getElementById('moDailyTitle').firstChild.textContent=`${name}: ${fmtM(Date.UTC(y,m,1))}${mtd?' to date':''}, daily`; }
+}
+function monthlyAvg(W){ const by={}; for(const p of W){ const d=new Date(p.x+3*DAY); const k=d.getUTCFullYear()*12+d.getUTCMonth(); (by[k]=by[k]||{y:d.getUTCFullYear(),m:d.getUTCMonth(),vals:[],partial:false}); if(p.partial) by[k].partial=true; else by[k].vals.push(p.y); }
+  const ks=Object.keys(by).map(Number).sort((a,b)=>a-b); const lastK=ks[ks.length-1]; const nowK=new Date(NOW).getUTCFullYear()*12+new Date(NOW).getUTCMonth();
+  return ks.map(k=>({y:by[k].y,m:by[k].m,v:mean(by[k].vals),partial:k===nowK||(k===lastK&&by[k].partial)})).filter(r=>isFinite(r.v)); }
+function moQueryTable(list,y,m,grouped){
+  const rows=list.map(([q,tl])=>{ const ms=aligned(q)?monthStats(DD[q],y,m,DD[q].last):null; let st=ms, src='daily';
+    let sig=!ms||ms.zeroShare>0.25||ms.cur<3?'insufficient':(ms.vsLY>=15?'above':ms.vsLY<=-15?'below':'normal');
+    if(sig==='insufficient'){ const S=QW(q); const mons=[]; const [a,b]=monthRange(y,m); for(let x=a;x<=Math.min(b,REF.x(REF.last));x+=DAY) if(new Date(x).getUTCDay()===1 && x+6*DAY<=Math.min(b,REF.x(REF.last))) mons.push(x);
+      const w=mons.length?weeklyAt(S,mons[0],mons.length):null; if(w&&w.cur>=3&&w.zeros===0&&isFinite(w.vsLY)){ st=w; src='weekly'; sig=w.vsLY>=15?'above':w.vsLY<=-15?'below':'normal'; } }
+    return {q,tl,st,sig,src}; });
+  rows.sort((x,y)=>(x.sig==='insufficient')-(y.sig==='insufficient')||((y.st||{}).vsLY||-1e9)-((x.st||{}).vsLY||-1e9));
+  return `<thead><tr><th>Query</th><th class="num">YOY</th><th class="num">2YOY</th><th>Signal</th></tr></thead><tbody>`+rows.map(r=>`<tr><td>${esc(r.q)}${r.src==='weekly'?' '+WKPILL:''}${grouped?`<br><span class="muted" style="font-size:11px">${esc(r.tl)}</span>`:''}</td><td class="num">${r.sig==='insufficient'?'–':chip(r.st.vsLY)}</td><td class="num">${r.sig==='insufficient'?'–':chip(r.st.vsLY2)}</td><td>${SIG[r.sig]}</td></tr>`).join('')+'</tbody>';
+}
+
+/* ======================= 04 DEMAND DRIVERS ======================= */
+const drWeek=document.getElementById('drWeek'), drMonth=document.getElementById('drMonth'), drTopic=document.getElementById('drTopic');
+drWeek.innerHTML=[...WEEKS].reverse().map(s=>`<option value="${s}">${weekText(REF.x(s))}${estIn(s,s+6)?' (Sun est.)':''}</option>`).join('');
+drMonth.innerHTML=(REF?(()=>{ const out=[]; for(let i=0;i<=REF.last;i++){ const d=new Date(REF.x(i)); if(d.getUTCDate()===1) out.push([d.getUTCFullYear(),d.getUTCMonth(),i]); } return out.reverse(); })():[]).map(([y,m],k)=>`<option value="${y}-${m}">${fmtM(Date.UTC(y,m,1))}${k===0&&new Date(REF.x(REF.last)+DAY).getUTCDate()!==1?' (month to date)':''}</option>`).join('');
+drTopic.innerHTML=topicOpts(true);
+[drWeek,drMonth,drTopic].forEach(e=>e.onchange=()=>route());
+function renderDrivers(){
+  if(!REF||!WEEKS.length){ document.getElementById('drTiles').innerHTML='<div class="card empty">No topic data yet. Run the refresh.</div>'; return; }
+  const view=segVal('drView'); document.getElementById('drWeekCtl').style.display=view==='week'?'':'none'; document.getElementById('drMonthCtl').style.display=view==='month'?'':'none';
+  const term=drTopic.value, D=DOF(term), name=aggName(term);
+  let a,b,pa,pb,la,lb,title,prevLab,lyLab,st,PV,mtd=false;
+  if(view==='week'){ const s=+drWeek.value; a=REF.x(s); b=a+WEEK-1; pa=a-WEEK; pb=b-WEEK; la=a-YEAR; lb=b-YEAR; title=weekText(a); prevLab=`the week before (${fmtD(pa)} – ${fmtD(pb)})`; lyLab=`the same week last year (${fmtD(la)} – ${fmtDY(lb)})`; PV='WOW';
+    const w=periodStats(D,'week',s); st={vsPrev:w.vsPrev, vsLY:w.vsLY, vsLY2:w.vsLY2}; }
+  else { const [y,m]=drMonth.value.split('-').map(Number); const ms=monthStats(D,y,m,D.last); if(!ms){ document.getElementById('drTiles').innerHTML='<div class="card empty">Month not covered by daily data.</div>'; return; }
+    mtd = ms.b===D.last && new Date(D.x(D.last)+DAY).getUTCDate()!==1; const days=ms.b-ms.a+1; a=D.x(ms.a); b=D.x(ms.b)+DAY-1;
+    const pmLen=new Date(Date.UTC(y,m,0)).getUTCDate(); const pi=ms.a-pmLen, pj=pi+(mtd?Math.min(days,pmLen):pmLen)-1;
+    pa=Date.UTC(y,m-1,1); pb=pa+((mtd?Math.min(days,pmLen):pmLen))*DAY-1; la=Date.UTC(y-1,m,1); lb=la+days*DAY-1;
+    title=fmtM(a)+(mtd?' to date':''); prevLab=`${fmtD(pa)} – ${fmtD(pb)}`; lyLab=`${fmtD(la)} – ${fmtDY(lb)}`; PV='MOM';
+    st={vsPrev:pi>=0?pct(ms.cur,avgRange(D.ty,pi,pj)):NaN, vsLY:ms.vsLY, vsLY2:ms.vsLY2}; }
+  const c=drvPeriod(a,b), p=drvPeriod(pa,pb), l=drvPeriod(la,lb);
+  const unitTxt = view==='week'?'week':'month';
+  /* compare two counts: "2 (vs 1)" with a +/- tag */
+  const cmpN=(x,y,f=String)=>{ const d=x-y; return `<span>${f(x)} <span class="muted">(vs ${f(y)})</span> <span class="chip ${d>0?'up':d<0?'down':'flat'}">${d>0?'+'+f(d):d<0?'−'+f(-d):'same'}</span></span>`; };
+  const cmpG=(x,y)=>`<span>${fmtGBP(x)} <span class="muted">(vs ${fmtGBP(y)})</span> ${x&&y?chip(pct(x,y)):''}</span>`;
+  const row=(lab,tipTxt,val)=>`<div><span>${lab}${itip(tipTxt)}</span>${val}</div>`;
+  const tile=(lab,tipTxt,big,sub,rows)=>`<div class="card tile"><div class="lab">${lab}${itip(tipTxt)}</div><div class="big">${big}</div><div class="sub">${sub}</div><div class="rows">${rows.join('')}</div></div>`;
+  const PVt=`${PV}: compared with ${prevLab}.`, LYt=`YOY: compared with ${lyLab}.`;
+  const pd=c.pay.length?'month-end payday '+dayList(c.pay):'no month-end payday';
+  document.getElementById('drTiles').innerHTML=[
+    `<div class="card tile"><div class="lab">${esc(name)} demand${itip(`Google Trends, UK, for the selected topic in ${title}. ${PV} compares with ${prevLab}; YOY and 2YOY compare the same weekdays one and two years earlier. Use it to judge whether the drivers below moved search.`)}</div><div class="big ${cls(st.vsPrev)}">${sgnPlain(st.vsPrev)}</div><div class="sub">${PV} · ${esc(title)}</div>
+      <div class="rows">${row('YOY',`${esc(name)}: ${title} vs ${lyLab}.`,chip(st.vsLY))}${row('2YOY',`${esc(name)}: ${title} vs the same weekdays two years earlier.`,chip(st.vsLY2))}</div></div>`,
+    tile('Weekends','Weekends (Saturdays) in the period. For gaming, whether a month has 4 or 5 weekends moves demand more than payday dates, so this replaces the old payday count. The sub-line says whether the month-end payday (last Friday) and the weekend after it fall in the period.',
+      c.sat, esc(pd), [row(PV,`Weekends in ${title} vs ${prevLab}.`,cmpN(c.sat,p.sat)), row('YOY',`Weekends in ${title} vs ${lyLab}.`,cmpN(c.sat,l.sat))]),
+    tile('Bank holidays','England and Wales bank holidays (GOV.UK). Long weekends shift when and how much people play.',
+      c.bank.length, c.bank.length?esc(listNames(c.bank)):'none', [row(PV,`Bank holidays in ${title} vs ${prevLab}.`,cmpN(c.bank.length,p.bank.length)), row('YOY',`Bank holidays in ${title} vs ${lyLab}.`,cmpN(c.bank.length,l.bank.length))]),
+    tile('School holidays','Days of school holidays in the period, using typical England dates (they vary by council, so treat as approximate). Holidays change daily routines and screen time.',
+      c.schoolDays, c.school.length?esc(listNames(c.school,2))+' · days':'days · none', [row(PV,`School holiday days in ${title} vs ${prevLab}.`,cmpN(c.schoolDays,p.schoolDays)), row('YOY',`School holiday days in ${title} vs ${lyLab}.`,cmpN(c.schoolDays,l.schoolDays))]),
+    tile('Christmas &amp; New Year','Days of the 24 December to 1 January period that fall in the selected period. Christmas is a seasonal low for most gaming search and New Year a rebound, so it explains big swings.',
+      c.xmasDays, 'days in the period', [row(PV,`Christmas and New Year days in ${title} vs ${prevLab}.`,cmpN(c.xmasDays,p.xmasDays)), row('YOY',`Christmas and New Year days in ${title} vs ${lyLab}.`,cmpN(c.xmasDays,l.xmasDays))]),
+    tile('EuroMillions jackpot','The biggest EuroMillions jackpot on offer in the period (Tuesday and Friday draws) and how many times it had rolled over. Source: lottery.co.uk results archive. Big rollovers lift lottery and EuroMillions search.',
+      c.emTop?fmtGBP(c.emTop.jackpot):'–', c.emTop?`${c.em.length} draw${c.em.length===1?'':'s'}${c.emTop.rolls?` · ${c.emTop.rolls}x rollover jackpot`:''}${c.em.some(d=>d.st==='W')?' · won':''}`:'no draws in data', [row(PV,`Biggest EuroMillions jackpot in ${title} vs ${prevLab}.`,cmpG(c.emTop&&c.emTop.jackpot,p.emTop&&p.emTop.jackpot)), row('YOY',`Biggest EuroMillions jackpot in ${title} vs ${lyLab}.`,cmpG(c.emTop&&c.emTop.jackpot,l.emTop&&l.emTop.jackpot))]),
+    tile('Lotto jackpot','The biggest UK Lotto jackpot in the period (Wednesday and Saturday draws). A must-be-won draw (roll-down) happens when the jackpot hits its cap. Source: lottery.co.uk results archive.',
+      c.loTop?fmtGBP(c.loTop.jackpot):'–', c.loTop?`${c.lo.length} draw${c.lo.length===1?'':'s'}${c.loTop.rolls?` · ${c.loTop.rolls}x rollover jackpot`:''}${c.loMbw.length?' · must-be-won draw':''}`:'no draws in data', [row(PV,`Biggest Lotto jackpot in ${title} vs ${prevLab}.`,cmpG(c.loTop&&c.loTop.jackpot,p.loTop&&p.loTop.jackpot)), row('YOY',`Biggest Lotto jackpot in ${title} vs ${lyLab}.`,cmpG(c.loTop&&c.loTop.jackpot,l.loTop&&l.loTop.jackpot))]),
+    tile('TV shows','Show-days on air of big UK entertainment shows (Love Island, I\'m a Celebrity, Strictly, The Traitors, Big Brother, BGT, Gladiators, The Apprentice, Dancing on Ice, Eurovision), added up across shows, so two shows on the same night count twice. They compete for evening attention and carry heavy gaming advertising. Dates marked approx. are expected, not confirmed; edit them in config.json.',
+      c.tvDays, c.tv.length?esc(listNames(c.tv,2))+' · days':'days · none', [row(PV,`TV show-days in ${title} vs ${prevLab}.`,cmpN(c.tvDays,p.tvDays)), row('YOY',`TV show-days in ${title} vs ${lyLab}.`,cmpN(c.tvDays,l.tvDays))]),
+    tile('Safer Gambling Week','The UK industry\'s responsible gambling week (usually November). Shown with its lagged effect in the table below, because responsible-gambling messaging can hold search back in the weeks after, not just during.',
+      c.sgw.length?'Yes':'No', c.sgw.length?esc(listNames(c.sgw,1)):(l.sgw.length?'ran in the same period last year':'not in this period'), [row(PV,`Safer Gambling Week in ${title} vs ${prevLab}.`,cmpN(c.sgw.length,p.sgw.length)), row('YOY',`Safer Gambling Week in ${title} vs ${lyLab}.`,cmpN(c.sgw.length,l.sgw.length))])].join('');
+  /* chart: daily demand with the drivers drawn behind it */
+  const pts=k=>D[k].map((y,i)=>({x:D.x(i),y})).slice(0,D.last+1).filter(p=>isFinite(p.y));
+  const xmin = view==='week' ? Math.max(D.x(0), a-4*WEEK) : a, xmax = Math.min(D.x(D.last), view==='week' ? b+2*WEEK : b);
+  const inR=d=>d.filter(q=>q.x>=xmin&&q.x<=xmax);
+  lineChart(document.getElementById('drChart'),[{label:'This year',data:inR(pts('ty')),borderColor:SER[0],endLabel:'This year'},{label:'Same weekdays last year',data:inR(pts('ly')),borderColor:css('--ink2'),borderDash:[2,3],borderWidth:1.6,endLabel:'Last year (dotted)'}],{daily:true,hl:view==='week'?[a,b+1]:null,xmin,xmax,tension:0,endLabels:true});
+  document.getElementById('drChartTitle').firstChild.textContent=`${name}: daily demand with calendar drivers`;
+  legend('drLegend',[['This year, daily',SER[0]],['Dotted: same weekdays last year',css('--ink2')],...(view==='week'?[['Selected week','rgba(235,104,52,.5)']]:[]),...DRV_LEGEND]);
+  document.getElementById('drList').innerHTML=`<p class="note" style="margin:0 0 4px"><b>${esc(title)}</b></p>${drvListHtml(c)}<p class="note" style="margin:12px 0 4px"><b>Same ${unitTxt} last year</b> (${fmtD(la)} – ${fmtDY(lb)})</p>${drvListHtml(l)}`;
+  /* lift table over the 120-day daily window */
+  const types=['payday','bank','xmas','school','jackpot','tv','sgw'];
+  const fmtU=r=>r.n?`${chip(r.up)} <span class="muted">${r.n} day${r.n===1?'':'s'}</span>`:'<span class="muted">none in window</span>';
+  document.getElementById('drUplift').innerHTML=`<thead><tr><th>Driver</th><th class="num">This year${itip('Average demand on driver days against ordinary days: the same weekday within four weeks (eight for holidays and TV runs), leaving out other paydays, bank holidays, jackpot days and Christmas. Last 120 days of daily data for the selected topic.')}</th><th class="num">Last year${itip('The same calculation on last year\'s daily data for the same weekdays (364 days earlier), using last year\'s calendar.')}</th></tr></thead><tbody>`+
+    types.map(t=>`<tr><td><span class="dot" style="background:${DTYPES[t].col}"></span>${DTYPES[t].label}</td><td class="num">${fmtU(driverLift(D,t,'ty'))}</td><td class="num">${fmtU(driverLift(D,t,'ly'))}</td></tr>`).join('')+'</tbody>';
+  document.getElementById('drUpTitle').firstChild.textContent=`How much each driver lifts ${name}`;
+  document.getElementById('drUpNote').textContent=`Last 120 days (${fmtD(D.x(0))} – ${fmtDY(D.x(D.last))}). A small number of days makes a lift figure noisy.`;
+  /* lottery jackpots: last 120 days vs the same draws a year earlier */
+  const x0=D.x(0), x1=D.x(D.last)+DAY; const jp=(g,off)=>(DRAWS[g]||[]).filter(d=>d.x>=x0-off&&d.x<x1-off).map(d=>({x:d.x+off,y:d.jackpot/1e6}));
+  lineChart(document.getElementById('drLot'),[{label:'EuroMillions jackpot (£m)',data:jp('euromillions',0),borderColor:'#6250d6',stepped:true},{label:'EuroMillions, same draws last year (£m)',data:jp('euromillions',YEAR),borderColor:css('--comp'),borderDash:[5,4],stepped:true},{label:'Lotto jackpot (£m)',data:jp('lotto',0),borderColor:'#1baf7a',stepped:true}],{daily:true,fixtures:false,xmin:x0,xmax:x1,tension:0});
+  legend('drLotLegend',[['EuroMillions jackpot (£m)','#6250d6'],['EuroMillions, last year (£m)',css('--comp')],['Lotto jackpot (£m)','#1baf7a']]);
+  const dr=[...c.em,...c.lo].sort((x,y)=>x.x-y.x);
+  document.getElementById('drLotTable').innerHTML=dr.length?`<table><thead><tr><th>Draw</th><th>Game</th><th class="num">Jackpot</th><th>Result</th></tr></thead><tbody>`+dr.map(d=>`<tr><td>${fmtD(d.x,{weekday:'short',day:'numeric',month:'short'})}</td><td>${GAME[d.g]}</td><td class="num">${fmtGBP(d.jackpot)}</td><td>${d.st==='W'?'Won':d.st==='D'?'Must be won':`Rolled over${d.rolls?' ('+(d.rolls+1)+' in a row)':''}`}</td></tr>`).join('')+'</tbody></table>':'<p class="note">No draws in the data for this period.</p>';
+  /* coming up */
+  const t0=Date.UTC(new Date(NOW).getUTCFullYear(),new Date(NOW).getUTCMonth(),new Date(NOW).getUTCDate()), nxt=EVS.filter(e=>e.e>=t0&&e.s<=t0+56*DAY&&e.type!=='jackpot'&&e.type!=='payday');
+  document.getElementById('drNext').innerHTML=nxt.length?'<ul class="evlist m">'+nxt.map(e=>`<li><span class="d">${e.e>e.s?fmtD(e.s)+' – '+fmtD(e.e):fmtD(e.s,{weekday:'short',day:'numeric',month:'short'})}</span><span class="n"><span class="dot" style="background:${DTYPES[e.type].col}"></span>${esc(e.name)}${e.approx?' <span class="pill">approx.</span>':''}</span></li>`).join('')+'</ul>':'<p class="note">Nothing in the next 8 weeks.</p>';
+  document.getElementById('drHow').innerHTML=`<h3>Where the drivers come from</h3><ul class="bul">
+    <li><b>Weekends and payday:</b> worked out in the page. Months are compared on their number of weekends (4 or 5), which moves gaming more than payday dates; the month-end payday (last Friday) is flagged.</li>
+    <li><b>Safer Gambling Week:</b> dates in <code>config.json</code> under <code>drivers.safer_gambling_week</code>, with the during-and-after effect in its own table.</li>
+    <li><b>One-off moments</b> (for example a big game release): <code>drivers.flags</code>. They are flagged on the charts as anecdotal, not counted as regular drivers.</li>
+    <li><b>Bank holidays:</b> ${esc(DRV.bank_holidays_source||'GOV.UK')}, England and Wales.</li>
+    <li><b>School holidays:</b> typical England term dates, approximate (they vary by council). Edit them in <code>config.json</code> under <code>drivers.school_holidays</code>.</li>
+    <li><b>Christmas &amp; New Year:</b> 24 December to 1 January.</li>
+    <li><b>Lottery jackpots:</b> ${esc(DRV.lottery_source||'lottery.co.uk results archive')}, ${(DRAWS.euromillions||[]).length} EuroMillions and ${(DRAWS.lotto||[]).length} Lotto draws. A marker on the charts shows EuroMillions jackpots of ${fmtGBP(BIG_EM)} or more and Lotto must-be-won draws.</li>
+    <li><b>TV shows:</b> run dates of Love Island, I'm a Celebrity, Strictly Come Dancing, The Traitors (and Celebrity Traitors), Big Brother, Britain's Got Talent, Gladiators, The Apprentice, Dancing on Ice and the Eurovision final, in <code>config.json</code> under <code>drivers.tv_moments</code>. Dates marked approx. are expected, not confirmed. Sponsors, audiences and the search lift of each run are on the TV &amp; Events tab.</li>
+    <li>Drivers explain timing; they do not prove cause. Read them next to the demand change.</li></ul>`;
+  renderRising(); renderSgw(term, name);
+}
+/* rising games and topics: weekly momentum of every tracked topic, game title and provider */
+function renderRising(){
+  const rows=(CFG.topics||[]).map(t=>{ const s=groupSeries(G,'topic_'+t.id,t.term); if(!s) return null; const c=complete(s), L=c.length; if(L<60) return null;
+    const now=mean(c.slice(L-4).map(p=>p.y)), prev=mean(c.slice(L-12,L-4).map(p=>p.y)), ly=mean(c.slice(L-56,L-52).map(p=>p.y));
+    return {t, now, vsPrev:pct(now,prev), vsLY:pct(now,ly), sparse: !(now>=3) || c.slice(L-8).some(p=>p.y===0)}; }).filter(Boolean);
+  const score=r=>r.sparse?-1e9:Math.min(isFinite(r.vsPrev)?r.vsPrev:-1e9, isFinite(r.vsLY)?r.vsLY:-1e9);
+  rows.sort((a,b)=>score(b)-score(a));
+  const sig=r=>r.sparse?SIG.insufficient:(r.vsPrev>=15&&r.vsLY>=15)?'<span class="sig above">▲ Rising</span>':(r.vsPrev<=-15&&r.vsLY<=-15)?'<span class="sig below">▼ Falling</span>':SIG.normal;
+  document.getElementById('drRise').innerHTML=rows.length?`<thead><tr><th>Topic</th><th class="num">Last 4 wks vs 8 before</th><th class="num">vs same 4 wks LY</th><th>Signal</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${esc(r.t.label)}<br><span class="muted" style="font-size:11px">${esc(CATS[catOf(r.t)]||'')}</span></td><td class="num">${r.sparse?'–':chip(r.vsPrev)}</td><td class="num">${r.sparse?'–':chip(r.vsLY)}</td><td>${sig(r)}</td></tr>`).join('')+'</tbody>':'<tbody><tr><td class="muted">No weekly data yet.</td></tr></tbody>';
+  const seeds=(CFG.rising||{}).seeds||[];
+  const blocks=seeds.map(sd=>{ const R=REL[sd.term]; if(!R||!(R.rising||[]).length) return ''; return `<p class="note" style="margin:8px 0 2px"><b>${esc(sd.label)}</b></p>`+relList(R.rising,'rise',8); }).join('');
+  document.getElementById('drRiseRel').innerHTML=blocks||'<p class="note">Google\'s rising searches arrive with the next refresh.</p>';
+}
+/* Safer Gambling Week: the week itself and the three weeks after, against the six weeks before */
+function renderSgw(term, name){
+  const W=topicWeekly(term); const weeks=(DRV.safer_gambling_week||DCFG.safer_gambling_week||[]).map(w=>({...w, s:dParse(w.start), e:dParse(w.end||w.start)})).filter(w=>isFinite(w.s)&&w.s<NOW);
+  document.getElementById('drSgwTitle').firstChild.textContent=`Safer Gambling Week: ${name}, during and after`;
+  if(!W||!weeks.length){ document.getElementById('drSgw').innerHTML='<tbody><tr><td class="muted">No Safer Gambling Week dates or weekly data yet.</td></tr></tbody>'; document.getElementById('drSgwNote').textContent=''; return; }
+  document.getElementById('drSgw').innerHTML=`<thead><tr><th>Week</th><th class="num">During</th><th class="num">+1 wk</th><th class="num">+2 wks</th><th class="num">+3 wks</th></tr></thead><tbody>`+
+    weeks.slice().reverse().map(w=>`<tr><td>${esc(w.name)}<br><span class="muted" style="font-size:11px">${fmtD(w.s)} – ${fmtDY(w.e)}</span></td>${[0,1,2,3].map(k=>`<td class="num">${chip(eventLag(W,w,k))}</td>`).join('')}</tr>`).join('')+'</tbody>';
+  document.getElementById('drSgwNote').textContent='Weekly Google Trends (Sunday–Saturday weeks). Each cell is that week against the median of the six weeks before Safer Gambling Week. Lifts in the weeks after show any lagged effect; November also carries a seasonal rise into Christmas, so compare years with each other.';
+}
+
+/* ======================= 05 OUTLOOK ======================= */
+const fcTopic=document.getElementById('fcTopic'); fcTopic.innerHTML=topicOpts(true); fcTopic.onchange=()=>route();
+function renderOutlook(){
+  const term=fcTopic.value, s=topicWeekly(term); const name=aggName(term);
+  if(!s){ document.getElementById('fcTiles').innerHTML='<div class="card empty">No weekly data yet for this topic.</div>'; return; }
+  const f=forecast(s,26,2); const bt=backtest(s,26); const c=complete(s);
+  if(!f){ document.getElementById('fcTiles').innerHTML='<div class="card empty">Not enough history to forecast.</div>'; return; }
+  const next13=mean(f.points.slice(0,13).map(p=>p.y)), ly13=mean(c.slice(c.length-52+1, c.length-52+14).map(p=>p.y)), last13=mean(c.slice(-13).map(p=>p.y));
+  document.getElementById('fcTiles').innerHTML=[
+    `<div class="card tile"><div class="lab">${esc(name)}: next 13 weeks</div><div class="big ${cls(pct(next13,ly13))}">${sgnPlain(pct(next13,ly13))}</div><div class="sub">vs the same 13 weeks last year</div></div>`,
+    `<div class="card tile"><div class="lab">vs last 13 weeks</div><div class="big ${cls(pct(next13,last13))}">${sgnPlain(pct(next13,last13))}</div><div class="sub">seasonal lift or dip ahead</div></div>`,
+    `<div class="card tile"><div class="lab">Trend factor</div><div class="big">×${f.trend.toFixed(2)}</div><div class="sub">last 8 weeks vs the same weeks in prior years</div></div>`,
+    `<div class="card tile"><div class="lab">Back-test error</div><div class="big">${isFinite(bt)?bt.toFixed(0)+'%':'n/a'}</div><div class="sub">forecast made 26 weeks ago vs what happened</div></div>`].join('');
+  const from=c[c.length-1].x-52*WEEK;
+  lineChart(document.getElementById('fcChart'),[
+    {label:'Actual',data:c.filter(p=>p.x>=from),borderColor:SER[0]},
+    {label:'Forecast',data:f.points.map(p=>({x:p.x,y:p.y})),borderColor:css('--s2'),borderDash:[6,4]},
+    {label:'Range (high)',data:f.points.map(p=>({x:p.x,y:p.hi})),borderColor:'transparent',backgroundColor:'rgba(235,104,52,.12)',fill:'+1',hideTip:true,pointRadius:0},
+    {label:'Range (low)',data:f.points.map(p=>({x:p.x,y:p.lo})),borderColor:'transparent',hideTip:true,pointRadius:0}],{today:true});
+  legend('fcLegend',[['Actual (weekly)',SER[0]],['Forecast',css('--s2')],['Range from the two previous years','rgba(235,104,52,.35)']]);
+  document.getElementById('fcTitle').firstChild.textContent=`${name}: 26-week outlook`;
+  document.getElementById('fcHow').innerHTML=`<p><b>What it is:</b> an estimate of Google Trends interest in the topic for each of the next 26 weeks, on the same scale as the weekly history. Use it to time content, link-building and campaigns.</p>
+    <p><b>How it is made:</b> for each future week it takes the same week in the last two years (with the weeks either side, to smooth out one-offs), averages them, and multiplies by a trend factor: how the last 8 weeks compare with the same 8 weeks in those years (capped between ×0.5 and ×2). The band shows the range the two years imply.</p>
+    <p><b>Limits:</b> it does not know about dates that move year to year (for example Easter, or where paydays and bank holidays fall) and will miss one-off news such as a record jackpot. The back-test shows how far a forecast made 26 weeks ago was from what happened.</p>`;
+  const peaks=[...f.points].sort((a,b)=>b.y-a.y).slice(0,5).sort((a,b)=>a.x-b.x);
+  document.getElementById('fcPeaks').innerHTML='<ul class="evlist">'+peaks.map(p=>`<li><span class="d">w/c ${fmtDY(p.x)}</span><span class="n">${eventsAt(p.x,p.x+WEEK-1,['payday','jackpot','school']).map(e=>esc(e.name)).join(', ')||'<span class="muted">seasonal high</span>'}</span><b>${p.y.toFixed(0)}</b></li>`).join('')+'</ul>';
+}
+
+/* ======================= 05 TV & EVENTS / 06 BRAND: shared weekly helpers ======================= */
+const BKIND = Object.fromEntries(BRANDLIST.map(b=>[b.term,b.kind||'operator']));
+/* several weekly series on one footing: each indexed to its own last-two-years average = 100, then averaged by week */
+function weeklyAgg(ss){ ss=ss.filter(Boolean); if(!ss.length) return null; const base=ss.map(s=>mean(complete(s).slice(-104).map(p=>p.y)));
+  const ref=ss.reduce((a,b)=>a.length>=b.length?a:b); const maps=ss.map(s=>new Map(s.map(p=>[p.x,p])));
+  return ref.map(p=>({x:p.x, partial:maps.some(m=>(m.get(p.x)||{}).partial), y:mean(maps.map((m,j)=>{ const q=m.get(p.x); return q&&base[j]>0?q.y/base[j]*100:NaN; }))})).filter(p=>isFinite(p.y)); }
+const BRAND_SETS = {__ours:['Our gaming brands (combined)', b=>OURS.includes(b)], __ops:['All operators (combined)', b=>BKIND[b]!=='competition'], __comp:['Prize-competition brands (combined)', b=>BKIND[b]==='competition']};
+function brandWeekly(key){ if(BRAND_SETS[key]) return weeklyAgg(Object.keys(BRANDS).filter(BRAND_SETS[key][1]).map(b=>BRANDS[b])); return BRANDS[key]||null; }
+const brandName = key => BRAND_SETS[key] ? BRAND_SETS[key][0] : (BLABEL[key]||key);
+const rebaseW = (s, from) => { if(!s) return []; const c=complete(s).filter(p=>p.x>=from); const m=mean(c.map(p=>p.y)); return m>0?c.map(p=>({x:p.x,y:p.y/m*100})):[]; };
+const confPill = r => r ? `<span class="pill${r.confidence==='high'?'':' warnp'}" title="${esc(r.note||'')}">${esc(r.confidence||'unverified')}</span>` : '';
+const srcLink = r => r&&r.source ? ` <a href="${esc(r.source)}" target="_blank" rel="noopener" class="muted" style="font-size:11px">source</a>` : '';
+const viewTxt = v => !v ? '<span class="muted">–</span>' : `<span title="${esc(v.rows||v.name||'')}${v.basis?' · '+esc(v.basis):''}">${v.avg_viewers_m!==null&&isFinite(v.avg_viewers_m)?v.avg_viewers_m.toFixed(1)+'m':'<span class="muted">n/a</span>'}</span>${v.confidence==='low'?' <span class="pill warnp" title="Low confidence">low</span>':''}${v.peak_viewers_m?` <span class="muted">(peak ${(+v.peak_viewers_m).toFixed(1)}m)</span>`:''}${v.basis==='estimate'?' <span class="pill warnp" title="Rough estimate, not a published figure">est.</span>':''}${srcLink(v)}`;
+const atlEv = r => ({type:'atl', name:`${r.brand}: ${r.what}`, s:r.s, e:r.e, approx:r.dates_approx, col:'#eb6834'});
+
+/* ======================= 05 TV & EVENTS ======================= */
+const evTopic=document.getElementById('evTopic'), evBrand=document.getElementById('evBrand');
+evTopic.innerHTML=topicOpts(true);
+evBrand.innerHTML=Object.entries(BRAND_SETS).map(([k,[n]])=>`<option value="${k}">${esc(n)}</option>`).join('')+'<optgroup label="Brands">'+BRANDLIST.map(b=>`<option value="${esc(b.term)}">${esc(b.label)}</option>`).join('')+'</optgroup>';
+[evTopic,evBrand].forEach(e=>e.onchange=()=>route());
+function renderEvents(){
+  const term=evTopic.value, name=aggName(term), bk=evBrand.value, bname=brandName(bk);
+  const W=topicWeekly(term), B=brandWeekly(bk);
+  if(!W){ document.getElementById('evTiles').innerHTML='<div class="card empty">No weekly data yet for this topic.</div>'; return; }
+  const c=complete(W); const last=c[c.length-1].x, from=last-104*WEEK;
+  const tvs=EVS.filter(e=>e.type==='tv'&&e.s<=last&&e.e>=c[0].x).sort((a,b)=>b.s-a.s);
+  const evs=EVT.filter(e=>e.s<=last&&e.e>=c[0].x).slice().reverse();
+  const tvL=tvs.map(e=>({e, t:flightStats(W,e), b:flightStats(B,e)})), evL=evs.map(e=>({e, lift:eventUplift(W,e,6)}));
+  const best=[...evL].filter(r=>isFinite(r.lift)).sort((a,b)=>b.lift-a.lift)[0];
+  const spons=tvs.filter(e=>e.sponsor).length;
+  document.getElementById('evTiles').innerHTML=[
+    `<div class="card tile"><div class="lab">${esc(name)}: average lift during TV runs${itip('Average weekly demand while a big TV show is on air, against the six weeks before each run, averaged over every run in the data.')}</div><div class="big ${cls(mean(tvL.map(r=>r.t.lift)))}">${sgnPlain(mean(tvL.map(r=>r.t.lift)))}</div><div class="sub">${tvL.length} TV runs</div></div>`,
+    `<div class="card tile"><div class="lab">${esc(bname)}: lift during sponsored runs${itip('The selected brand (or brand group) during TV runs that have a gambling or gaming sponsor, against the six weeks before.')}</div><div class="big ${cls(mean(tvL.filter(r=>r.e.sponsor).map(r=>r.b.lift)))}">${sgnPlain(mean(tvL.filter(r=>r.e.sponsor).map(r=>r.b.lift)))}</div><div class="sub">${spons} sponsored run${spons===1?'':'s'}</div></div>`,
+    `<div class="card tile"><div class="lab">Biggest event week · ${esc(name)}${itip('The sporting or seasonal event week with the biggest lift against the six weeks before, for the selected topic.')}</div><div class="big ${best?cls(best.lift):''}" style="font-size:24px">${best?sgnPlain(best.lift):'–'}</div><div class="sub">${best?esc(best.e.name):'no events in the data'}</div></div>`,
+    `<div class="card tile"><div class="lab">Events back-tested${itip('Boxing, football finals, racing and Christmas, from config.json under events.')}</div><div class="big">${evL.length}</div><div class="sub">${evL.filter(r=>r.e.view).length} with an audience figure</div></div>`].join('');
+  const evShow = EVT.filter(e=>e.kind!=='seasonal');
+  lineChart(document.getElementById('evChart'),[
+    {label:name,data:rebaseW(W,from),borderColor:SER[0],endLabel:name.length>18?name.slice(0,17)+'…':name},
+    {label:bname,data:rebaseW(B,from),borderColor:css('--s2'),borderWidth:1.8,endLabel:bname.length>18?bname.slice(0,17)+'…':bname}],{xmin:from,tension:.2,fxList:EVS.filter(e=>e.type==='tv'||e.type==='xmas'||e.type==='sgw'),fxExtra:evShow,endLabels:true});
+  document.getElementById('evChartTitle').firstChild.textContent=`${name} and ${bname}: weekly, last two years, with TV runs and events`;
+  legend('evLegend',[[`${name} (indexed, average = 100)`,SER[0]],[`${bname} (indexed, average = 100)`,css('--s2')],['TV runs, events and Christmas are named on the chart','transparent']]);
+  document.getElementById('evTv').innerHTML=`<thead><tr><th>TV run</th><th>Dates</th><th>Sponsor</th><th class="num">Audience (avg)</th><th class="num">${esc(name)} lift</th><th class="num">${esc(name)} YOY</th><th class="num">${esc(bname)} lift</th></tr></thead><tbody>`+
+    tvL.map(({e,t,b})=>{ const sp=sponsorsOf(e); return `<tr><td>${esc(e.name)}${e.approx?' <span class="pill">approx.</span>':''}</td><td>${fmtD(e.s)} – ${fmtDY(e.e)}</td><td>${sp.length?sp.map(r=>esc(r.brand)+' '+confPill(r)+srcLink(r)).join('<br>'):'<span class="muted">none found</span>'}</td><td class="num">${viewTxt(viewersOf(e))}</td><td class="num">${chip(t.lift)}</td><td class="num">${chip(t.yoy)}</td><td class="num">${chip(b.lift)}</td></tr>`; }).join('')+'</tbody>';
+  /* event back-test across the headline, main categories and brand groups */
+  const cols=[['__all',HEADNAME],...['casino','slots','bingo','promotions'].filter(k=>AGGS['__cat_'+k]).map(k=>['__cat_'+k,CATS[k]])];
+  const colS=cols.map(([k])=>topicWeekly(k)); const bS=[brandWeekly('__ours'),brandWeekly('__comp')];
+  const rows=evs.map(e=>({e, v:colS.map(s=>s?eventUplift(s,e,6):NaN), b:bS.map(s=>s?eventUplift(s,e,6):NaN)}));
+  document.getElementById('evBt').innerHTML=`<thead><tr><th>Event</th><th>Date</th><th class="num">Audience</th>${cols.map(([,n])=>`<th class="num">${esc(n)}</th>`).join('')}<th class="num">Our brands</th><th class="num">Competitions</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${esc(r.e.name)} ${r.e.confidence&&r.e.confidence!=='high'?confPill(r.e):''}</td><td>${r.e.e>r.e.s?fmtD(r.e.s)+' – '+fmtDY(r.e.e):fmtDY(r.e.s)}</td><td class="num">${viewTxt(r.e.view)}</td>${r.v.map(v=>`<td class="num">${chip(v)}</td>`).join('')}${r.b.map(v=>`<td class="num">${chip(v)}</td>`).join('')}</tr>`).join('')+'</tbody>';
+  const withV=rows.filter(r=>r.e.view&&isFinite(r.e.view.avg_viewers_m||r.e.view.peak_viewers_m));
+  const aud=withV.map(r=>+(r.e.view.avg_viewers_m||r.e.view.peak_viewers_m)); const rH=pearson(aud,withV.map(r=>r.v[0])), rB=pearson(aud,withV.map(r=>r.b[0]));
+  document.getElementById('evBtNote').innerHTML=`Weekly Google Trends (Sunday–Saturday weeks): the event week against the median of the six weeks before. Audience vs lift across ${withV.length} events with an audience figure: R² ${isFinite(rH)?(rH*rH).toFixed(2):'n/a'} for the headline and ${isFinite(rB)?(rB*rB).toFixed(2):'n/a'} for our brands${isFinite(rH)?` (bigger audiences go with ${rH>0?'bigger':'smaller'} lifts)`:''}. With this few events it is indicative only. Christmas is seasonal and moves every category, so read it apart.`;
+}
+
+/* ======================= 06 BRAND ======================= */
+const brHi=document.getElementById('brHi');
+brHi.innerHTML='<option value="">None (our brands in colour)</option>'+BRANDLIST.map(b=>`<option value="${esc(b.term)}">${esc(b.label)}</option>`).join('');
+const firstAtl = ATL.find(r=>BRANDS[r.brand_term]); if(firstAtl) brHi.value=firstAtl.brand_term;
+brHi.onchange=()=>route();
+const relList=(list,kind,max=12)=>{ const l=cleanRelated(list).map(([q,v])=>[clean(q),v]).filter(([q])=>q); return l.length?'<ul class="evlist m">'+l.slice(0,max).map(([q,v])=>`<li><span class="n">${esc(q)}</span><b class="${kind==='rise'?'up':''}">${esc(kind==='rise'?clean(v):v)}</b></li>`).join('')+'</ul>':'<p class="note">Google returned no related queries.</p>'; };
+function renderBrand(){
+  const brands=BRANDLIST.map(b=>b.term).filter(b=>BRANDS[b]);
+  if(!brands.length){ document.getElementById('brTiles').innerHTML='<div class="card empty">Brand data arrives with the next refresh (one weekly Google request per five brands).</div>'; return; }
+  const yrs=+segVal('brRange'), set=segVal('brSet'), hi=brHi.value||null;
+  const shown=brands.filter(b=>set==='all'||BKIND[b]===set||(set==='operator'&&BKIND[b]!=='competition'));
+  const last=Math.max(...shown.map(b=>BRANDS[b][BRANDS[b].length-1].x)); const from=last-yrs*52*WEEK;
+  const order=[...shown].sort((a,b)=>(OURS.includes(a)||a===hi)-(OURS.includes(b)||b===hi));
+  const col=b=> b===hi ? css('--s8') : BKIND[b]==='competition' ? css('--s7') : (BCOL[b]||css('--comp'));
+  const strong=b=>OURS.includes(b)||b===hi;
+  lineChart(document.getElementById('brChart'), order.map(b=>({label:BLABEL[b]||b, data:complete(BRANDS[b]).filter(p=>p.x>=from), borderColor:col(b), borderWidth:strong(b)?2.4:1.3})),
+    {xmin:from, fxList:[], fxExtra:hi?ATL.filter(r=>r.brand_term===hi).map(atlEv):[]});
+  legend('brLegend', shown.map(b=>[BLABEL[b]||b, col(b), !strong(b)]).concat(hi&&ATL.some(r=>r.brand_term===hi)?[[`${BLABEL[hi]||hi} ATL flights (shaded, named)`,'rgba(235,104,52,.5)']]:[]));
+  document.getElementById('brChartTitle').firstChild.textContent=`Brand demand (Google Trends), weekly, last ${yrs} year${yrs>1?'s':''}`;
+  /* tiles */
+  const y4=key=>{ const s=brandWeekly(key); return s?yoy(s,4).chg:NaN; };
+  const rowsW=brands.map(b=>{ const s=BRANDS[b]; const y=yoy(s,4); return {b, label:BLABEL[b]||b, kind:BKIND[b], ours:OURS.includes(b), lvl:y.now, lvlYoY:y.chg, mom:momentum(s,13), y52:momentum(s,52)}; });
+  const riser=[...rowsW].filter(r=>isFinite(r.mom)&&r.lvl>=3).sort((a,b)=>b.mom-a.mom)[0];
+  document.getElementById('brTiles').innerHTML=[
+    `<div class="card tile"><div class="lab">Our gaming brands · 4 weeks vs LY${itip(`${OURS.map(x=>BLABEL[x]||x).join(', ')}: each indexed to itself, then averaged. Last 4 completed weeks against the same weeks last year.`)}</div><div class="big ${cls(y4('__ours'))}">${sgnPlain(y4('__ours'))}</div><div class="sub">${OURS.length} brands</div></div>`,
+    `<div class="card tile"><div class="lab">Prize-competition brands · 4 weeks vs LY${itip('Elite Competitions, Omaze, 7days Performance, BOTB and Raffily, each indexed to itself, then averaged.')}</div><div class="big ${cls(y4('__comp'))}">${sgnPlain(y4('__comp'))}</div><div class="sub">${brands.filter(b=>BKIND[b]==='competition').length} brands</div></div>`,
+    `<div class="card tile"><div class="lab">Fastest riser · 13-week momentum${itip('The brand whose last 13 weeks grew most against the 13 before (brands with a level under 3 left out).')}</div><div class="big ${riser?cls(riser.mom):''}" style="font-size:24px">${riser?esc(riser.label):'–'}</div><div class="sub">${riser?sgnPlain(riser.mom):''}</div></div>`,
+    `<div class="card tile"><div class="lab">ATL flights tracked${itip('Sponsorships and TV campaigns in config.json (atl), with how many are high confidence.')}</div><div class="big">${ATL.length}</div><div class="sub">${ATL.filter(r=>r.confidence==='high').length} high confidence · ${ATL.filter(r=>r.confidence!=='high').length} to verify</div></div>`].join('');
+  const lsig=v=>!isFinite(v)?'insufficient':v>=15?'above':v<=-15?'below':'normal';
+  rowsW.sort((x,y)=>(y.lvl||0)-(x.lvl||0));
+  document.getElementById('brTable').innerHTML=`<thead><tr><th>Brand</th><th class="num">4-wk level</th><th class="num">vs LY</th><th class="num">13-wk momentum</th><th class="num">52 wks vs previous 52</th><th>Signal</th></tr></thead><tbody>`+
+    rowsW.map(r=>`<tr${r.ours?' class="ours"':''}><td><span class="dot" style="background:${col(r.b)}"></span>${esc(r.label)}${r.kind==='competition'?' <span class="pill">competition</span>':''}${AMBIG.includes(r.b)?' <span class="pill" title="The name has other meanings, so the numbers run high">ambiguous</span>':''}</td><td class="num">${isFinite(r.lvl)?r.lvl.toFixed(1):'–'}</td><td class="num">${chip(r.lvlYoY)}</td><td class="num">${chip(r.mom)}</td><td class="num">${chip(r.y52)}</td><td>${SIG[lsig(r.lvlYoY)]}</td></tr>`).join('')+'</tbody>';
+  /* ATL table */
+  const atlRows=[...ATL].sort((a,b)=>b.s-a.s).map(r=>{ const f=flightStats(BRANDS[r.brand_term], r); const v=r.show?viewersOf({name:r.show+' '+new Date(r.s).getUTCFullYear(), s:r.s, e:r.e})||viewersOf({name:r.show, s:r.s, e:r.e}):null; return {r,f,v}; });
+  document.getElementById('brAtl').innerHTML=atlRows.length?`<thead><tr><th>Brand</th><th>Sponsorship / campaign</th><th>Dates</th><th>Confidence</th><th class="num">Audience</th><th class="num">Branded search lift</th><th class="num">YOY</th></tr></thead><tbody>`+
+    atlRows.map(({r,f,v})=>`<tr><td>${esc(r.brand)}</td><td>${esc(r.what)}<br><span class="muted" style="font-size:11px">${esc((r.type||'').replace(/_/g,' '))}${r.note?' · '+esc(r.note):''}</span></td><td>${fmtD(r.s)} – ${fmtDY(r.e)}${r.dates_approx?' <span class="pill">approx.</span>':''}</td><td>${confPill(r)}${srcLink(r)}</td><td class="num">${viewTxt(v)}</td><td class="num">${BRANDS[r.brand_term]?chip(f.lift):'<span class="muted" title="Brand not in the tracked list">not tracked</span>'}</td><td class="num">${BRANDS[r.brand_term]?chip(f.yoy):''}</td></tr>`).join('')+'</tbody>':'<tbody><tr><td class="muted">No sponsorships in config.json yet.</td></tr></tbody>';
+  /* does ATL move branded search: R² against an on-air indicator, plain and audience-weighted */
+  const corr=[...new Set(ATL.map(r=>r.brand_term))].filter(b=>BRANDS[b]).map(b=>{ const c=complete(BRANDS[b]).slice(-156); const fl=ATL.filter(r=>r.brand_term===b);
+    const on=c.map(p=>fl.some(r=>weekOverlaps(p.x,r))?1:0); const aw=c.map(p=>{ const hit=fl.filter(r=>weekOverlaps(p.x,r)); if(!hit.length) return 0; const vs=hit.map(r=>{ const v=r.show?viewersOf({name:r.show,s:r.s,e:r.e}):null; return v&&isFinite(v.avg_viewers_m)?+v.avg_viewers_m:NaN; }).filter(isFinite); return vs.length?Math.max(...vs):1; });
+    const y=c.map(p=>p.y); const r1=pearson(on,y), r2=pearson(aw,y); const lifts=fl.map(r=>flightStats(BRANDS[b],r).lift).filter(isFinite);
+    return {b, n:fl.length, weeks:on.reduce((a,x)=>a+x,0), r1, r2, lift:mean(lifts)}; }).sort((a,b)=>(b.r1||0)-(a.r1||0));
+  const r2f=r=>!isFinite(r)?'–':((r*r)<0.01?'&lt;0.01':(r*r).toFixed(2))+(r<0?' <span class="muted">(neg.)</span>':'');
+  document.getElementById('brCorr').innerHTML=corr.length?`<thead><tr><th>Brand</th><th class="num">Flights</th><th class="num">On-air weeks</th><th class="num">Avg lift</th><th class="num">R² on air</th><th class="num">R² audience-weighted</th></tr></thead><tbody>`+
+    corr.map(r=>`<tr><td>${esc(BLABEL[r.b]||r.b)}</td><td class="num">${r.n}</td><td class="num">${r.weeks}</td><td class="num">${chip(r.lift)}</td><td class="num">${r2f(r.r1)}</td><td class="num">${r2f(r.r2)}</td></tr>`).join('')+'</tbody>':'<tbody><tr><td class="muted">Needs sponsorships for tracked brands and brand data.</td></tr></tbody>';
+  document.getElementById('brCorrNote').textContent='Last 156 weeks of weekly Google Trends per brand. R² near 0: being on air does not line up with branded search; above about 0.3: a clear association. "neg." means search was lower in on-air weeks. Audience weights use the show\'s average audience where known (1 where unknown).';
+  /* wallet share */
+  const comp=brandWeekly('__comp'), gam=topicWeekly('__all');
+  const yoyS=s=>{ const c=complete(s||[]); return c.map((p,i)=>i>=55?{x:p.x,y:pct(mean(c.slice(i-3,i+1).map(q=>q.y)),mean(c.slice(i-55,i-51).map(q=>q.y)))}:null).filter(p=>p&&isFinite(p.y)); };
+  const cy=yoyS(comp), gy=yoyS(gam); const wf=last-104*WEEK;
+  if(cy.length&&gy.length){
+    lineChart(document.getElementById('brWallet'),[{label:'Competition brands YOY',data:cy.filter(p=>p.x>=wf),borderColor:css('--s7'),endLabel:'Competitions'},{label:`${HEADNAME} YOY`,data:gy.filter(p=>p.x>=wf),borderColor:SER[0],endLabel:'Gaming'}],{xmin:wf,fixtures:false,yFree:true,yPct:true,endLabels:true});
+    legend('brWalletLegend',[['Prize-competition brands, YOY % (4-week average)',css('--s7')],[`Gaming headline (${HEADNAME}), YOY % (4-week average)`,SER[0]]]);
+    const gm=new Map(gy.map(p=>[p.x,p.y])); const pairs=cy.filter(p=>p.x>=wf&&gm.has(p.x)); const r=pearson(pairs.map(p=>p.y),pairs.map(p=>gm.get(p.x)));
+    const cl=cy[cy.length-1], gl=gy[gy.length-1];
+    document.getElementById('brWalletNote').innerHTML=`Now: competitions ${sgnPlain(cl.y)} YOY, gaming ${sgnPlain(gl.y)} YOY. Over the last two years Pearson r = <b>${isFinite(r)?r.toFixed(2):'n/a'}</b>${isFinite(r)?(r<=-0.3?': when competition brands grow, gaming tends to contract, which supports the wallet-share story.':r>=0.3?': the two move together, so this looks like a shared market trend rather than wallet share moving across.':': no clear link either way.'):''}`;
+  } else document.getElementById('brWalletNote').textContent='Needs a year of weekly data for the competition brands.';
+  document.getElementById('brNotes').innerHTML=[
+    'Brand demand (Google Trends) is interest in each brand name relative to the other brands. It is not market share and not Share of Search, which is a separate metric from Google\'s own data.',
+    `All ${brands.length} brands sit on one scale: the weekly Google requests are joined through ${esc(BLABEL[CFG.anchor]||CFG.anchor||'the anchor brand')}, which appears in each.`,
+    `Ambiguous names (${AMBIG.map(x=>esc(BLABEL[x]||x)).join(', ')}) have other meanings, so their numbers run high.`,
+    `${esc(PORT)}: ${OURS.map(x=>esc(BLABEL[x]||x)).join(', ')}.`,
+    'Sponsorship and campaign rows are researched from public reports: high = confirmed by the broadcaster or brand; medium = reported by trade press; low = unconfirmed. Edit them in config.json under atl.'].map(x=>`<li>${x}</li>`).join('');
+}
+
+/* ======================= 08 REPORTING ======================= */
+function csv(rows){ return rows.map(r=>r.map(v=>{ const s=v===null||v===undefined||(typeof v==='number'&&!isFinite(v))?'':String(typeof v==='number'?+v.toFixed(3):v); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }).join(',')).join('\n'); }
+const iso = x => new Date(x).toISOString().slice(0,10);
+function exportsList(){
+  const out=[];
+  out.push(['topics-and-queries-week.csv','Topics and queries: last completed week', ()=>{ const s=LASTW; const r=[['type','name','topic','week_start','vs_prev_week_pct','vs_same_week_ly_pct','vs_2yrs_pct','signal']];
+    const add=(type,t,tl)=>{ if(!aligned(t)) return; const st=periodStats(DD[t],'week',s); r.push([type,label(t),tl,iso(REF.x(s)),st.vsPrev,st.vsLY,st.vsLY2,signal(st)]); };
+    TOPICS.forEach(t=>{ add('topic',t.term,t.label); (t.queries||[]).forEach(q=>add('query',q,t.label)); }); if(CFG.brand_intelligence) BRANDLIST.forEach(b=>add('brand',b.term,'')); return csv(r); }]);
+  out.push(['daily-yoy-long.csv','Daily this year vs last two years', ()=>{ const r=[['name','date','this_year','last_year','two_years_ago']]; for(const t of Object.keys(Y)){ const D=DD[t]; for(let i=0;i<=D.last;i++) r.push([label(t),iso(D.x(i)),D.ty[i],D.ly[i],D.ly2[i]]); } return csv(r); }]);
+  out.push(['topics-weekly-5y.csv','Topics, weekly, five years', ()=>{ const r=[['topic','week_start','index','partial']]; TOPICS.forEach(t=>{ const s=groupSeries(G,'topic_'+t.id,t.term); (s||[]).forEach(p=>r.push([t.label,iso(p.x),p.y,p.partial?1:0])); }); return csv(r); }]);
+  out.push(['calendar-drivers.csv','Calendar drivers (paydays, holidays, jackpots, TV)', ()=>csv([['type','name','start','end','approx'],...EVS.map(e=>[DTYPES[e.type].label,e.name,dIso(e.s),dIso(e.e),e.approx?1:0])])]);
+  out.push(['lottery-draws.csv','EuroMillions and Lotto draws with jackpot', ()=>csv([['date','game','jackpot_gbp','result','rollovers_before'],...Object.values(DRAWS).flat().sort((x,y)=>x.x-y.x).map(d=>[dIso(d.x),GAME[d.g],d.jackpot,d.st==='W'?'won':d.st==='D'?'must be won':'rolled over',d.rolls])])]);
+  out.push(['brands-weekly-5y.csv','Brands, weekly, five years (one scale)', ()=>{ const r=[['brand','kind','week_start','index','partial']]; for(const [b,s] of Object.entries(BRANDS)) s.forEach(p=>r.push([BLABEL[b]||b,BKIND[b]||'',iso(p.x),p.y,p.partial?1:0])); return csv(r); }]);
+  out.push(['atl-sponsorships.csv','Above the Line sponsorships and campaigns, with branded search lift', ()=>csv([['brand','what','type','start','end','dates_approx','confidence','source','lift_vs_6wk_pre_pct','yoy_pct'],...ATL.map(r=>{ const f=flightStats(BRANDS[r.brand_term],r); return [r.brand,r.what,r.type,r.start,r.end,r.dates_approx?1:0,r.confidence,r.source,f.lift,f.yoy]; })])]);
+  out.push(['event-backtest.csv','Event back-test (headline and brand groups)', ()=>{ const W=topicWeekly('__all'), O=brandWeekly('__ours'), Cp=brandWeekly('__comp'); return csv([['event','kind','start','end','avg_viewers_m','headline_lift_pct','our_brands_lift_pct','competitions_lift_pct'],...EVT.map(e=>[e.name,e.kind,e.start,e.end,e.view?e.view.avg_viewers_m:'',W?eventUplift(W,e,6):'',O?eventUplift(O,e,6):'',Cp?eventUplift(Cp,e,6):''])]); }]);
+  out.push(['related-queries.csv','Related queries (top and rising)', ()=>{ const r=[['for','kind','query','value']]; for(const [t,R] of Object.entries(REL)){ (R.top||[]).forEach(([q,v])=>r.push([label(t),'top',clean(q),v])); (R.rising||[]).forEach(([q,v])=>r.push([label(t),'rising',clean(q),clean(v)])); } return csv(r); }]);
+  return out;
+}
+function renderReporting(){
+  const prev=segVal('ovPeriod'); document.querySelectorAll('#ovPeriod button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='week')); renderOverview();
+  document.querySelectorAll('#ovPeriod button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===prev));
+  if(OVERVIEW){ const O=OVERVIEW; const a=REF.x(LASTW), w=isoWeek(a);
+    const txt=[`UKI gaming search demand - weekly flash, Wk ${w.w} ${w.y} (${fmtD(a)} to ${fmtDY(a+6*DAY)})`,'',
+      `- Combined Demand - ${HEADNAME}: ${sgnPlain(O.A.vsPrev)} WOW, ${sgnPlain(O.A.vsLY)} YOY, ${sgnPlain(O.A.vsLY2)} 2YOY (${COMB.length} gaming topics combined${estIn(O.A.a,O.A.b)?'; Sunday estimated':''}).`,
+      ...(O.drv?[`- What drove it: ${O.drv.html.replace(/<[^>]+>/g,'').replace(/^What drove it: /,'')}`]:[]),
+      `- Topics vs last year: ${O.rows.map(r=>`${r.label} ${r.sig==='insufficient'?'n/a':sgnPlain(r.st.vsLY)+(r.sig==='low'?' (low index)':'')}`).join(' | ')}.`,
+      ...(O.drv?[]:[`- Calendar vs same week last year: ${O.dDiff.length?O.dDiff.join('; '):'like for like (same paydays, holidays, jackpots and TV)'}.`]),
+      ...(false&&O.qs.length>1?[`- Queries vs last year: best ${O.qs[0].q} ${sgnPlain(O.qs[0].st.vsLY)}; worst ${O.qs[O.qs.length-1].q} ${sgnPlain(O.qs[O.qs.length-1].st.vsLY)}.`]:[]),
+      '','Source: Google Trends, United Kingdom, topic level (search terms where Google has no topic, and for individual games). Relative search interest, not volumes.'].join('\n');
+    document.getElementById('flash').textContent=ascii(txt); }
+  const ex=document.getElementById('exports'); ex.innerHTML='';
+  for(const [fn,lab,make] of exportsList()){
+    const row=document.createElement('div'); row.style.cssText='display:flex;gap:8px;align-items:center';
+    row.innerHTML=`<span style="flex:1">${esc(lab)} <span class="muted">${fn}</span></span>`;
+    const dl=document.createElement('button'); dl.className='btn'; dl.textContent='Download';
+    dl.onclick=async()=>{ const ok=await saveFile(fn, new Blob([make()],{type:'text/csv'})); dl.textContent=ok?'✓ Saved':'Download'; setTimeout(()=>dl.textContent='Download',1500); };
+    const cp=document.createElement('button'); cp.className='btn'; cp.textContent='Copy';
+    cp.onclick=async()=>{ try{ await navigator.clipboard.writeText(make()); cp.textContent='Copied'; }catch(e){ cp.textContent='Copy blocked'; } setTimeout(()=>cp.textContent='Copy',1500); };
+    row.append(dl,cp); ex.append(row); }
+  const st=T.status||{};
+  document.getElementById('statusNote').textContent=`Region: United Kingdom (geo ${T.geo||CFG.geo||'GB'}). Last refresh ${T.pulled||'-'}. Stale rows keep their last good data.`;
+  const nm=k=>k.replace(/^(yoy|related):(.*)$/,(_,a,b)=>`${a==='yoy'?'Daily':'Related'}: ${label(b)}`).replace(/^topic_(.*)$/,(_,a)=>'Weekly: '+((CFG.topics||[]).find(t=>t.id===a)||{label:a}).label).replace(/^br(\d)$/,'Weekly brands $1').replace(/^drivers:calendar$/,'Calendar drivers (GOV.UK, lottery.co.uk)').replace(/^cmp:(week|mtd):(.*)$/,(_,a,b)=>`Compare (${a==='week'?'last week':'month to date'}): ${label(b)}`);
+  document.getElementById('statusTable').innerHTML=`<thead><tr><th>Dataset</th><th>Last success (UTC)</th><th>Status</th></tr></thead><tbody>`+
+    Object.entries(st).sort().map(([k,v])=>`<tr><td>${esc(nm(k))}</td><td>${esc((v.ok_at||'-').replace('T',' ').replace('Z',''))}</td><td>${v.error?`<span class="sig below">stale: ${esc(v.error)}</span>`:'<span class="sig above">ok</span>'}</td></tr>`).join('')+'</tbody>';
+}
+document.getElementById('copyFlash').onclick=async e=>{ const b=e.currentTarget; try{ await navigator.clipboard.writeText(document.getElementById('flash').textContent); b.textContent='Copied'; }catch(_){ b.textContent='Select & copy'; } setTimeout(()=>b.textContent='Copy',1500); };
+
+/* ======================= PNG export: copy or download ======================= */
+async function saveFile(filename, blob){
+  try{ const u=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=u; a.download=filename; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(u),4000); return true; }catch(e){ return false; }
+}
+function chartTitleFor(canvas){ const card=canvas.closest('.card'); const h=card&&card.querySelector('h3'); return ((h&&h.firstChild&&h.firstChild.textContent)||document.getElementById('pageTitle').textContent).trim(); }
+function chartPNG(canvas){
+  const dpr=canvas.width/canvas.clientWidth||1; const title=chartTitleFor(canvas);
+  const legendEl=canvas.closest('.chartbox').parentElement.querySelector('.legend');
+  const items=legendEl?[...legendEl.querySelectorAll(':scope > span')].map(sp=>({c:(sp.querySelector('.dot')||{}).style?.background||'#888', t:sp.textContent.trim()})):[];
+  const pad=18*dpr, head=46*dpr, foot=26*dpr; const f=s=>`${s*dpr}px system-ui,-apple-system,"Segoe UI",sans-serif`;
+  const meas=document.createElement('canvas').getContext('2d'); meas.font=f(11.5); let rows=items.length?1:0, lx=0; const maxW=canvas.width;
+  for(const it of items){ const w=meas.measureText(it.t).width+30*dpr; if(lx+w>maxW){ rows++; lx=0; } lx+=w; }
+  const legH=rows*20*dpr;
+  const out=document.createElement('canvas'); out.width=canvas.width+pad*2; out.height=canvas.height+head+legH+foot+pad;
+  const x=out.getContext('2d'); x.fillStyle='#ffffff'; x.fillRect(0,0,out.width,out.height);
+  x.fillStyle='#0b0b0b'; x.font=`600 ${f(15)}`; x.fillText(title, pad, pad+12*dpr);
+  x.fillStyle='#52514e'; x.font=f(11.5); x.fillText(document.getElementById('pageTitle').textContent+' · '+(CFG.title||'UKI Gaming Search Demand'), pad, pad+30*dpr);
+  x.drawImage(canvas, pad, head+pad*0.4);
+  let cx=pad, cy=head+pad*0.4+canvas.height+16*dpr; x.font=f(11.5);
+  for(const it of items){ const w=x.measureText(it.t).width+30*dpr; if(cx+w>pad+maxW){ cx=pad; cy+=20*dpr; } x.fillStyle=it.c; x.beginPath(); x.arc(cx+4*dpr, cy-4*dpr, 4*dpr, 0, Math.PI*2); x.fill(); x.fillStyle='#52514e'; x.fillText(it.t, cx+12*dpr, cy); cx+=w; }
+  x.fillStyle='#898781'; x.font=f(10.5);
+  x.fillText(`Source: Google Trends (United Kingdom), relative interest, not search volumes.${T.pulled?' Data '+T.pulled.slice(0,10)+'.':''}`, pad, out.height-pad*0.6);
+  return new Promise(res=>out.toBlob(res,'image/png'));
+}
+/* fallback when the browser blocks clipboard access: show the image so it can be right-clicked and copied */
+function showPng(blob, title){ if(!blob) return; const u=URL.createObjectURL(blob); const o=document.createElement('div'); o.className='pngoverlay';
+  o.innerHTML=`<div><div style="display:flex;gap:10px;align-items:center"><b style="flex:1">This browser blocked direct copying. Right-click the image and choose <i>Copy image</i>, then paste into Slack.</b><button class="btn" type="button">Close</button></div><img alt="${esc(title)}" src="${u}"></div>`;
+  const close=()=>{ o.remove(); URL.revokeObjectURL(u); }; o.querySelector('button').onclick=close; o.onclick=e=>{ if(e.target===o) close(); }; document.body.appendChild(o); }
+const slug = t => t.toLowerCase().replace(/[“”"']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70);
+function addPngButtons(){
+  document.querySelectorAll('.page.on .chartbox').forEach(box=>{
+    if(box.previousElementSibling && box.previousElementSibling.classList.contains('pngbar')) return;
+    const bar=document.createElement('div'); bar.className='pngbar';
+    const cp=document.createElement('button'); cp.type='button'; cp.textContent='Copy PNG'; cp.title='Copy this chart as an image, ready to paste into email, slides or Teams';
+    cp.onclick=()=>{ const c=box.querySelector('canvas'); if(!c||!Chart.getChart(c)) return; cp.textContent='…';
+      const made=chartPNG(c);
+      /* hand the clipboard a promise straight away, inside the click, so Chrome, Edge and Safari keep the permission while the image is drawn */
+      let job; try{ job=navigator.clipboard.write([new ClipboardItem({'image/png':made})]); }catch(e){ job=Promise.reject(e); }
+      job.then(()=>{ cp.textContent='✓ Copied: paste into Slack'; })
+         .catch(async()=>{ cp.textContent='Copy PNG'; showPng(await made, chartTitleFor(c)); })
+         .finally(()=>setTimeout(()=>cp.textContent='Copy PNG',2200)); };
+    const b=document.createElement('button'); b.type='button'; b.textContent='⤓ PNG'; b.title='Download this chart as a PNG image';
+    b.onclick=async()=>{ const c=box.querySelector('canvas'); if(!c||!Chart.getChart(c)) return; b.textContent='…';
+      const blob=await chartPNG(c); const ok=blob && await saveFile(`${slug(chartTitleFor(c))||'chart'}-${(T.pulled||'').slice(0,10)}.png`, blob);
+      b.textContent= ok?'✓ Saved':'⤓ PNG'; setTimeout(()=>b.textContent='⤓ PNG',1500); };
+    bar.append(cp,b); box.parentElement.insertBefore(bar, box);
+  });
+}
+
+/* ======================= get latest data (public data file, refreshed daily on GitHub) ======================= */
+function loadScript(src){ return new Promise((ok,bad)=>{ const el=document.createElement('script'); const t=setTimeout(()=>{ el.remove(); bad(new Error('timed out')); },15000);
+  el.src=src+(src.includes('?')?'&':'?')+'t='+Date.now(); el.onload=()=>{ clearTimeout(t); el.remove(); ok(); }; el.onerror=()=>{ clearTimeout(t); el.remove(); bad(new Error('blocked or not found')); }; document.head.appendChild(el); }); }
+async function fetchLatest(){
+  const errs=[];
+  /* 1) script files (work even where a company network or browser blocks data requests from a local file) */
+  for(const src of (CFG.live_data_scripts||[])){ try{ window.UKGD_LATEST=null; await loadScript(src); if(window.UKGD_LATEST&&window.UKGD_LATEST.trends) return window.UKGD_LATEST; errs.push(src+': empty'); }catch(e){ errs.push(src+': '+e.message); } }
+  /* 2) the JSON file */
+  if(CFG.live_data_url){ try{ const r=await fetch(CFG.live_data_url+'?t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw new Error('HTTP '+r.status); return await r.json(); }catch(e){ errs.push(CFG.live_data_url+': '+e.message); } }
+  const e=new Error('unreachable'); e.detail=errs; throw e;
+}
+function storeLatest(L){ const s=JSON.stringify(L); try{ localStorage.setItem('ukgd-live-v1',s); return true; }catch(e){} try{ sessionStorage.setItem('ukgd-live-v1',s); return true; }catch(e){} return false; }
+async function getLatest(manual){
+  const btn=document.getElementById('getLatest'); if(!CFG.live_data_url && !(CFG.live_data_scripts||[]).length){ btn.style.display='none'; return; }
+  const say=(t,ms)=>{ btn.textContent=t; if(ms) setTimeout(()=>{ btn.textContent='⟳ Get latest data'; btn.title='Download the newest data (refreshed daily on GitHub) into this dashboard'; },ms); };
+  if(manual) say('Checking…');
+  try{
+    const L=await fetchLatest(); const newP=(L.trends||{}).pulled||'', curP=T.pulled||'';
+    if(newP>curP){
+      if(!storeLatest(L)){ if(manual) say('Newer data found, but this browser will not store it',6000); return; }
+      say('Loading newer data…'); setTimeout(()=>location.reload(),300);
+    } else if(manual) say('✓ Up to date ('+new Date(curP).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})+')',4000);
+  }catch(e){ console.warn('Get latest data failed',e.detail||e); if(manual){ btn.title='Tried: '+(e.detail||[e.message]).join(' | '); say('Could not reach the data (hover for details)',8000); } }
+}
+document.getElementById('getLatest').onclick=()=>getLatest(true);
+try{ if(!sessionStorage.getItem('ukgd-checked')){ sessionStorage.setItem('ukgd-checked','1'); getLatest(false); } }catch(e){ getLatest(false); }
+
+/* ======================= router ======================= */
+const PAGES={overview:['Overview',renderOverview],weekly:['Weekly Analysis',renderWeekly],monthly:['Monthly Analysis',renderMonthly],drivers:['Demand Drivers',renderDrivers],events:['TV & Events',renderEvents],brand:['Brand',renderBrand],outlook:['Outlook (26 weeks)',renderOutlook],reporting:['Reporting & Exports',renderReporting]};
+function route(){
+  const k=(location.hash||'#overview').slice(1); const key=PAGES[k]?k:'overview';
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+key));
+  document.querySelectorAll('aside a[data-k]').forEach(a=>a.classList.toggle('on',a.dataset.k===key && !a.closest('.navfoot')));
+  document.getElementById('pageTitle').textContent = PAGES[key][0];
+  document.title = `${CFG.title||'UKI Gaming Search Demand'} · ${PAGES[key][0]}`;
+  try{ PAGES[key][1](); }catch(e){ console.error(e); }
+  addPngButtons();
+}
+window.addEventListener('hashchange',()=>{ route(); window.scrollTo(0,0); });
+route();
+</script>
+</body>
+</html>
+

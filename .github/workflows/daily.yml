@@ -1,0 +1,76 @@
+name: Daily Google Trends refresh
+
+on:
+  schedule:
+    # 05:37 UTC every day (off the hour, when GitHub's scheduler is quieter), plus two back-up
+    # runs, because GitHub often starts scheduled runs hours late or drops them. A back-up run
+    # only pulls what is out of date, so once the morning run has worked it does almost nothing.
+    # Mondays get an extra early run so the week just finished (Mon-Sun) is in by the working day.
+    - cron: "37 5 * * *"
+    - cron: "7 9 * * *"
+    - cron: "47 12 * * *"
+    - cron: "17 2 * * 1"
+  push:
+    # Rebuild dashboard.html (without fetching) when you edit the page or config.json.
+    branches: [main]
+    paths: ["index.html", "config.json"]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-pull every dataset, ignoring time-to-live"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trends-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Random start delay (0-15 min) so runs never hit Google on the same second
+        if: github.event_name == 'schedule'
+        run: sleep $(( RANDOM % 900 ))
+
+      - name: Get the chart library (built into the single-file copy)
+        run: mkdir -p vendor && curl -sfL https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js -o vendor/chart.umd.js
+
+      - name: Fetch Google Trends and calendar drivers
+        if: github.event_name != 'push'
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          HTTPS_PROXY: ${{ secrets.TRENDS_PROXY }}
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python3 scripts/fetch_trends.py --force
+          else
+            python3 scripts/fetch_trends.py
+          fi
+
+      - name: Rebuild page data (push runs)
+        if: github.event_name == 'push'
+        run: python3 scripts/fetch_trends.py --build-only
+
+      - name: Commit updated data (and the files the "Get latest data" button reads)
+        run: |
+          git config user.name  "trends-bot"
+          git config user.email "trends-bot@users.noreply.github.com"
+          # latest.* at the top level (raw.githubusercontent / jsDelivr) and in docs/ (GitHub Pages)
+          # are what the dashboard's "Get latest data" button reads.
+          mkdir -p docs && touch docs/.nojekyll
+          cp data/latest.json data/latest.js . && cp data/latest.json data/latest.js docs/
+          git add -A data dashboard.html latest.json latest.js docs
+          git diff --cached --quiet || git commit -m "data: Google Trends refresh $(date -u +%Y-%m-%d)"
+          # if someone pushed to main while this ran, rebase onto it instead of failing
+          for i in 1 2 3; do git push && break; git pull --rebase -X theirs origin main || true; sleep 5; done

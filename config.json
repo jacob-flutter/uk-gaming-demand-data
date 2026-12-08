@@ -1,0 +1,3087 @@
+{
+  "_readme": "Edit this file to change what is tracked. Region is fixed to the United Kingdom (geo GB). Each entry in 'topics' is one Google Trends term: a topic ID (term starts with /m/ or /g/) or, with \"kind\": \"query\", a plain search term in lower case for things Google Trends has no topic for. 'category' groups topics in the Overview table (names in 'topic_categories'). The headline 'Combined Demand - All Topics' is an equal-weight average of every topic except those with \"in_combined\": false (the Top games). Topic IDs for Bingo, Online gambling and National Lottery (UK) were set by hand because autocomplete picks the wrong entity: don't change them. New topics can be added with \"term\": null plus 'search', 'titles' and optionally 'type': the refresh looks the ID up through Trends autocomplete and saves it to data/topic_ids.json (this file is never rewritten). Weekly groups (one Google request each) are generated automatically from topics and queries. 'drivers' feeds the Demand Drivers tab.",
+  "geo": "GB",
+  "hl": "en-GB",
+  "title": "UKI Gaming Search Demand",
+  "subtitle": "Casino · Slots · Bingo · Poker · Lottery · Google Trends · United Kingdom",
+  "credit": "Created by Jacob Whitmore",
+  "portfolio_label": "Our gaming brands",
+  "live_data_url": "https://raw.githubusercontent.com/jacob-flutter/uk-gaming-demand-data/main/latest.json",
+  "live_data_scripts": [
+    "https://jacob-flutter.github.io/uk-gaming-demand-data/latest.js",
+    "https://cdn.jsdelivr.net/gh/jacob-flutter/uk-gaming-demand-data@main/latest.js"
+  ],
+  "topic_categories": {
+    "casino": "Casino",
+    "slots": "Slots",
+    "jackpots": "Jackpots",
+    "bingo": "Bingo",
+    "poker": "Poker",
+    "promotions": "Promotions",
+    "general": "General",
+    "providers": "Providers",
+    "games": "Game titles",
+    "lottery": "Lottery (context signal)"
+  },
+  "topics": [
+    {
+      "id": "online_casino",
+      "label": "Online Casino",
+      "category": "casino",
+      "term": "/m/033_l8",
+      "search": "Online casino",
+      "titles": [
+        "Online casino"
+      ],
+      "queries": [
+        "best online casino uk",
+        "online casino uk",
+        "new casino sites"
+      ],
+      "related_queries": [],
+      "trends_name": "Online Casino (Google Trends topic: Topic)"
+    },
+    {
+      "id": "casino_game",
+      "label": "Casino Game",
+      "category": "casino",
+      "term": "/m/01mvp",
+      "search": "Casino game",
+      "titles": [
+        "Casino game"
+      ],
+      "queries": [
+        "casino games",
+        "free casino games"
+      ],
+      "related_queries": [],
+      "trends_name": "Casino game (Google Trends topic: Topic)"
+    },
+    {
+      "id": "live_casino",
+      "label": "Live Casino",
+      "category": "casino",
+      "term": "live casino",
+      "search": "live casino",
+      "titles": [
+        "live casino"
+      ],
+      "kind": "query",
+      "queries": [
+        "live blackjack",
+        "live casino uk"
+      ],
+      "related_queries": [],
+      "trends_name": "\"live casino\" (search term: Google Trends has no topic for it, set by hand)"
+    },
+    {
+      "id": "roulette",
+      "label": "Roulette",
+      "category": "casino",
+      "term": "/m/06lpz",
+      "search": "Roulette",
+      "titles": [
+        "Roulette"
+      ],
+      "type": "Game",
+      "queries": [
+        "live roulette",
+        "online roulette"
+      ],
+      "related_queries": [],
+      "trends_name": "Roulette (Google Trends topic: Game)"
+    },
+    {
+      "id": "blackjack",
+      "label": "Blackjack",
+      "category": "casino",
+      "term": "/m/019d6",
+      "search": "Blackjack",
+      "titles": [
+        "Blackjack"
+      ],
+      "type": "Game",
+      "queries": [
+        "online blackjack"
+      ],
+      "related_queries": [],
+      "trends_name": "Blackjack (Google Trends topic: Game)"
+    },
+    {
+      "id": "baccarat",
+      "label": "Baccarat",
+      "category": "casino",
+      "term": "/g/11bc57wn9x",
+      "search": "Baccarat",
+      "titles": [
+        "Baccarat"
+      ],
+      "type": "Card game",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Baccarat (Google Trends topic: Card game)"
+    },
+    {
+      "id": "slot_machine",
+      "label": "Slot Machine",
+      "category": "slots",
+      "term": "/m/077hz",
+      "search": "Slot machine",
+      "titles": [
+        "Slot machine"
+      ],
+      "queries": [
+        "slot games"
+      ],
+      "related_queries": [],
+      "trends_name": "Slot Machine (Google Trends topic: Topic)"
+    },
+    {
+      "id": "online_slots",
+      "label": "Online Slots",
+      "category": "slots",
+      "term": "online slots",
+      "search": "online slots",
+      "titles": [
+        "online slots"
+      ],
+      "kind": "query",
+      "queries": [
+        "new slot sites",
+        "slot sites uk",
+        "best online slots"
+      ],
+      "related_queries": [],
+      "trends_name": "\"online slots\" (search term: Google Trends has no topic for it, set by hand)"
+    },
+    {
+      "id": "progressive_jackpot",
+      "label": "Progressive Jackpot",
+      "category": "jackpots",
+      "term": "/m/05vjjv",
+      "search": "Progressive jackpot",
+      "titles": [
+        "Progressive jackpot"
+      ],
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Progressive jackpot (Google Trends topic: Topic)"
+    },
+    {
+      "id": "jackpot_slots",
+      "label": "Jackpot Slots",
+      "category": "jackpots",
+      "term": "jackpot slots",
+      "search": "jackpot slots",
+      "titles": [
+        "jackpot slots"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"jackpot slots\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "jackpot_games",
+      "label": "Jackpot Games",
+      "category": "jackpots",
+      "term": "jackpot games",
+      "search": "jackpot games",
+      "titles": [
+        "jackpot games"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"jackpot games\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "bingo",
+      "label": "Bingo",
+      "category": "bingo",
+      "term": "/m/01dknw",
+      "search": "Bingo",
+      "titles": [
+        "Bingo"
+      ],
+      "queries": [
+        "bingo sites"
+      ],
+      "related_queries": [],
+      "trends_name": "Bingo (Google Trends topic, set by hand: autocomplete lists three topics called Bingo; /m/01dknw is the one with UK volume)"
+    },
+    {
+      "id": "online_bingo",
+      "label": "Online Bingo",
+      "category": "bingo",
+      "term": "/m/05p7kj",
+      "search": "Online bingo",
+      "titles": [
+        "Online bingo"
+      ],
+      "queries": [
+        "online bingo sites",
+        "new bingo sites"
+      ],
+      "related_queries": [],
+      "trends_name": "Online bingo (Google Trends topic: Topic)"
+    },
+    {
+      "id": "poker",
+      "label": "Poker",
+      "category": "poker",
+      "term": "/m/05r1j",
+      "search": "Poker",
+      "titles": [
+        "Poker"
+      ],
+      "type": "Card game",
+      "queries": [
+        "poker online uk",
+        "free poker"
+      ],
+      "related_queries": [],
+      "trends_name": "Poker (Google Trends topic: Card game)"
+    },
+    {
+      "id": "online_poker",
+      "label": "Online Poker",
+      "category": "poker",
+      "term": "/m/02m37y",
+      "search": "Online poker",
+      "titles": [
+        "Online poker"
+      ],
+      "queries": [
+        "online poker sites"
+      ],
+      "related_queries": [],
+      "trends_name": "Online poker (Google Trends topic: Topic)"
+    },
+    {
+      "id": "texas_holdem",
+      "label": "Texas Hold 'em",
+      "category": "poker",
+      "term": "/m/0k149",
+      "search": "Texas hold 'em",
+      "titles": [
+        "Texas hold 'em"
+      ],
+      "type": "Card game",
+      "queries": [
+        "texas holdem online"
+      ],
+      "related_queries": [],
+      "trends_name": "Texas hold 'em (Google Trends topic: Card game)"
+    },
+    {
+      "id": "free_spins",
+      "label": "Free Spins",
+      "category": "promotions",
+      "term": "free spins",
+      "search": "free spins",
+      "titles": [
+        "free spins"
+      ],
+      "kind": "query",
+      "queries": [
+        "free spins no deposit",
+        "free spins no wagering"
+      ],
+      "related_queries": [],
+      "trends_name": "\"free spins\" (search term: Google Trends has no topic for it, set by hand)"
+    },
+    {
+      "id": "casino_bonus",
+      "label": "Casino Bonus",
+      "category": "promotions",
+      "term": "casino bonus",
+      "search": "casino bonus",
+      "titles": [
+        "casino bonus"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"casino bonus\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "casino_offers",
+      "label": "Casino Offers",
+      "category": "promotions",
+      "term": "casino offers",
+      "search": "casino offers",
+      "titles": [
+        "casino offers"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"casino offers\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "casino_promotions",
+      "label": "Casino Promotions",
+      "category": "promotions",
+      "term": "casino promotions",
+      "search": "casino promotions",
+      "titles": [
+        "casino promotions"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"casino promotions\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false
+    },
+    {
+      "id": "bingo_promotions",
+      "label": "Bingo Promotions",
+      "category": "promotions",
+      "term": "bingo promotions",
+      "search": "bingo promotions",
+      "titles": [
+        "bingo promotions"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"bingo promotions\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false
+    },
+    {
+      "id": "welcome_offer",
+      "label": "Welcome Offer",
+      "category": "promotions",
+      "term": "welcome offer",
+      "search": "welcome offer",
+      "titles": [
+        "welcome offer"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"welcome offer\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false
+    },
+    {
+      "id": "gambling",
+      "label": "Gambling",
+      "category": "general",
+      "term": "/m/034dj",
+      "search": "Gambling",
+      "titles": [
+        "Gambling"
+      ],
+      "queries": [
+        "gambling sites"
+      ],
+      "related_queries": [],
+      "trends_name": "Gambling (Google Trends topic: Topic)"
+    },
+    {
+      "id": "online_gambling",
+      "label": "Online Gambling",
+      "category": "general",
+      "term": "/m/06wfzt",
+      "search": "Online gambling",
+      "titles": [
+        "Online gambling"
+      ],
+      "queries": [
+        "online gambling uk"
+      ],
+      "related_queries": [],
+      "trends_name": "Online gambling (Google Trends topic, set by hand: autocomplete lists two; /m/06wfzt is the one with UK volume)"
+    },
+    {
+      "id": "gambling_games",
+      "label": "Gambling Games",
+      "category": "general",
+      "term": "gambling games",
+      "search": "gambling games",
+      "titles": [
+        "gambling games"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"gambling games\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "megaways",
+      "label": "Megaways",
+      "category": "providers",
+      "term": "megaways",
+      "search": "megaways",
+      "titles": [
+        "megaways"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"megaways\" (search term: Google Trends has no topic for it, set by hand)",
+      "in_combined": false
+    },
+    {
+      "id": "playtech",
+      "label": "Playtech",
+      "category": "providers",
+      "term": "playtech",
+      "search": "playtech",
+      "titles": [
+        "playtech"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"playtech\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "blueprint_gaming",
+      "label": "Blueprint Gaming",
+      "category": "providers",
+      "term": "blueprint gaming",
+      "search": "blueprint gaming",
+      "titles": [
+        "blueprint gaming"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"blueprint gaming\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "pragmatic_play",
+      "label": "Pragmatic Play",
+      "category": "providers",
+      "term": "pragmatic play",
+      "search": "pragmatic play",
+      "titles": [
+        "pragmatic play"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"pragmatic play\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "evolution_gaming",
+      "label": "Evolution Gaming",
+      "category": "providers",
+      "term": "evolution gaming",
+      "search": "evolution gaming",
+      "titles": [
+        "evolution gaming"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"evolution gaming\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "netent",
+      "label": "NetEnt",
+      "category": "providers",
+      "term": "netent",
+      "search": "netent",
+      "titles": [
+        "netent"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"netent\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "big_time_gaming",
+      "label": "Big Time Gaming",
+      "category": "providers",
+      "term": "big time gaming",
+      "search": "big time gaming",
+      "titles": [
+        "big time gaming"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"big time gaming\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "big_bass_bonanza",
+      "label": "Big Bass Bonanza",
+      "category": "games",
+      "term": "big bass bonanza",
+      "search": "big bass bonanza",
+      "titles": [
+        "big bass bonanza"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"big bass bonanza\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "gates_of_olympus",
+      "label": "Gates of Olympus",
+      "category": "games",
+      "term": "gates of olympus",
+      "search": "gates of olympus",
+      "titles": [
+        "gates of olympus"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"gates of olympus\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "sweet_bonanza",
+      "label": "Sweet Bonanza",
+      "category": "games",
+      "term": "sweet bonanza",
+      "search": "sweet bonanza",
+      "titles": [
+        "sweet bonanza"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"sweet bonanza\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "starburst_slot",
+      "label": "Starburst",
+      "category": "games",
+      "term": "starburst slot",
+      "search": "starburst slot",
+      "titles": [
+        "starburst slot"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"starburst slot\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "book_of_dead",
+      "label": "Book of Dead",
+      "category": "games",
+      "term": "book of dead",
+      "search": "book of dead",
+      "titles": [
+        "book of dead"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"book of dead\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "rainbow_riches",
+      "label": "Rainbow Riches",
+      "category": "games",
+      "term": "rainbow riches",
+      "search": "rainbow riches",
+      "titles": [
+        "rainbow riches"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"rainbow riches\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "fishin_frenzy",
+      "label": "Fishin' Frenzy",
+      "category": "games",
+      "term": "fishin frenzy",
+      "search": "fishin frenzy",
+      "titles": [
+        "fishin frenzy"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"fishin frenzy\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "eye_of_horus",
+      "label": "Eye of Horus",
+      "category": "games",
+      "term": "eye of horus slot",
+      "search": "eye of horus slot",
+      "titles": [
+        "eye of horus slot"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"eye of horus slot\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "lightning_roulette",
+      "label": "Lightning Roulette",
+      "category": "games",
+      "term": "lightning roulette",
+      "search": "lightning roulette",
+      "titles": [
+        "lightning roulette"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"lightning roulette\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "crazy_time",
+      "label": "Crazy Time",
+      "category": "games",
+      "term": "crazy time casino",
+      "search": "crazy time casino",
+      "titles": [
+        "crazy time casino"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"crazy time casino\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "monopoly_live",
+      "label": "Monopoly Live",
+      "category": "games",
+      "term": "monopoly live",
+      "search": "monopoly live",
+      "titles": [
+        "monopoly live"
+      ],
+      "kind": "query",
+      "in_combined": false,
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"monopoly live\" (search term for the game; kept out of the combined headline)",
+      "compare": false
+    },
+    {
+      "id": "big_bass_splash",
+      "label": "Big Bass Splash",
+      "category": "games",
+      "term": "big bass splash",
+      "search": "big bass splash",
+      "titles": [
+        "big bass splash"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"big bass splash\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "lottery",
+      "label": "Lottery",
+      "category": "lottery",
+      "term": "/m/01h8pw",
+      "search": "Lottery",
+      "titles": [
+        "Lottery"
+      ],
+      "queries": [
+        "lottery results"
+      ],
+      "related_queries": [],
+      "trends_name": "Lottery (Google Trends topic: Topic)",
+      "in_combined": false
+    },
+    {
+      "id": "scratchcard",
+      "label": "Scratchcard",
+      "category": "lottery",
+      "term": "/m/08kgr3",
+      "search": "Scratchcard",
+      "titles": [
+        "Scratchcard"
+      ],
+      "queries": [
+        "online scratchcards"
+      ],
+      "related_queries": [],
+      "trends_name": "Scratchcard (Google Trends topic: Topic)",
+      "in_combined": false
+    },
+    {
+      "id": "euromillions",
+      "label": "EuroMillions",
+      "category": "lottery",
+      "term": "/m/07cxd5",
+      "search": "EuroMillions",
+      "titles": [
+        "EuroMillions"
+      ],
+      "type": "Topic",
+      "queries": [
+        "euromillions results",
+        "euromillions jackpot"
+      ],
+      "related_queries": [],
+      "trends_name": "EuroMillions (Google Trends topic: Topic)",
+      "in_combined": false
+    },
+    {
+      "id": "national_lottery",
+      "label": "National Lottery (UK)",
+      "category": "lottery",
+      "term": "/m/02ztws",
+      "search": "National Lottery",
+      "titles": [
+        "The National Lottery"
+      ],
+      "queries": [
+        "lotto results",
+        "thunderball results",
+        "set for life results"
+      ],
+      "related_queries": [],
+      "trends_name": "The National Lottery (Google Trends topic: United Kingdom lottery, set by hand: the plain 'National Lottery' topic is generic)",
+      "in_combined": false
+    }
+  ],
+  "brand_intelligence": false,
+  "brands": [
+    {
+      "term": "pokerstars",
+      "label": "PokerStars",
+      "kind": "operator"
+    },
+    {
+      "term": "sky vegas",
+      "label": "Sky Vegas",
+      "kind": "operator"
+    },
+    {
+      "term": "sky casino",
+      "label": "Sky Casino",
+      "kind": "operator"
+    },
+    {
+      "term": "sky bingo",
+      "label": "Sky Bingo",
+      "kind": "operator"
+    },
+    {
+      "term": "sky poker",
+      "label": "Sky Poker",
+      "kind": "operator"
+    },
+    {
+      "term": "paddy power games",
+      "label": "Paddy Power Games",
+      "kind": "operator"
+    },
+    {
+      "term": "betfair casino",
+      "label": "Betfair Casino",
+      "kind": "operator"
+    },
+    {
+      "term": "tombola",
+      "label": "Tombola",
+      "kind": "operator"
+    },
+    {
+      "term": "mr q",
+      "label": "Mr Q",
+      "kind": "operator"
+    },
+    {
+      "term": "rainbow riches casino",
+      "label": "Rainbow Riches Casino",
+      "kind": "operator"
+    },
+    {
+      "term": "monopoly casino",
+      "label": "Monopoly Casino",
+      "kind": "operator"
+    },
+    {
+      "term": "elite competitions",
+      "label": "Elite Competitions",
+      "kind": "competition"
+    },
+    {
+      "term": "omaze",
+      "label": "Omaze",
+      "kind": "competition"
+    },
+    {
+      "term": "7days performance",
+      "label": "7days Performance",
+      "kind": "competition"
+    },
+    {
+      "term": "botb",
+      "label": "BOTB",
+      "kind": "competition"
+    },
+    {
+      "term": "raffily",
+      "label": "Raffily",
+      "kind": "competition"
+    }
+  ],
+  "our_brands": [
+    "sky vegas",
+    "sky casino",
+    "sky bingo",
+    "sky poker",
+    "paddy power games",
+    "betfair casino",
+    "pokerstars"
+  ],
+  "anchor": "pokerstars",
+  "ambiguous_terms": [
+    "tombola",
+    "mr q",
+    "monopoly casino"
+  ],
+  "intervals": {
+    "_readme": "Hours before each dataset is pulled again. Weekly five-year series change slowly; daily series are pulled every day; example queries every few days to keep the request count down.",
+    "weekly_ttl_hours": 144,
+    "topic_daily_ttl_hours": 20,
+    "query_daily_ttl_hours": 68,
+    "compare_ttl_hours": 20,
+    "drivers_ttl_hours": 20
+  },
+  "yoy_daily": {
+    "days": 120,
+    "years_back": 2,
+    "ttl_hours": 20
+  },
+  "related": {
+    "time": "today 1-m",
+    "ttl_hours": 44
+  },
+  "drivers": {
+    "_readme": "Calendar drivers for the Demand Drivers tab. Paydays (last Friday of the month, and the 15th moved to the Friday before when it falls at a weekend) and Christmas / New Year are worked out in the page. Bank holidays come from GOV.UK on each refresh (the fallback list is used until then). Jackpots come from the lottery.co.uk results archive. School holidays are typical England dates (they vary by council) and TV dates marked approx are expected, not confirmed: edit them here. Safer Gambling Week dates and one-off cultural flags (anecdotal, not regular drivers) are under safer_gambling_week and flags.",
+    "bank_holidays_url": "https://www.gov.uk/bank-holidays.json",
+    "bank_holidays_division": "england-and-wales",
+    "bank_holidays_fallback": [
+      {
+        "date": "2024-01-01",
+        "title": "New Year’s Day"
+      },
+      {
+        "date": "2024-03-29",
+        "title": "Good Friday"
+      },
+      {
+        "date": "2024-04-01",
+        "title": "Easter Monday"
+      },
+      {
+        "date": "2024-05-06",
+        "title": "Early May bank holiday"
+      },
+      {
+        "date": "2024-05-27",
+        "title": "Spring bank holiday"
+      },
+      {
+        "date": "2024-08-26",
+        "title": "Summer bank holiday"
+      },
+      {
+        "date": "2024-12-25",
+        "title": "Christmas Day"
+      },
+      {
+        "date": "2024-12-26",
+        "title": "Boxing Day"
+      },
+      {
+        "date": "2025-01-01",
+        "title": "New Year’s Day"
+      },
+      {
+        "date": "2025-04-18",
+        "title": "Good Friday"
+      },
+      {
+        "date": "2025-04-21",
+        "title": "Easter Monday"
+      },
+      {
+        "date": "2025-05-05",
+        "title": "Early May bank holiday"
+      },
+      {
+        "date": "2025-05-26",
+        "title": "Spring bank holiday"
+      },
+      {
+        "date": "2025-08-25",
+        "title": "Summer bank holiday"
+      },
+      {
+        "date": "2025-12-25",
+        "title": "Christmas Day"
+      },
+      {
+        "date": "2025-12-26",
+        "title": "Boxing Day"
+      },
+      {
+        "date": "2026-01-01",
+        "title": "New Year’s Day"
+      },
+      {
+        "date": "2026-04-03",
+        "title": "Good Friday"
+      },
+      {
+        "date": "2026-04-06",
+        "title": "Easter Monday"
+      },
+      {
+        "date": "2026-05-04",
+        "title": "Early May bank holiday"
+      },
+      {
+        "date": "2026-05-25",
+        "title": "Spring bank holiday"
+      },
+      {
+        "date": "2026-08-31",
+        "title": "Summer bank holiday"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Christmas Day"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Boxing Day (substitute day)"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "New Year’s Day"
+      },
+      {
+        "date": "2027-03-26",
+        "title": "Good Friday"
+      },
+      {
+        "date": "2027-03-29",
+        "title": "Easter Monday"
+      },
+      {
+        "date": "2027-05-03",
+        "title": "Early May bank holiday"
+      },
+      {
+        "date": "2027-05-31",
+        "title": "Spring bank holiday"
+      },
+      {
+        "date": "2027-08-30",
+        "title": "Summer bank holiday"
+      },
+      {
+        "date": "2027-12-27",
+        "title": "Christmas Day (substitute day)"
+      },
+      {
+        "date": "2027-12-28",
+        "title": "Boxing Day (substitute day)"
+      }
+    ],
+    "lottery": {
+      "archive_url": "https://www.lottery.co.uk/{game}/results/archive-{year}",
+      "games": [
+        "euromillions",
+        "lotto"
+      ],
+      "years_back": 3,
+      "big_euromillions_gbp": 100000000
+    },
+    "school_holidays": [
+      {
+        "name": "Feb half term 2024",
+        "start": "2024-02-12",
+        "end": "2024-02-16",
+        "approx": true
+      },
+      {
+        "name": "Easter holidays 2024",
+        "start": "2024-03-25",
+        "end": "2024-04-05",
+        "approx": true
+      },
+      {
+        "name": "May half term 2024",
+        "start": "2024-05-27",
+        "end": "2024-05-31",
+        "approx": true
+      },
+      {
+        "name": "Summer holidays 2024",
+        "start": "2024-07-23",
+        "end": "2024-09-03",
+        "approx": true
+      },
+      {
+        "name": "October half term 2024",
+        "start": "2024-10-28",
+        "end": "2024-11-01",
+        "approx": true
+      },
+      {
+        "name": "Christmas holidays 2024",
+        "start": "2024-12-23",
+        "end": "2025-01-03",
+        "approx": true
+      },
+      {
+        "name": "Feb half term 2025",
+        "start": "2025-02-17",
+        "end": "2025-02-21",
+        "approx": true
+      },
+      {
+        "name": "Easter holidays 2025",
+        "start": "2025-04-07",
+        "end": "2025-04-21",
+        "approx": true
+      },
+      {
+        "name": "May half term 2025",
+        "start": "2025-05-26",
+        "end": "2025-05-30",
+        "approx": true
+      },
+      {
+        "name": "Summer holidays 2025",
+        "start": "2025-07-23",
+        "end": "2025-09-02",
+        "approx": true
+      },
+      {
+        "name": "October half term 2025",
+        "start": "2025-10-27",
+        "end": "2025-10-31",
+        "approx": true
+      },
+      {
+        "name": "Christmas holidays 2025",
+        "start": "2025-12-22",
+        "end": "2026-01-02",
+        "approx": true
+      },
+      {
+        "name": "Feb half term 2026",
+        "start": "2026-02-16",
+        "end": "2026-02-20",
+        "approx": true
+      },
+      {
+        "name": "Easter holidays 2026",
+        "start": "2026-03-30",
+        "end": "2026-04-10",
+        "approx": true
+      },
+      {
+        "name": "May half term 2026",
+        "start": "2026-05-25",
+        "end": "2026-05-29",
+        "approx": true
+      },
+      {
+        "name": "Summer holidays 2026",
+        "start": "2026-07-22",
+        "end": "2026-09-02",
+        "approx": true
+      },
+      {
+        "name": "October half term 2026",
+        "start": "2026-10-26",
+        "end": "2026-10-30",
+        "approx": true
+      },
+      {
+        "name": "Christmas holidays 2026",
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "approx": true
+      },
+      {
+        "name": "Feb half term 2027",
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "approx": true
+      },
+      {
+        "name": "Easter holidays 2027",
+        "start": "2027-03-22",
+        "end": "2027-04-02",
+        "approx": true
+      },
+      {
+        "name": "May half term 2027",
+        "start": "2027-05-31",
+        "end": "2027-06-04",
+        "approx": true
+      },
+      {
+        "name": "Summer holidays 2027",
+        "start": "2027-07-21",
+        "end": "2027-09-01",
+        "approx": true
+      }
+    ],
+    "tv_moments": [
+      {
+        "name": "The Traitors 2024",
+        "start": "2024-01-03",
+        "end": "2024-01-26",
+        "approx": false
+      },
+      {
+        "name": "Gladiators 2024",
+        "start": "2024-01-13",
+        "end": "2024-03-23",
+        "approx": true
+      },
+      {
+        "name": "Dancing on Ice 2024",
+        "start": "2024-01-14",
+        "end": "2024-03-10",
+        "approx": true
+      },
+      {
+        "name": "The Apprentice 2024",
+        "start": "2024-02-01",
+        "end": "2024-04-18",
+        "approx": true
+      },
+      {
+        "name": "Britain's Got Talent 2024",
+        "start": "2024-04-20",
+        "end": "2024-06-02",
+        "approx": true
+      },
+      {
+        "name": "Eurovision final 2024",
+        "start": "2024-05-11",
+        "end": "2024-05-11",
+        "approx": false
+      },
+      {
+        "name": "Love Island 2024",
+        "start": "2024-06-03",
+        "end": "2024-07-22",
+        "approx": false
+      },
+      {
+        "name": "Strictly Come Dancing 2024",
+        "start": "2024-09-14",
+        "end": "2024-12-14",
+        "approx": false
+      },
+      {
+        "name": "Big Brother 2024",
+        "start": "2024-10-06",
+        "end": "2024-12-08",
+        "approx": true
+      },
+      {
+        "name": "I'm a Celebrity 2024",
+        "start": "2024-11-17",
+        "end": "2024-12-08",
+        "approx": false
+      },
+      {
+        "name": "The Traitors 2025",
+        "start": "2025-01-01",
+        "end": "2025-01-24",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "Gladiators 2025",
+        "start": "2025-01-18",
+        "end": "2025-04-12",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "Love Island: All Stars 2025",
+        "start": "2025-01-13",
+        "end": "2025-02-24",
+        "approx": true
+      },
+      {
+        "name": "Dancing on Ice 2025",
+        "start": "2025-01-12",
+        "end": "2025-03-09",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "The Apprentice 2025",
+        "start": "2025-01-30",
+        "end": "2025-04-17",
+        "approx": true
+      },
+      {
+        "name": "Britain's Got Talent 2025",
+        "start": "2025-02-22",
+        "end": "2025-05-31",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "Eurovision final 2025",
+        "start": "2025-05-17",
+        "end": "2025-05-17",
+        "approx": false
+      },
+      {
+        "name": "Love Island 2025",
+        "start": "2025-06-09",
+        "end": "2025-08-04",
+        "approx": true
+      },
+      {
+        "name": "Strictly Come Dancing 2025",
+        "start": "2025-09-20",
+        "end": "2025-12-20",
+        "approx": true
+      },
+      {
+        "name": "Big Brother 2025",
+        "start": "2025-09-28",
+        "end": "2025-11-14",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "Celebrity Traitors 2025",
+        "start": "2025-10-08",
+        "end": "2025-11-06",
+        "approx": true
+      },
+      {
+        "name": "I'm a Celebrity 2025",
+        "start": "2025-11-16",
+        "end": "2025-12-07",
+        "approx": true
+      },
+      {
+        "name": "The Traitors 2026",
+        "start": "2026-01-01",
+        "end": "2026-01-23",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "Gladiators 2026",
+        "start": "2026-01-17",
+        "end": "2026-03-28",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "Love Island: All Stars 2026",
+        "start": "2026-01-12",
+        "end": "2026-02-23",
+        "approx": true
+      },
+      {
+        "name": "The Apprentice 2026",
+        "start": "2026-01-29",
+        "end": "2026-04-16",
+        "approx": true
+      },
+      {
+        "name": "Britain's Got Talent 2026",
+        "start": "2026-02-21",
+        "end": "2026-05-30",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "Eurovision final 2026",
+        "start": "2026-05-16",
+        "end": "2026-05-16",
+        "approx": true
+      },
+      {
+        "name": "Love Island 2026",
+        "start": "2026-06-01",
+        "end": "2026-07-27",
+        "approx": true
+      },
+      {
+        "name": "Strictly Come Dancing 2026",
+        "start": "2026-09-19",
+        "end": "2026-12-19",
+        "approx": true
+      },
+      {
+        "name": "Big Brother 2026",
+        "start": "2026-09-13",
+        "end": "2026-12-06",
+        "approx": true,
+        "note": "start date checked (13 Sep 2026); end date expected"
+      },
+      {
+        "name": "Celebrity Traitors 2026",
+        "start": "2026-10-01",
+        "end": "2026-10-30",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "I'm a Celebrity 2026",
+        "start": "2026-11-16",
+        "end": "2026-12-07",
+        "approx": false,
+        "note": "dates checked against published air dates, 2 Dec 2026"
+      },
+      {
+        "name": "The Traitors 2027",
+        "start": "2027-01-01",
+        "end": "2027-01-29",
+        "approx": true
+      },
+      {
+        "name": "Love Island: All Stars 2027",
+        "start": "2027-01-11",
+        "end": "2027-02-22",
+        "approx": true
+      },
+      {
+        "name": "Eurovision final 2027",
+        "start": "2027-05-15",
+        "end": "2027-05-15",
+        "approx": true
+      },
+      {
+        "name": "Love Island 2027",
+        "start": "2027-06-07",
+        "end": "2027-08-02",
+        "approx": true
+      },
+      {
+        "name": "Strictly Come Dancing 2027",
+        "start": "2027-09-18",
+        "end": "2027-12-18",
+        "approx": true
+      }
+    ],
+    "other": [],
+    "safer_gambling_week": [
+      {
+        "name": "Safer Gambling Week 2023",
+        "start": "2023-11-13",
+        "end": "2023-11-19",
+        "source": "https://igamingbusiness.com/social-responsibility/safer-gambling-week-will-take-place-13-19-november/",
+        "confidence": "high"
+      },
+      {
+        "name": "Safer Gambling Week 2024",
+        "start": "2024-11-18",
+        "end": "2024-11-24",
+        "source": "https://igamingbusiness.com/sustainable-gambling/responsible-gambling/safer-gambling-week-2024-responsible-betting/",
+        "confidence": "high"
+      },
+      {
+        "name": "Safer Gambling Week 2025",
+        "start": "2025-11-17",
+        "end": "2025-11-23",
+        "source": "https://europeangaming.eu/portal/latest-news/2025/11/19/196554/bgc-industry-government-and-regulator-back-safer-gambling-week-2025/",
+        "confidence": "high"
+      },
+      {
+        "name": "Safer Gambling Week 2026",
+        "start": "2026-11-16",
+        "end": "2026-11-22",
+        "source": "https://www.gambling.com/uk/news/safer-gambling-week-returns-for-tenth-year",
+        "confidence": "high"
+      }
+    ],
+    "flags": [
+      {
+        "name": "GTA VI release (PS5, Xbox Series X|S)",
+        "date": "2026-11-19",
+        "note": "Released on schedule; Sensor Tower estimated ~$1.84bn revenue / ~19m copies by release day (third-party estimate). PC version has no confirmed date.",
+        "source": "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record",
+        "confidence": "high"
+      },
+      {
+        "name": "GTA VI delay announced (to 26 May 2026)",
+        "date": "2025-05-02",
+        "note": "Rockstar moved GTA VI from autumn 2025 to 26 May 2026 (later moved again to 19 Nov 2026). Announcement-day search spike likely.",
+        "source": "https://www.nintendolife.com/news/2025/05/grand-theft-auto-6-has-been-delayed-and-will-now-launch-in-may-2026",
+        "confidence": "medium"
+      },
+      {
+        "name": "Ballad of a Small Player (Netflix) - Colin Farrell Macau gambler film",
+        "date": "2025-10-29",
+        "note": "Netflix global streaming date; UK/Ireland cinema release 17 Oct 2025.",
+        "source": "https://www.netflix.com/tudum/articles/the-ballad-of-a-small-player-release-date-photos-news",
+        "confidence": "high"
+      },
+      {
+        "name": "EA Sports FC 26 release",
+        "date": "2025-09-26",
+        "note": "Early access from 19 Sep 2025 for Ultimate Edition.",
+        "source": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-release-dates",
+        "confidence": "high"
+      },
+      {
+        "name": "Tyson Fury v Anthony Joshua (Netflix, Cardiff)",
+        "date": "2026-12-11",
+        "note": "Scheduled; main card 11pm GMT, main event likely after midnight (12 Dec UK). No sponsor reported yet. Also in events.",
+        "source": "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix",
+        "confidence": "high"
+      }
+    ]
+  },
+  "headline_name": "All Topics",
+  "context_categories": {
+    "_readme": "Categories shown on the dashboard but kept out of the headline. Lottery is a Sportsbook fixed-odds product: it is tracked only to explain softness in casino and gaming demand.",
+    "lottery": "Demand-influence signal only: explains softness in casino and gaming, not a gaming optimisation target (lottery sits with Sportsbook fixed odds).",
+    "providers": "Game providers: shown for visibility, kept out of the headline.",
+    "games": "Individual game titles (game details pages), including logged-out and compliance-restricted titles, for market-demand visibility. Kept out of the headline."
+  },
+  "brand_tab": true,
+  "rising": {
+    "_readme": "Google Trends related queries (rising) for these seed terms, last 3 months, for the Rising games card in Demand Drivers.",
+    "time": "today 3-m",
+    "ttl_hours": 68,
+    "seeds": [
+      {
+        "term": "/m/077hz",
+        "label": "Slot machine"
+      },
+      {
+        "term": "online slots",
+        "label": "Online slots"
+      },
+      {
+        "term": "live casino",
+        "label": "Live casino"
+      },
+      {
+        "term": "/m/01mvp",
+        "label": "Casino game"
+      },
+      {
+        "term": "/m/05p7kj",
+        "label": "Online bingo"
+      }
+    ]
+  },
+  "atl": [
+    {
+      "brand": "Tombola",
+      "brand_term": "tombola",
+      "what": "I'm a Celebrity... Get Me Out of Here! (ITV) programme sponsorship, series 23",
+      "type": "programme_sponsorship",
+      "start": "2023-11-19",
+      "end": "2023-12-10",
+      "dates_approx": false,
+      "show": "I'm a Celebrity",
+      "source": "https://europeangaming.eu/portal/latest-news/2023/10/31/146269/tombola-announces-im-a-celebrity-get-me-out-of-here-sponsorship-for-7th-year/",
+      "confidence": "high",
+      "note": "7th consecutive year (since 2017); 'Bug Match' free-to-play game. Air dates from Wikipedia series table."
+    },
+    {
+      "brand": "Tombola",
+      "brand_term": "tombola",
+      "what": "I'm a Celebrity... Get Me Out of Here! (ITV) programme sponsorship, series 24",
+      "type": "programme_sponsorship",
+      "start": "2024-11-17",
+      "end": "2024-12-08",
+      "dates_approx": false,
+      "show": "I'm a Celebrity",
+      "source": "https://www.uberagency.com/work/advertising/tombola-im-a-celebrity-sponsorship",
+      "confidence": "medium",
+      "note": "Agency Uber describes its 8th consecutive year of tombola I'm a Celeb idents (CG bug characters); year inferred from 2017 start and 9th year confirmed for 2025. Seen in search snippet only."
+    },
+    {
+      "brand": "Tombola",
+      "brand_term": "tombola",
+      "what": "I'm a Celebrity... Get Me Out of Here! (ITV) programme sponsorship, series 25",
+      "type": "programme_sponsorship",
+      "start": "2025-11-16",
+      "end": "2025-12-07",
+      "dates_approx": false,
+      "show": "I'm a Celebrity",
+      "source": "https://artsandsciences.com/now/p/tombola-taps-craig-ainsley-for-a-fresh-take-on-im-a-celeb-sponsorship/",
+      "confidence": "high",
+      "note": "Article 18 Nov 2025: ninth year of sponsorship; new comedy idents replaced the bug characters (viewers noticed bugs missing: ladbible 17 Nov 2025)."
+    },
+    {
+      "brand": "Tombola",
+      "brand_term": "tombola",
+      "what": "I'm a Celebrity... Get Me Out of Here! (ITV) programme sponsorship, series 26",
+      "type": "programme_sponsorship",
+      "start": "2026-11-16",
+      "end": "2026-12-07",
+      "dates_approx": false,
+      "show": "I'm a Celebrity",
+      "source": "https://creative.salon/articles/work/tombola-i-m-a-celebrity-get-me-out-of-here-10-years-wpp-media",
+      "confidence": "high",
+      "note": "Article 23 Nov 2026: 10th consecutive year as headline sponsor. Series started Mon 16 Nov 2026 (moved from Sun 15 Nov) per capitalfm.com; end date per Wikipedia series table."
+    },
+    {
+      "brand": "Tombola",
+      "brand_term": "tombola",
+      "what": "Deal or No Deal (ITV/ITVX) programme sponsorship, revived series",
+      "type": "programme_sponsorship",
+      "start": "2023-11-20",
+      "end": "2023-11-20",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://sbcnews.co.uk/marketing/2023/11/16/tombola-deal-no-deal-on-itv/",
+      "confidence": "medium",
+      "note": "Sponsorship of the show's return from 20 Nov 2023 (weekday daytime run); end date not found; 2024+ renewals not confirmed."
+    },
+    {
+      "brand": "Mecca Bingo",
+      "brand_term": "mecca bingo",
+      "what": "Loose Women (ITV) lead/headline sponsorship",
+      "type": "programme_sponsorship",
+      "start": "2024-01-02",
+      "end": "2024-12-31",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://sbcnews.co.uk/marketing/2023/12/20/mecca-bingo-loose-women-itv/",
+      "confidence": "high",
+      "note": "Idents on ITV and ITVX from 2 Jan 2024 (marketing-beat.co.uk); weekday daytime show. End assumed end-2024; no 2025/2026 renewal found. Previously official bingo partner; Loose Women scratchcards launched May 2024."
+    },
+    {
+      "brand": "Sky Vegas",
+      "brand_term": "sky vegas",
+      "what": "The Fortune Hotel (ITV1) headline sponsorship, series 1",
+      "type": "programme_sponsorship",
+      "start": "2024-05-12",
+      "end": "2024-05-23",
+      "dates_approx": false,
+      "show": null,
+      "source": "https://sbcnews.co.uk/marketing/2024/05/10/sky-vegas-nets-itvs-primetime-slot-as-sponsor-of-the-fortune-hotel/",
+      "confidence": "high",
+      "note": "Series ran 12-23 May 2024, 9pm ITV1; 80 accreditations per episode."
+    },
+    {
+      "brand": "Sky Vegas",
+      "brand_term": "sky vegas",
+      "what": "The Fortune Hotel (ITV1) headline sponsorship, series 2",
+      "type": "programme_sponsorship",
+      "start": "2025-08-06",
+      "end": "2025-08-29",
+      "dates_approx": false,
+      "show": null,
+      "source": "https://www.marketing-beat.co.uk/?p=79791",
+      "confidence": "high",
+      "note": "Renewed for series 2; also sponsors Late Check Out vodcast and a Fortune Hotel slot. Air dates 6-29 Aug 2025 (Wed/Thu 9pm) per yorkshirepost.co.uk."
+    },
+    {
+      "brand": "Sky Vegas",
+      "brand_term": "sky vegas",
+      "what": "Netflix live boxing broadcast sponsorship: Tyson Fury v Arslanbek Makhmudov",
+      "type": "event_sponsorship",
+      "start": "2026-04-11",
+      "end": "2026-04-11",
+      "dates_approx": false,
+      "show": null,
+      "source": "https://igamingexpert.com/news/affiliates/sky-vegas-netflix-tyson-fury-igaming/",
+      "confidence": "high",
+      "note": "Netflix's first UK live boxing broadcast; Domino's also a partner (campaignlive). Netflix reported ~5m UK average audience. Lead verified."
+    },
+    {
+      "brand": "Sky Vegas",
+      "brand_term": "sky vegas",
+      "what": "'It's why we're here' brand TV campaign (agency Who Wot Why)",
+      "type": "tv_campaign",
+      "start": "2024-01-16",
+      "end": "2024-01-16",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://sbcnews.co.uk/marketing/2024/01/16/sky-vegas-new-casino-ad/",
+      "confidence": "medium",
+      "note": "Launch date from article date; flight length not found."
+    },
+    {
+      "brand": "Sky Vegas",
+      "brand_term": "sky vegas",
+      "what": "'Primetime Play' brand TV campaign featuring Kaya Scodelario",
+      "type": "tv_campaign",
+      "start": "2026-09-22",
+      "end": "2026-09-22",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://igamingexpert.com/news/affiliates/sky-vegas-primetime-play-advert/?amp=1",
+      "confidence": "medium",
+      "note": "Start = article date 22 Sep 2026; flight length not found."
+    },
+    {
+      "brand": "Paddy Power Games",
+      "brand_term": "paddy power games",
+      "what": "Password (ITV1/ITVX) programme sponsorship",
+      "type": "programme_sponsorship",
+      "start": "2024-08-31",
+      "end": "2024-10-19",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://creative.salon/articles/work/bbh-paddy-power-paddy-power-games-password-idents-itv-itvx",
+      "confidence": "high",
+      "note": "First TV sponsorship for the brand; idents from 31 Aug 2024 for seven weeks (end computed). Saturday night ITV1. Bespoke Password slot game."
+    },
+    {
+      "brand": "Paddy Power Games",
+      "brand_term": "paddy power games",
+      "what": "First Dates (Channel 4/E4) programme sponsorship",
+      "type": "programme_sponsorship",
+      "start": "2025-04-07",
+      "end": "2025-12-31",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://igamingexpert.com/news/games/paddy-power-sponsorship-of-first-dates/",
+      "confidence": "medium",
+      "note": "Started with series 23 on 7 Apr 2025; idents run during series bursts through the year (end not stated). Peter Crouch stars. Exact sub-brand on idents (Paddy Power vs Paddy Power Games) not confirmed."
+    },
+    {
+      "brand": "Paddy Power Games",
+      "brand_term": "paddy power games",
+      "what": "Nobody's Fool (ITV1/ITVX) headline sponsorship",
+      "type": "programme_sponsorship",
+      "start": "2026-05-23",
+      "end": "2026-06-06",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://www.gamingintelligence.com/?p=230985",
+      "confidence": "medium",
+      "note": "Hosted by Paddy Power ambassador Danny Dyer with Emily Atack; 6 episodes over two weeks from Sat 23 May 2026 (tvguide.co.uk). One trade source said '22 May'. End computed. Free-to-play 'Carnival Chaos' game."
+    },
+    {
+      "brand": "Betfair Casino",
+      "brand_term": "betfair casino",
+      "what": "'Brett & the New Slots' TV/VOD campaign (agency Pablo)",
+      "type": "tv_campaign",
+      "start": "2024-10-24",
+      "end": "2024-10-24",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://europeangaming.eu/portal/latest-news/2024/10/24/169229/betfair-casino-introduces-brett-the-new-slots-in-new-campaign-with-pablo-to-celebrate-being-the-home-of-new-games/",
+      "confidence": "high",
+      "note": "Premiered across TV, VOD, OOH, social; flight length not found."
+    },
+    {
+      "brand": "PokerStars",
+      "brand_term": "pokerstars",
+      "what": "DAZN Boxing UK presenting partner",
+      "type": "event_sponsorship",
+      "start": "2025-09-01",
+      "end": "2025-09-01",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://www.broadcastnow.co.uk/broadcasting/exclusive-dazn-boxing-partners-with-pokerstars/5208951.article",
+      "confidence": "medium",
+      "note": "Partnership reported Sept 2025 (pokernews.com); DAZN platform and social content; end not found. No PokerStars programme sponsorship found."
+    },
+    {
+      "brand": "The National Lottery",
+      "brand_term": "national lottery",
+      "what": "Ant & Dec's Saturday Night Takeaway (ITV) sponsorship by Lotto",
+      "type": "programme_sponsorship",
+      "start": "2024-02-24",
+      "end": "2024-04-13",
+      "dates_approx": false,
+      "show": null,
+      "source": "https://intergameonline.com/casino/news/allwyn-stamps-mark-on-national-lottery-with-itv-partnership",
+      "confidence": "high",
+      "note": "First Allwyn-era ITV deal (Allwyn took over 1 Feb 2024); runs to series final 13 Apr 2024. No 2025/2026 National Lottery programme sponsorship found."
+    },
+    {
+      "brand": "Gala Bingo",
+      "brand_term": "gala bingo",
+      "what": "The Chase (ITV) official sponsor; 'The Chase Place' online hub and quiz night",
+      "type": "programme_sponsorship",
+      "start": "2024-07-02",
+      "end": "2024-07-02",
+      "dates_approx": true,
+      "show": "The Chase",
+      "source": "https://www.gamblinginsider.com/news/25871/entains-gala-bingo-collaborates-with-itv-on-the-chase-place",
+      "confidence": "low",
+      "note": "Long-running sponsorship; source page shows 'updated 2 July 2024' with no original date and a three-week July competition; Gala x The Chase quiz night 8 Aug 2024. Status in 2025-2026 not confirmed."
+    },
+    {
+      "brand": "PlayOJO Bingo",
+      "brand_term": "playojo",
+      "what": "Dancing on Ice (ITV1/ITVX) headline sponsorship, series 17",
+      "type": "programme_sponsorship",
+      "start": "2025-01-12",
+      "end": "2025-03-09",
+      "dates_approx": false,
+      "show": "Dancing on Ice",
+      "source": "https://europeangaming.eu/portal/latest-news/2025/01/14/173928/playojo-becomes-the-official-headline-sponsor-of-itv1-and-itvxs-dancing-on-ice/",
+      "confidence": "high",
+      "note": "Brand not on requested list but sponsors a tv_moments show. 120 seconds of on-air exposure per show. Series 17 was the final series. No gambling sponsor found for the 2024 series."
+    },
+    {
+      "brand": "Mr Vegas",
+      "brand_term": "mr vegas",
+      "what": "Big Brother (ITV2/ITVX) sponsorship, 2025 series",
+      "type": "programme_sponsorship",
+      "start": "2025-09-28",
+      "end": "2025-11-14",
+      "dates_approx": false,
+      "show": "Big Brother",
+      "source": "https://sccgmanagement.com/sccg-articles/2026/09/16/mr-vegas-renews-big-brother-uk-sponsorship-citing-tv-scale-and-halo-effect-for-igaming-brand-recognition/",
+      "confidence": "high",
+      "note": "Brand not on requested list but sponsors a tv_moments show. First year; also sponsored voting platform. Series ran 28 Sep-14 Nov 2025 (Wikipedia series 22), which differs from config dates."
+    },
+    {
+      "brand": "Mr Vegas",
+      "brand_term": "mr vegas",
+      "what": "Big Brother (ITV2/ITVX) sponsorship, 2026 series",
+      "type": "programme_sponsorship",
+      "start": "2026-09-13",
+      "end": "2026-09-13",
+      "dates_approx": true,
+      "show": "Big Brother",
+      "source": "https://sccgmanagement.com/sccg-articles/2026/09/16/mr-vegas-renews-big-brother-uk-sponsorship-citing-tv-scale-and-halo-effect-for-igaming-brand-recognition/",
+      "confidence": "high",
+      "note": "Renewed for 2026 ('Guess who's back?' idents). Series launched Sun 13 Sep 2026 (thepinknews.com); end date not found. 2023 headline sponsor was Vinted; 2024 sponsor not found."
+    },
+    {
+      "brand": "ITV Win",
+      "brand_term": "itv win",
+      "what": "'Where your favourite games put on a show' TV campaign for ITV Win Bingo & ITV Win Spins",
+      "type": "tv_campaign",
+      "start": "2026-01-29",
+      "end": "2026-01-29",
+      "dates_approx": true,
+      "show": null,
+      "source": "https://www.itv.com/presscentre/presscentre/presscentre/presscentre/media-releases/where-your-favourite-games-put-show-itv-launches-new-ad-campaign-gaming-expansion",
+      "confidence": "medium",
+      "note": "ITV's own bingo/slots brand (with Richmond Atlantic); competitor brand, not on requested list. Flight length not found."
+    }
+  ],
+  "viewership": [
+    {
+      "name": "The Traitors 2024 launch",
+      "show": "The Traitors",
+      "date": "2024-01-03",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 6.22,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Traitors_(British_series_2)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; window not stated"
+    },
+    {
+      "name": "The Traitors 2024 final",
+      "show": "The Traitors",
+      "date": "2024-01-26",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 8.16,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Traitors_(British_series_2)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 6.91m"
+    },
+    {
+      "name": "The Traitors 2025 launch",
+      "show": "The Traitors",
+      "date": "2025-01-01",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 9.44,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Traitors_(British_series_3)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; window not stated"
+    },
+    {
+      "name": "The Traitors 2025 final",
+      "show": "The Traitors",
+      "date": "2025-01-24",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 9.98,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Traitors_(British_series_3)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 9.32m"
+    },
+    {
+      "name": "The Traitors 2026 launch",
+      "show": "The Traitors",
+      "date": "2026-01-01",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 11.85,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Traitors_(British_series_4)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB"
+    },
+    {
+      "name": "The Traitors 2026 final",
+      "show": "The Traitors",
+      "date": "2026-01-23",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 11.94,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Traitors_(British_series_4)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 11.63m; BBC overnight peak 9.6m"
+    },
+    {
+      "name": "Celebrity Traitors 2025 launch",
+      "show": "Celebrity Traitors",
+      "date": "2025-10-08",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 12.46,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Celebrity_Traitors",
+      "confidence": "medium",
+      "note": "Wikipedia citing Barb"
+    },
+    {
+      "name": "Celebrity Traitors 2025 final",
+      "show": "Celebrity Traitors",
+      "date": "2025-11-06",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 14.94,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Celebrity_Traitors",
+      "confidence": "medium",
+      "note": "Wikipedia citing Barb; series avg 13.35m"
+    },
+    {
+      "name": "Celebrity Traitors 2026 launch",
+      "show": "Celebrity Traitors",
+      "date": "2026-10-01",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 15.41,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://www.irishnews.com/entertainment/celebrity-traitors-launch-watched-by-more-than-15m-people-THM7E2UEB5KXLDCBDATYBATJVQ/",
+      "confidence": "high",
+      "note": "Barb 7-day; overnight avg 8.9m peak 9.1m"
+    },
+    {
+      "name": "Celebrity Traitors 2026 final (overnight)",
+      "show": "Celebrity Traitors",
+      "date": "2026-10-30",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 11.2,
+      "peak_viewers_m": 11.6,
+      "basis": "overnight",
+      "source": "https://www.irishnews.com/news/uk/celebrity-traitors-finale-attracts-record-average-audience-QQFRWQ2MAVO2DEPMJ5ORYNEXWE/",
+      "confidence": "high",
+      "note": "BBC overnight; 62.9% share"
+    },
+    {
+      "name": "Celebrity Traitors 2026 final",
+      "show": "Celebrity Traitors",
+      "date": "2026-10-30",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 15.92,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Celebrity_Traitors",
+      "confidence": "medium",
+      "note": "Wikipedia citing Barb; series avg 15.39m"
+    },
+    {
+      "name": "Gladiators 2024 launch",
+      "show": "Gladiators",
+      "date": "2024-01-13",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 8.37,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Gladiators_(2024_British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB weekly top 50; window not stated"
+    },
+    {
+      "name": "Gladiators 2024 final",
+      "show": "Gladiators",
+      "date": "2024-03-30",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 5.54,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Gladiators_(2024_British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 6.17m"
+    },
+    {
+      "name": "Gladiators 2025 launch",
+      "show": "Gladiators",
+      "date": "2025-01-18",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 5.38,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Gladiators_(2024_British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB weekly top 50; window not stated"
+    },
+    {
+      "name": "Gladiators 2025 final",
+      "show": "Gladiators",
+      "date": "2025-04-12",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 4.71,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Gladiators_(2024_British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 4.73m"
+    },
+    {
+      "name": "Gladiators 2026 launch",
+      "show": "Gladiators",
+      "date": "2026-01-17",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 5.14,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Gladiators_(2024_British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB weekly top 50; window not stated"
+    },
+    {
+      "name": "Gladiators 2026 final",
+      "show": "Gladiators",
+      "date": "2026-03-28",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 4.18,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Gladiators_(2024_British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 4.13m"
+    },
+    {
+      "name": "Dancing on Ice 2024 launch",
+      "show": "Dancing on Ice",
+      "date": "2024-01-14",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 4.23,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Dancing_on_Ice_series_16",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day"
+    },
+    {
+      "name": "Dancing on Ice 2024 final",
+      "show": "Dancing on Ice",
+      "date": "2024-03-10",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 3.32,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Dancing_on_Ice_series_16",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day"
+    },
+    {
+      "name": "Dancing on Ice 2025 launch",
+      "show": "Dancing on Ice",
+      "date": "2025-01-12",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 3.31,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Dancing_on_Ice_series_17",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day"
+    },
+    {
+      "name": "Dancing on Ice 2025 final",
+      "show": "Dancing on Ice",
+      "date": "2025-03-09",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 3.06,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Dancing_on_Ice_series_17",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day"
+    },
+    {
+      "name": "The Apprentice 2024 series average",
+      "show": "The Apprentice",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 6.01,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Apprentice_(British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia series overview average; basis not stated; no per-episode figures found; start/end copied from config tv_moments (approx)",
+      "start": "2024-02-01",
+      "end": "2024-04-18"
+    },
+    {
+      "name": "The Apprentice 2025 series average",
+      "show": "The Apprentice",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 5.63,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Apprentice_(British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia series overview average; basis not stated; no per-episode figures found; start/end copied from config tv_moments (approx)",
+      "start": "2025-01-30",
+      "end": "2025-04-17"
+    },
+    {
+      "name": "The Apprentice 2026 series average",
+      "show": "The Apprentice",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 4.73,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/The_Apprentice_(British_TV_series)",
+      "confidence": "medium",
+      "note": "Wikipedia series overview average; basis not stated; no per-episode figures found; start/end copied from config tv_moments (approx)",
+      "start": "2026-01-29",
+      "end": "2026-04-16"
+    },
+    {
+      "name": "Britain's Got Talent 2024 launch",
+      "show": "Britain's Got Talent",
+      "date": "2024-04-20",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 7.26,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Britain%27s_Got_Talent_series_17",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB"
+    },
+    {
+      "name": "Britain's Got Talent 2024 final",
+      "show": "Britain's Got Talent",
+      "date": "2024-06-02",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 6.01,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Britain%27s_Got_Talent_series_17",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 5.81m"
+    },
+    {
+      "name": "Britain's Got Talent 2025 launch",
+      "show": "Britain's Got Talent",
+      "date": "2025-02-22",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 6.85,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Britain%27s_Got_Talent_series_18",
+      "confidence": "medium",
+      "note": "Wikipedia citing Barb As Viewed Top 50"
+    },
+    {
+      "name": "Britain's Got Talent 2025 final",
+      "show": "Britain's Got Talent",
+      "date": "2025-05-31",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 5.29,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Britain%27s_Got_Talent_series_18",
+      "confidence": "medium",
+      "note": "Wikipedia citing Barb; series avg 5.54m"
+    },
+    {
+      "name": "Britain's Got Talent 2026 launch",
+      "show": "Britain's Got Talent",
+      "date": "2026-02-21",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 4.7,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Britain%27s_Got_Talent_series_19",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB four-screen"
+    },
+    {
+      "name": "Britain's Got Talent 2026 final",
+      "show": "Britain's Got Talent",
+      "date": "2026-05-30",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 4.37,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Britain%27s_Got_Talent_series_19",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg 4.40m"
+    },
+    {
+      "name": "Eurovision 2024 final",
+      "show": "Eurovision final",
+      "date": "2024-05-11",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 7.6,
+      "peak_viewers_m": null,
+      "basis": "overnight",
+      "source": "https://eurovoix.com/?p=156165",
+      "confidence": "medium",
+      "note": "Average audience; other reports 7.64m avg / 8.46m peak (Digital i)"
+    },
+    {
+      "name": "Eurovision 2025 final",
+      "show": "Eurovision final",
+      "date": "2025-05-17",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 6.7,
+      "peak_viewers_m": 7.9,
+      "basis": "overnight",
+      "source": "https://www.inkl.com/news/eurovision-song-contest-attracts-two-million-more-viewers-than-fa-cup-final",
+      "confidence": "medium",
+      "note": "BBC-provided figures (PA report)"
+    },
+    {
+      "name": "Eurovision 2026 final",
+      "show": "Eurovision final",
+      "date": "2026-05-16",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 5.2,
+      "peak_viewers_m": null,
+      "basis": "overnight",
+      "source": "https://novaramedia.com/2026/05/19/uk-sees-lowest-viewing-figures-for-eurovision-final-since-2010/",
+      "confidence": "medium",
+      "note": "Eurovoix citing Digital i; lowest since 2010; avg vs peak not stated"
+    },
+    {
+      "name": "Love Island 2024 launch",
+      "show": "Love Island",
+      "date": "2024-06-03",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 2.73,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Love_Island_(2015_TV_series)_series_11",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day"
+    },
+    {
+      "name": "Love Island 2025 launch",
+      "show": "Love Island",
+      "date": "2025-06-09",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 2.25,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Love_Island_(2015_TV_series)_series_12",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day; series avg 2.44m"
+    },
+    {
+      "name": "Love Island 2025 final",
+      "show": "Love Island",
+      "date": "2025-08-04",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 3.4,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Love_Island_(2015_TV_series)_series_12",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day; inferred from table position"
+    },
+    {
+      "name": "Love Island 2026 launch",
+      "show": "Love Island",
+      "date": "2026-06-01",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 2.1,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://www.advanced-television.com/2026/06/10/love-island-returns-with-2-1m-views/",
+      "confidence": "medium",
+      "note": "ITV-reported consolidated (window not stated); exact air date not confirmed (early June 2026)"
+    },
+    {
+      "name": "Love Island All Stars 2025 series average",
+      "show": "Love Island: All Stars",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 1.56,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Love_Island:_All_Stars",
+      "confidence": "low",
+      "note": "Wikipedia series average, basis not stated; ran 13 Jan-17 Feb 2025; start/end copied from config tv_moments (approx)",
+      "start": "2025-01-13",
+      "end": "2025-02-24"
+    },
+    {
+      "name": "Strictly 2024 launch",
+      "show": "Strictly Come Dancing",
+      "date": "2024-09-14",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 6.91,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_22",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB"
+    },
+    {
+      "name": "Strictly 2024 final",
+      "show": "Strictly Come Dancing",
+      "date": "2024-12-14",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 9.94,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_22",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg ex-launch 8.21m"
+    },
+    {
+      "name": "Strictly 2025 launch",
+      "show": "Strictly Come Dancing",
+      "date": "2025-09-20",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 6.55,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_23",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB"
+    },
+    {
+      "name": "Strictly 2025 final",
+      "show": "Strictly Come Dancing",
+      "date": "2025-12-20",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 8.49,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_23",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; series avg ex-launch 7.40m"
+    },
+    {
+      "name": "Strictly 2026 launch",
+      "show": "Strictly Come Dancing",
+      "date": "2026-09-19",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 6.43,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB; overnight avg 5.3m peak 5.8m"
+    },
+    {
+      "name": "Strictly 2026 first live show (overnight)",
+      "show": "Strictly Come Dancing",
+      "date": "2026-09-26",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 4.8,
+      "peak_viewers_m": 5.0,
+      "basis": "overnight",
+      "source": "https://www.thepinknews.com/2026/09/28/strictly-come-dancing-2026-ratings-viewers/",
+      "confidence": "medium",
+      "note": "Down from 6.2m 2025 first live show; vs England football"
+    },
+    {
+      "name": "Strictly 2026 week 8",
+      "show": "Strictly Come Dancing",
+      "date": "2026-11-01",
+      "broadcaster": "BBC One",
+      "avg_viewers_m": 6.52,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24",
+      "confidence": "low",
+      "note": "Highest listed week so far on Wikipedia; exact date not captured"
+    },
+    {
+      "name": "Big Brother 2024 series average",
+      "show": "Big Brother",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 1.07,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Big_Brother_(British_TV_series)",
+      "confidence": "low",
+      "note": "Wikipedia series overview average; basis not stated; ran 6 Oct-15 Nov 2024; start/end copied from config tv_moments (approx)",
+      "start": "2024-10-06",
+      "end": "2024-12-08"
+    },
+    {
+      "name": "Big Brother 2025 series average",
+      "show": "Big Brother",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 0.9,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/Big_Brother_(British_TV_series)",
+      "confidence": "low",
+      "note": "Wikipedia series overview average; basis not stated; ran 28 Sep-14 Nov 2025; actual series dates 28 Sep-14 Nov 2025 per Wikipedia series 22 (config dates differ)",
+      "start": "2025-09-28",
+      "end": "2025-11-14"
+    },
+    {
+      "name": "Big Brother 2026 launch",
+      "show": "Big Brother",
+      "date": "2026-09-13",
+      "broadcaster": "ITV2",
+      "avg_viewers_m": 1.4,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://www.advanced-television.com/?p=292526",
+      "confidence": "medium",
+      "note": "ITV-reported; overnight 761k per ITV; series avg 1.07m (Wikipedia)"
+    },
+    {
+      "name": "I'm a Celebrity 2024 launch",
+      "show": "I'm a Celebrity",
+      "date": "2024-11-17",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 10.07,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...Get_Me_Out_of_Here!_(British_series_24)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB four-screen 7-day"
+    },
+    {
+      "name": "I'm a Celebrity 2024 final",
+      "show": "I'm a Celebrity",
+      "date": "2024-12-08",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 8.85,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...Get_Me_Out_of_Here!_(British_series_24)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day; series avg 8.60m"
+    },
+    {
+      "name": "I'm a Celebrity 2025 launch",
+      "show": "I'm a Celebrity",
+      "date": "2025-11-16",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 10.8,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://www.advanced-television.com/2025/11/25/im-a-celebrity-launch-consolidates-with-10-8m/",
+      "confidence": "high",
+      "note": "Overnight peak 7.6m; Wikipedia lists 10.21m"
+    },
+    {
+      "name": "I'm a Celebrity 2025 final",
+      "show": "I'm a Celebrity",
+      "date": "2025-12-07",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 8.26,
+      "peak_viewers_m": null,
+      "basis": "consolidated 7-day",
+      "source": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...Get_Me_Out_of_Here!_(British_series_25)",
+      "confidence": "medium",
+      "note": "Wikipedia citing BARB 7-day; overnight avg 6.4m peak 7.1m; series avg 7.99m"
+    },
+    {
+      "name": "I'm a Celebrity 2026 launch (overnight)",
+      "show": "I'm a Celebrity",
+      "date": "2026-11-16",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 5.0,
+      "peak_viewers_m": 5.6,
+      "basis": "overnight",
+      "source": "https://www.irishnews.com/entertainment/im-a-celebrity-is-itvs-most-watched-show-of-the-year-as-56-million-tune-in-4QXV7JKECBOCDL6FUM77YQNAEI/",
+      "confidence": "medium",
+      "note": "Basis not stated, appears overnight; no consolidated figure found"
+    },
+    {
+      "name": "The Chase typical weekday episode",
+      "show": "The Chase",
+      "date": "2025-03-24",
+      "broadcaster": "ITV1",
+      "avg_viewers_m": 2.5,
+      "peak_viewers_m": null,
+      "basis": "estimate",
+      "source": "https://en.wikipedia.org/wiki/The_Chase_(British_game_show)",
+      "confidence": "low",
+      "note": "Wikipedia says 3-5m typical (undated); a Barb top-programmes excerpt seen in search showed ~2.4-2.5m for late-Mar 2025 episodes but not verified on page"
+    },
+    {
+      "name": "Tyson Fury v Arslanbek Makhmudov",
+      "date": "2026-04-11",
+      "broadcaster": "Netflix",
+      "avg_viewers_m": 5.0,
+      "peak_viewers_m": null,
+      "basis": "AMA (streamer-reported)",
+      "source": "https://www.advanced-television.com/2026/04/15/netflix-5m-uk-viewers-watched-fury-vs-makhmudov/",
+      "confidence": "high",
+      "note": "Netflix-reported UK average minute audience of 5m. No Barb figure cited. Broadcast sponsored by Sky Vegas."
+    },
+    {
+      "name": "Jake Paul v Anthony Joshua",
+      "date": "2025-12-19",
+      "broadcaster": "Netflix",
+      "avg_viewers_m": null,
+      "peak_viewers_m": null,
+      "basis": "AMA (streamer-reported)",
+      "source": "https://about.netflix.com/en/news/33-million-global-viewers-on-netflix-watched-jake-paul-vs-anthony-joshua",
+      "confidence": "medium",
+      "note": "No UK-specific figure published. 33m global AMA (Live+1, VideoAmp in the US plus Netflix first-party data elsewhere). #1 on Netflix in the UK. UK main card ran early 20 Dec."
+    },
+    {
+      "name": "Canelo v Crawford",
+      "date": "2025-09-13",
+      "broadcaster": "Netflix",
+      "avg_viewers_m": null,
+      "peak_viewers_m": null,
+      "basis": "AMA (streamer-reported)",
+      "source": "https://about.netflix.com/en/news/over-41-million-global-viewers-on-netflix-watch-terence-crawford-defeat",
+      "confidence": "low",
+      "note": "No UK figure. 41.4m+ global viewers. #1 on Netflix in the UK."
+    },
+    {
+      "name": "Taylor v Serrano III",
+      "date": "2025-07-11",
+      "broadcaster": "Netflix",
+      "avg_viewers_m": null,
+      "peak_viewers_m": null,
+      "basis": "AMA (streamer-reported)",
+      "source": "https://en.wikipedia.org/wiki/Katie_Taylor_vs._Amanda_Serrano_III",
+      "confidence": "low",
+      "note": "No UK figure. About 6m global viewers per Wikipedia."
+    },
+    {
+      "name": "Jake Paul v Mike Tyson",
+      "date": "2024-11-15",
+      "broadcaster": "Netflix",
+      "avg_viewers_m": null,
+      "peak_viewers_m": null,
+      "basis": "AMA (streamer-reported)",
+      "source": "https://about.netflix.com/en/news/jake-paul-vs-mike-tyson-over-108-million-live-global-viewers",
+      "confidence": "low",
+      "note": "No UK figure. 108m global AMA. The co-main Taylor v Serrano II averaged 74m globally. #1 on Netflix in the UK."
+    },
+    {
+      "name": "Usyk v Fury I",
+      "date": "2024-05-18",
+      "broadcaster": "DAZN PPV / Sky Sports Box Office / TNT Sports Box Office",
+      "avg_viewers_m": null,
+      "peak_viewers_m": null,
+      "basis": "estimate",
+      "source": "https://boxing-social.com/news/tyson-fury-oleksandr-usyk-reported-ppv-buys",
+      "confidence": "medium",
+      "note": "ESPN (unnamed sources) reported 1.5m+ worldwide PPV buys, the 'vast majority' from the UK. No UK-only split published."
+    },
+    {
+      "name": "Usyk v Fury II",
+      "date": "2024-12-21",
+      "broadcaster": "DAZN PPV / Sky Sports Box Office / TNT Sports Box Office",
+      "avg_viewers_m": null,
+      "peak_viewers_m": null,
+      "basis": "estimate",
+      "source": "https://en.wikipedia.org/wiki/Tyson_Fury",
+      "confidence": "low",
+      "note": "Wikipedia's PPV table lists 500,000+ worldwide buys. No UK split, and the primary source was not checked."
+    },
+    {
+      "name": "Joshua v Dubois",
+      "date": "2024-09-21",
+      "broadcaster": "DAZN PPV / Sky Sports Box Office / TNT Sports Box Office",
+      "avg_viewers_m": null,
+      "peak_viewers_m": null,
+      "basis": "estimate",
+      "source": "https://www.essentiallysports.com/boxing-news-boxing-rumors-disappointing-us-ppv-buys-for-anthony-joshua-vs-daniel-dubois-released",
+      "confidence": "low",
+      "note": "Second-hand claim (a radio host's YouTube video) of about 815,000 worldwide buys, only about 15,000 of them in the US, which implies most were UK. Not confirmed officially. Seen only in a search-result summary."
+    },
+    {
+      "name": "Champions League final 2023 (Man City v Inter)",
+      "date": "2023-06-10",
+      "broadcaster": "BT Sport",
+      "avg_viewers_m": 4.73,
+      "peak_viewers_m": 5.3,
+      "basis": "overnight",
+      "source": "https://www.sportsmole.co.uk/entertainment/man-city/tv-ratings/news/manchester-citys-champions-league-win-brings-in-over-5-3-million-to-bt-sport_516030.html",
+      "confidence": "low",
+      "note": "Peak 5.30m (34.6% share) at the final whistle. Match average 4.73m (20:00-22:00). Figures come from a search snippet only: the page now returns 410 Gone. 'Early figures' suggests overnight. Whether YouTube is included is unknown."
+    },
+    {
+      "name": "Champions League final 2026 (PSG v Arsenal)",
+      "date": "2026-05-30",
+      "broadcaster": "TNT Sports + HBO Max",
+      "avg_viewers_m": 2.4,
+      "peak_viewers_m": 4.6,
+      "basis": "overnight",
+      "source": "https://www.insideworldfootball.com/2026/06/02/uefa-champions-league-final-broadcast-figures/",
+      "confidence": "medium",
+      "note": "Pay-TV only, no free-to-air. TNT says reach was 7m+. YouGov estimates 3.0m legitimate viewers versus 16.2m via illegal streams. Basis not stated; next-day figures."
+    },
+    {
+      "name": "Grand National 2023",
+      "date": "2023-04-15",
+      "broadcaster": "ITV",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 7.5,
+      "basis": "peak",
+      "source": "https://www.racingpost.com/news/festivals/grand-national-festival/we-knew-this-would-be-the-case-earlier-start-time-behind-drop-in-viewing-figures-for-grand-national-says-itv-racings-ed-chamberlin-arRJU7D4FZgq/",
+      "confidence": "medium",
+      "note": "7.5m is quoted as the previous year's figure in Racing Post's 2024 article and in https://www.irishtimes.com/sport/racing/2025/04/04/slip-in-viewing-figures-suggests-reducing-grand-national-risk-has-also-reduced-its-appeal-as-a-spectacle. Racing Post also reported a 7.5m peak for 2022, so check before relying on it."
+    },
+    {
+      "name": "Grand National 2024",
+      "date": "2024-04-13",
+      "broadcaster": "ITV",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 6.1,
+      "basis": "peak",
+      "source": "https://www.racingpost.com/news/festivals/grand-national-festival/we-knew-this-would-be-the-case-earlier-start-time-behind-drop-in-viewing-figures-for-grand-national-says-itv-racings-ed-chamberlin-arRJU7D4FZgq/",
+      "confidence": "high",
+      "note": "Down 1.4m, blamed on the new 4pm off time. The Irish Times calls 6.1m the peak."
+    },
+    {
+      "name": "Grand National 2025",
+      "date": "2025-04-05",
+      "broadcaster": "ITV1 + ITVX",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 5.2,
+      "basis": "peak",
+      "source": "https://www.racingpost.com/news/festivals/grand-national-festival/itv-reveal-viewing-figures-for-2026-grand-national-with-peak-of-5.2-million-tuning-in-aqAIz3S9omBE/",
+      "confidence": "medium",
+      "note": "Taken from the 2026 article's comparison: 5.2m, average share 38.8%, peak share 60%. About 900k down on 2024."
+    },
+    {
+      "name": "Grand National 2026",
+      "date": "2026-04-11",
+      "broadcaster": "ITV1 + ITVX",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 5.2,
+      "basis": "peak",
+      "source": "https://www.racingpost.com/news/festivals/grand-national-festival/itv-reveal-viewing-figures-for-2026-grand-national-with-peak-of-5.2-million-tuning-in-aqAIz3S9omBE/",
+      "confidence": "high",
+      "note": "5.018m on TV + ITVX, 5.2m including other devices. Peak share 55%, programme average share 34.9%. Same day as Fury v Makhmudov."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2023",
+      "date": "2023-03-17",
+      "broadcaster": "ITV",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 1.7,
+      "basis": "peak",
+      "source": "https://www.racingpost.com/news/festivals/cheltenham-festival/racing-at-its-best-ed-chamberlin-lauds-historic-cheltenham-festival-week-as-1.7m-watch-gold-cup-on-itv-aGYs34E2vzG4/",
+      "confidence": "high",
+      "note": "Peak of 1.7m (given as 1.68m in Racing Post's 2024 article). Festival-week average 941k, 17% share."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2024",
+      "date": "2024-03-15",
+      "broadcaster": "ITV",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 1.59,
+      "basis": "peak",
+      "source": "https://racingpost.com/news/festivals/cheltenham-festival/itv-hails-cheltenham-audience-figures-and-urges-the-sport-to-recognise-how-popular-the-festival-is-with-viewers-aQN3l2V5J7rG",
+      "confidence": "high",
+      "note": "25% share. Festival-week average 953k."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2025",
+      "date": "2025-03-14",
+      "broadcaster": "ITV",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 1.8,
+      "basis": "peak",
+      "source": "https://www.sportcal.com/media/cheltenham-draws-increased-attendance-itv-coverage-suffers-dip/",
+      "confidence": "medium",
+      "note": "1.8m final-day peak for 2025, quoted in Sportcal's 2026 article. A Racing Post headline also says 1.8m (article not read)."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2026",
+      "date": "2026-03-13",
+      "broadcaster": "ITV",
+      "avg_viewers_m": 0.811,
+      "peak_viewers_m": 1.473,
+      "basis": "overnight",
+      "source": "https://www.sportcal.com/media/cheltenham-draws-increased-attendance-itv-coverage-suffers-dip/",
+      "confidence": "medium",
+      "note": "Highest average and peak of the four days; peak down about 18% on 2025. Festival average 775k. Basis not stated."
+    },
+    {
+      "name": "Euro 2024 final (Spain v England)",
+      "date": "2024-07-14",
+      "broadcaster": "BBC + ITV",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 24.2,
+      "basis": "overnight",
+      "source": "https://www.sportcal.com/media/euro-2024-final-attracts-24m-in-uk-12-year-high-for-rtve-in-spain/",
+      "confidence": "medium",
+      "note": "ITV press release headline gives a 24.2m combined TV peak (https://itv.com/presscentre/node/35091, which timed out when fetched). Sportcal: about 24m combined, BBC peak 19.3m / average 11.37m, ITV peak 6.4m / average 3.9m. The Guardian reportedly gave 23.8m."
+    },
+    {
+      "name": "Club World Cup 2025 final (Chelsea v PSG)",
+      "date": "2025-07-13",
+      "broadcaster": "Channel 5 (also free on DAZN)",
+      "avg_viewers_m": 1.7,
+      "peak_viewers_m": 2.4,
+      "basis": "overnight",
+      "source": "https://www.advanced-television.com/2025/07/15/2-4m-watch-chelsea-win-fifa-club-world-cup-on-5",
+      "confidence": "medium",
+      "note": "Figures are for 5's linear channel (12.7% share), plus 459k on 5's streaming service. Excludes DAZN. Inside World Football reports a 1.1m average and 2.3m peak instead."
+    },
+    {
+      "name": "World Cup 2026 final (Spain v Argentina) - BBC",
+      "date": "2026-07-19",
+      "broadcaster": "BBC One + iPlayer",
+      "avg_viewers_m": 13.9,
+      "peak_viewers_m": 15.8,
+      "basis": "overnight",
+      "source": "https://www.advanced-television.com/2026/07/20/bbc-thrashes-itv-in-world-cup-final-viewing-figures/",
+      "confidence": "medium",
+      "note": "64% share. Basis not stated; figures published the next day."
+    },
+    {
+      "name": "World Cup 2026 final (Spain v Argentina) - ITV",
+      "date": "2026-07-19",
+      "broadcaster": "ITV + ITVX",
+      "avg_viewers_m": null,
+      "peak_viewers_m": 3.8,
+      "basis": "overnight",
+      "source": "https://www.advanced-television.com/2026/07/20/bbc-thrashes-itv-in-world-cup-final-viewing-figures/",
+      "confidence": "medium",
+      "note": "Peak across devices. Prolific North gives a combined peak of about 17m (BBC 13.7m + ITV 3.4m, different basis). Sportcal gives a combined average of 12.1m."
+    }
+  ],
+  "events": [
+    {
+      "name": "Grand National 2023",
+      "start": "2023-04-15",
+      "end": "2023-04-15",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2023_Grand_National",
+      "confidence": "high",
+      "note": "Winner Corach Rambler. Full Aintree festival ran 13-15 Apr 2023. ITV broadcast the race live."
+    },
+    {
+      "name": "Grand National 2024",
+      "start": "2024-04-13",
+      "end": "2024-04-13",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2024_Grand_National",
+      "confidence": "high",
+      "note": "Winner I Am Maximus. First year the race went off at the earlier 4pm time. ITV. Aintree festival likely Thu-Sat 11-13 Apr, but no source seen for that."
+    },
+    {
+      "name": "Grand National 2025",
+      "start": "2025-04-05",
+      "end": "2025-04-05",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2025_Grand_National",
+      "confidence": "high",
+      "note": "Winner Nick Rockett (33/1). ITV. Festival dates not confirmed."
+    },
+    {
+      "name": "Grand National 2026",
+      "start": "2026-04-11",
+      "end": "2026-04-11",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2026_Grand_National",
+      "confidence": "high",
+      "note": "Winner I Am Maximus (second win). ITV. Same day as Fury v Makhmudov (Netflix)."
+    },
+    {
+      "name": "Cheltenham Festival 2023",
+      "start": "2023-03-14",
+      "end": "2023-03-17",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2023_Champion_Hurdle",
+      "confidence": "high",
+      "note": "Day 1 (Champion Hurdle) Tue 14 Mar. Gold Cup on Fri 17 Mar, won by Galopin Des Champs (per https://www.sportinglife.com/racing/news/itv-report-17m-watched-galopin-des-champs-win-the-boodles-cheltenham-gold-cup/208100). ITV."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2023",
+      "start": "2023-03-17",
+      "end": "2023-03-17",
+      "kind": "racing",
+      "source": "https://www.sportinglife.com/racing/news/itv-report-17m-watched-galopin-des-champs-win-the-boodles-cheltenham-gold-cup/208100",
+      "confidence": "high",
+      "note": "Winner Galopin Des Champs. ITV."
+    },
+    {
+      "name": "Cheltenham Festival 2024",
+      "start": "2024-03-12",
+      "end": "2024-03-15",
+      "kind": "racing",
+      "source": "https://www.irishtimes.com/sport/racing/2024/03/15/cheltenham-2024-day-four-live-updates-willie-mullins-and-paul-townend-chase-fourth-gold-cup",
+      "confidence": "medium",
+      "note": "Gold Cup on Fri 15 Mar (day four) is confirmed. The Tue 12 Mar start is inferred from the four-day Tue-Fri format, not seen stated."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2024",
+      "start": "2024-03-15",
+      "end": "2024-03-15",
+      "kind": "racing",
+      "source": "https://www.irishtimes.com/sport/racing/2024/03/15/cheltenham-2024-day-four-live-updates-willie-mullins-and-paul-townend-chase-fourth-gold-cup",
+      "confidence": "high",
+      "note": "Winner Galopin Des Champs (back-to-back). Centenary Gold Cup. ITV."
+    },
+    {
+      "name": "Cheltenham Festival 2025",
+      "start": "2025-03-11",
+      "end": "2025-03-14",
+      "kind": "racing",
+      "source": "https://www.thestar.com.my/sport/others/2025/03/15/horse-racing-inothewayurthinkin-wins-cheltenham-gold-cup",
+      "confidence": "medium",
+      "note": "Gold Cup on Fri 14 Mar (final day) is confirmed. The Tue 11 Mar start is inferred from the four-day Tue-Fri format."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2025",
+      "start": "2025-03-14",
+      "end": "2025-03-14",
+      "kind": "racing",
+      "source": "https://www.skysports.com/racing/news/12426/13328600/cheltenham-festival-inothewayurthinkin-takes-gold-cup-crown-from-dual-winner-galopin-des-champs",
+      "confidence": "high",
+      "note": "Winner Inothewayurthinkin (15/2). ITV."
+    },
+    {
+      "name": "Cheltenham Festival 2026",
+      "start": "2026-03-10",
+      "end": "2026-03-13",
+      "kind": "racing",
+      "source": "https://www.sportcal.com/media/cheltenham-draws-increased-attendance-itv-coverage-suffers-dip/",
+      "confidence": "high",
+      "note": "Festival ran 10-13 March 2026. ITV."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2026",
+      "start": "2026-03-13",
+      "end": "2026-03-13",
+      "kind": "racing",
+      "source": "https://www.rte.ie/sport/racing/2026/0313/1563200-gaelic-warrior-wins-gold-cup-as-mullins-equals-record",
+      "confidence": "high",
+      "note": "Winner Gaelic Warrior. ITV."
+    },
+    {
+      "name": "Champions League final 2023",
+      "start": "2023-06-10",
+      "end": "2023-06-10",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "Manchester City 1-0 Inter Milan, Istanbul. UK broadcaster BT Sport. Free YouTube stream not confirmed for 2023."
+    },
+    {
+      "name": "Champions League final 2024",
+      "start": "2024-06-01",
+      "end": "2024-06-01",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "Real Madrid 2-0 Borussia Dortmund, Wembley. UK: TNT Sports, plus a free stream on discovery+ (https://www.advanced-television.com/2024/05/15/uefa-finals-free-on-discovery)."
+    },
+    {
+      "name": "Champions League final 2025",
+      "start": "2025-05-31",
+      "end": "2025-05-31",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "PSG 5-0 Inter Milan, Munich. UK: TNT Sports, with a free stream on discovery+ announced before the match (from search snippet of a TNT Sports page)."
+    },
+    {
+      "name": "Champions League final 2026",
+      "start": "2026-05-30",
+      "end": "2026-05-30",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2026_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "PSG 1-1 Arsenal (PSG won 4-3 on penalties), Puskas Arena, Budapest. Afternoon kick-off. UK: TNT Sports and HBO Max, behind the paywall with no free-to-air (https://www.insideworldfootball.com/2026/06/02/uefa-champions-league-final-broadcast-figures/)."
+    },
+    {
+      "name": "Euro 2024 tournament",
+      "start": "2024-06-14",
+      "end": "2024-07-14",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024",
+      "confidence": "high",
+      "note": "Germany. UK broadcasters BBC and ITV."
+    },
+    {
+      "name": "Euro 2024 final",
+      "start": "2024-07-14",
+      "end": "2024-07-14",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_final",
+      "confidence": "high",
+      "note": "Spain 2-1 England, Berlin, 21:00 CEST (20:00 UK). Simulcast on BBC and ITV."
+    },
+    {
+      "name": "FIFA Club World Cup 2025 final",
+      "start": "2025-07-13",
+      "end": "2025-07-13",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final",
+      "confidence": "high",
+      "note": "Chelsea 3-0 PSG, MetLife Stadium. UK: DAZN (free) and Channel 5 (sublicence)."
+    },
+    {
+      "name": "FIFA World Cup 2026 tournament",
+      "start": "2026-06-11",
+      "end": "2026-07-19",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+      "confidence": "high",
+      "note": "USA/Canada/Mexico. UK broadcasters BBC and ITV. England lost the semi-final to Argentina."
+    },
+    {
+      "name": "FIFA World Cup 2026 final",
+      "start": "2026-07-19",
+      "end": "2026-07-19",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+      "confidence": "high",
+      "note": "Confirmed played 19 July 2026: Spain 1-0 Argentina after extra time, MetLife Stadium. BBC and ITV."
+    },
+    {
+      "name": "Joshua v Franklin",
+      "start": "2023-04-01",
+      "end": "2023-04-01",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "confidence": "high",
+      "note": "Joshua won UD, O2 Arena London. DAZN, the first fight of Joshua's five-year DAZN deal."
+    },
+    {
+      "name": "Joshua v Helenius",
+      "start": "2023-08-12",
+      "end": "2023-08-12",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "confidence": "medium",
+      "note": "Joshua won KO7, O2 Arena London. Broadcaster not stated on the source page (likely DAZN under his deal, unverified)."
+    },
+    {
+      "name": "Usyk v Dubois I",
+      "start": "2023-08-26",
+      "end": "2023-08-26",
+      "kind": "boxing",
+      "source": "https://www.boxingnews24.com/2023/08/oleksandr-uysk-daniel-dubois-uk-fight-time-ticket-price-and-online-stream",
+      "confidence": "high",
+      "note": "Usyk won KO9, Wroclaw, Poland. UK: TNT Sports Box Office PPV £19.95. Date and result per https://en.wikipedia.org/wiki/Oleksandr_Usyk."
+    },
+    {
+      "name": "Fury v Ngannou",
+      "start": "2023-10-28",
+      "end": "2023-10-28",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Tyson_Fury",
+      "confidence": "high",
+      "note": "Fury won SD, Kingdom Arena Riyadh. UK: TNT Sports Box Office PPV (UK buys unknown)."
+    },
+    {
+      "name": "Day of Reckoning: Joshua v Wallin (and Wilder v Parker)",
+      "start": "2023-12-23",
+      "end": "2023-12-23",
+      "kind": "boxing",
+      "source": "https://tntsports.co.uk/boxing/how-to-watch-anthony-joshua-deontay-wilder-and-more-on-day-of-reckoning-on-tnt-sports-box-office-liv_sto9921641/story.shtml",
+      "confidence": "medium",
+      "note": "Joshua won RTD5, Riyadh. Main-event ringwalks about 22:30 UK. UK PPV £19.99. Sources disagree on the UK outlet: TNT says TNT Sports Box Office, DAZN's listing says DAZN. Date per https://en.wikipedia.org/wiki/Anthony_Joshua."
+    },
+    {
+      "name": "Joshua v Ngannou (Knockout Chaos)",
+      "start": "2024-03-08",
+      "end": "2024-03-08",
+      "kind": "boxing",
+      "source": "https://www.trustedreviews.com/news/joshua-vs-ngannou-live-stream-how-to-watch-aj-fight-in-the-uk-tonight-4445769",
+      "confidence": "high",
+      "note": "Friday night. Joshua won KO2, Kingdom Arena Riyadh. UK: DAZN PPV £19.99 and Sky Sports Box Office. Ringwalks about 22:50 UK. Date per https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Francis_Ngannou."
+    },
+    {
+      "name": "Usyk v Fury I",
+      "start": "2024-05-18",
+      "end": "2024-05-18",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk_vs._Tyson_Fury",
+      "confidence": "high",
+      "note": "Usyk won SD, Riyadh. Undisputed heavyweight title. UK PPV (about £24.95-£24.99) on DAZN PPV, Sky Sports Box Office and TNT Sports Box Office (https://ca.sports.yahoo.com/news/fury-vs-usyk-air-live-170200009.html)."
+    },
+    {
+      "name": "Joshua v Dubois",
+      "start": "2024-09-21",
+      "end": "2024-09-21",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "confidence": "high",
+      "note": "Dubois won KO5, Wembley Stadium, record crowd of about 96,000. UK: DAZN PPV plus Sky Sports Box Office and TNT Sports Box Office, £19.99 (https://www.techradar.com/streaming/entertainment/joshua-vs-dubois-live-stream-2024)."
+    },
+    {
+      "name": "Jake Paul v Mike Tyson (with Taylor v Serrano II)",
+      "start": "2024-11-15",
+      "end": "2024-11-16",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Jake_Paul_vs._Mike_Tyson",
+      "confidence": "high",
+      "note": "AT&T Stadium, Arlington, 15 Nov US time, which is the early hours of 16 Nov in the UK. Netflix (free to members). Ranked #1 on Netflix in the UK per Netflix."
+    },
+    {
+      "name": "Usyk v Fury II",
+      "start": "2024-12-21",
+      "end": "2024-12-21",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk_vs._Tyson_Fury_II",
+      "confidence": "high",
+      "note": "Usyk won UD 116-112 x3, Kingdom Arena Riyadh. UK: DAZN, Sky Sports and TNT Sports PPV."
+    },
+    {
+      "name": "Taylor v Serrano III",
+      "start": "2025-07-11",
+      "end": "2025-07-12",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Katie_Taylor_vs._Amanda_Serrano_III",
+      "confidence": "high",
+      "note": "Correction to the brief: the fight was 11 July 2025, not 3 July. Madison Square Garden, New York. UK viewing ran into early 12 July. Netflix. Taylor won MD."
+    },
+    {
+      "name": "Usyk v Dubois II",
+      "start": "2025-07-19",
+      "end": "2025-07-19",
+      "kind": "boxing",
+      "source": "https://www.planetsport.com/boxing/news/usyk-vs-dubois-2-how-to-watch-live-stream-ppv-price-and-fight-time",
+      "confidence": "high",
+      "note": "Usyk won KO5, Wembley Stadium. UK: DAZN PPV £24.99, main event about 21:45 BST. Date per https://en.wikipedia.org/wiki/Oleksandr_Usyk."
+    },
+    {
+      "name": "Canelo v Crawford",
+      "start": "2025-09-13",
+      "end": "2025-09-14",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez_vs._Terence_Crawford",
+      "confidence": "high",
+      "note": "Allegiant Stadium, Las Vegas area, 13 Sep US time, which is the early hours of 14 Sep in the UK. Netflix worldwide. Crawford won UD. Ranked #1 on Netflix in the UK."
+    },
+    {
+      "name": "Jake Paul v Anthony Joshua",
+      "start": "2025-12-19",
+      "end": "2025-12-20",
+      "kind": "boxing",
+      "source": "https://www.netflix.com/tudum/articles/jake-vs-joshua-uk-start-time",
+      "confidence": "high",
+      "note": "Kaseya Center, Miami, Fri 19 Dec. UK prelims 21:45 Fri 19 Dec, main card 01:00 Sat 20 Dec GMT. Netflix. Joshua won KO6."
+    },
+    {
+      "name": "Tyson Fury v Arslanbek Makhmudov",
+      "start": "2026-04-11",
+      "end": "2026-04-11",
+      "kind": "boxing",
+      "source": "https://www.advanced-television.com/2026/04/15/netflix-5m-uk-viewers-watched-fury-vs-makhmudov/",
+      "confidence": "high",
+      "note": "Tottenham Hotspur Stadium, London. Netflix. Fury won UD. Sky Vegas partnered with/sponsored Netflix's broadcast (https://igamingexpert.com/news/affiliates/sky-vegas-netflix-tyson-fury-igaming/). Conor Benn on the card. Same day as the Grand National."
+    },
+    {
+      "name": "Joshua v Prenga",
+      "start": "2026-07-25",
+      "end": "2026-07-25",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "confidence": "medium",
+      "note": "Joshua won KO2, Jeddah Superdome. DAZN exclusive. Lower UK interest."
+    },
+    {
+      "name": "Tyson Fury v Anthony Joshua (scheduled)",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "kind": "boxing",
+      "source": "https://www.aljazeera.com/sports/2026/9/24/tyson-fury-to-face-british-rival-anthony-joshua-in-cardiff-on-december-11",
+      "confidence": "medium",
+      "note": "Future event, announced 24 Sep 2026: Fri 11 Dec 2026, Principality Stadium, Cardiff, live on Netflix at no extra cost (https://www.advanced-television.com/2026/09/25/fury-vs-joshua-to-stream-live-on-netflix/). Ringwalks reported for about 01:00 GMT, so the main event may fall on 12 Dec UK time. A Netflix Tudum page once says 'Dec. 19' (typo)."
+    },
+    {
+      "name": "Christmas Day 2023",
+      "start": "2023-12-25",
+      "end": "2023-12-25",
+      "kind": "seasonal",
+      "source": "https://www.gov.uk/bank-holidays",
+      "confidence": "high",
+      "note": "Monday."
+    },
+    {
+      "name": "Christmas Day 2024",
+      "start": "2024-12-25",
+      "end": "2024-12-25",
+      "kind": "seasonal",
+      "source": "https://www.gov.uk/bank-holidays",
+      "confidence": "high",
+      "note": "Wednesday. Usyk v Fury II was 4 days earlier."
+    },
+    {
+      "name": "Christmas Day 2025",
+      "start": "2025-12-25",
+      "end": "2025-12-25",
+      "kind": "seasonal",
+      "source": "https://www.gov.uk/bank-holidays",
+      "confidence": "high",
+      "note": "Thursday. Paul v Joshua was 6 days earlier."
+    },
+    {
+      "name": "Christmas Day 2026",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "kind": "seasonal",
+      "source": "https://www.gov.uk/bank-holidays",
+      "confidence": "high",
+      "note": "Friday. Boxing Day substitute holiday Mon 28 Dec 2026. Fury v Joshua is 2 weeks earlier."
+    }
+  ],
+  "_research": "atl, viewership, events, drivers.safer_gambling_week and drivers.flags were researched from public sources on 2 Dec 2026. Every row has a source and a confidence level (high = broadcaster/brand/official; medium = trade press or Wikipedia citing BARB; low = unconfirmed or estimate). Check medium and low rows before quoting them."
+}
