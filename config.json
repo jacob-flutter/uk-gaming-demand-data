@@ -2835,40 +2835,301 @@
   ],
   "events": [
     {
-      "name": "Grand National 2023",
-      "start": "2023-04-15",
-      "end": "2023-04-15",
-      "kind": "racing",
-      "source": "https://en.wikipedia.org/wiki/2023_Grand_National",
+      "name": "PDC World Darts Championship 2022",
+      "start": "2021-12-15",
+      "end": "2022-01-03",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2022_PDC_World_Darts_Championship",
       "confidence": "high",
-      "note": "Winner Corach Rambler. Full Aintree festival ran 13-15 Apr 2023. ITV broadcast the race live."
+      "note": "Peter Wright beat Michael Smith; Sky Sports"
     },
     {
-      "name": "Grand National 2024",
-      "start": "2024-04-13",
-      "end": "2024-04-13",
-      "kind": "racing",
-      "source": "https://en.wikipedia.org/wiki/2024_Grand_National",
+      "name": "Six Nations 2022",
+      "start": "2022-02-05",
+      "end": "2022-03-19",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2022_Six_Nations_Championship",
       "confidence": "high",
-      "note": "Winner I Am Maximus. First year the race went off at the earlier 4pm time. ITV. Aintree festival likely Thu-Sat 11-13 Apr, but no source seen for that."
+      "note": "France Grand Slam; BBC/ITV"
     },
     {
-      "name": "Grand National 2025",
-      "start": "2025-04-05",
-      "end": "2025-04-05",
-      "kind": "racing",
-      "source": "https://en.wikipedia.org/wiki/2025_Grand_National",
+      "name": "Carabao Cup final 2022",
+      "start": "2022-02-27",
+      "end": "2022-02-27",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
       "confidence": "high",
-      "note": "Winner Nick Rockett (33/1). ITV. Festival dates not confirmed."
+      "note": "Liverpool beat Chelsea on penalties (0-0); Sky Sports"
     },
     {
-      "name": "Grand National 2026",
-      "start": "2026-04-11",
-      "end": "2026-04-11",
+      "name": "Cheltenham Festival 2022",
+      "start": "2022-03-15",
+      "end": "2022-03-18",
       "kind": "racing",
-      "source": "https://en.wikipedia.org/wiki/2026_Grand_National",
+      "source": "https://en.wikipedia.org/wiki/2022_Cheltenham_Festival",
       "confidence": "high",
-      "note": "Winner I Am Maximus (second win). ITV. Same day as Fury v Makhmudov (Netflix)."
+      "note": "Gold Cup: A Plus Tard; ITV"
+    },
+    {
+      "name": "Cheltenham Gold Cup 2022",
+      "start": "2022-03-18",
+      "end": "2022-03-18",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2022_Cheltenham_Gold_Cup",
+      "confidence": "high",
+      "note": "won by A Plus Tard; ITV"
+    },
+    {
+      "name": "Six Nations 2022 final weekend",
+      "start": "2022-03-19",
+      "end": "2022-03-19",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2022_Six_Nations_Championship",
+      "confidence": "high",
+      "note": "France Grand Slam (Super Saturday); BBC/ITV"
+    },
+    {
+      "name": "The Masters 2022",
+      "start": "2022-04-07",
+      "end": "2022-04-10",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2022_Masters_Tournament",
+      "confidence": "high",
+      "note": "Scottie Scheffler won; Sky Sports/BBC highlights"
+    },
+    {
+      "name": "Grand National 2022",
+      "start": "2022-04-09",
+      "end": "2022-04-09",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2022_Grand_National",
+      "confidence": "high",
+      "note": "won by Noble Yeats; ITV"
+    },
+    {
+      "name": "World Snooker Championship 2022",
+      "start": "2022-04-16",
+      "end": "2022-05-02",
+      "kind": "snooker",
+      "source": "https://en.wikipedia.org/wiki/2022_World_Snooker_Championship",
+      "confidence": "high",
+      "note": "Ronnie O'Sullivan won (7th title); BBC"
+    },
+    {
+      "name": "Fury v Whyte",
+      "start": "2022-04-23",
+      "end": "2022-04-23",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Dillian_Whyte",
+      "confidence": "high",
+      "note": "Fury won by TKO6 at Wembley; BT Sport Box Office"
+    },
+    {
+      "name": "Taylor v Serrano I",
+      "start": "2022-04-30",
+      "end": "2022-04-30",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Katie_Taylor_vs._Amanda_Serrano",
+      "confidence": "high",
+      "note": "Taylor won by split decision at MSG; DAZN"
+    },
+    {
+      "name": "FA Cup final 2022",
+      "start": "2022-05-14",
+      "end": "2022-05-14",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "confidence": "high",
+      "note": "Liverpool beat Chelsea on penalties (0-0); BBC/ITV"
+    },
+    {
+      "name": "Premier League final day 2021-22",
+      "start": "2022-05-22",
+      "end": "2022-05-22",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2021–22_Premier_League",
+      "confidence": "high",
+      "note": "Man City champions on final day (3-2 v Aston Villa); Sky Sports"
+    },
+    {
+      "name": "Champions League final 2022",
+      "start": "2022-05-28",
+      "end": "2022-05-28",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "Real Madrid 1-0 Liverpool in Paris; BT Sport"
+    },
+    {
+      "name": "Epsom Derby 2022",
+      "start": "2022-06-04",
+      "end": "2022-06-04",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2022_Epsom_Derby",
+      "confidence": "high",
+      "note": "won by Desert Crown; ITV"
+    },
+    {
+      "name": "Premier League Darts finals night 2022",
+      "start": "2022-06-13",
+      "end": "2022-06-13",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2022_Premier_League_Darts",
+      "confidence": "high",
+      "note": "Michael van Gerwen beat Joe Cullen 11-10 (Berlin); Sky Sports"
+    },
+    {
+      "name": "Royal Ascot 2022",
+      "start": "2022-06-14",
+      "end": "2022-06-18",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Royal_Ascot",
+      "confidence": "high",
+      "note": "Gold Cup: Kyprios; ITV"
+    },
+    {
+      "name": "Wimbledon 2022",
+      "start": "2022-06-27",
+      "end": "2022-07-10",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2022_Wimbledon_Championships",
+      "confidence": "high",
+      "note": "Djokovic beat Kyrgios; BBC"
+    },
+    {
+      "name": "British Grand Prix 2022",
+      "start": "2022-07-03",
+      "end": "2022-07-03",
+      "kind": "f1",
+      "source": "https://en.wikipedia.org/wiki/2022_British_Grand_Prix",
+      "confidence": "high",
+      "note": "Carlos Sainz won; Sky Sports"
+    },
+    {
+      "name": "Wimbledon 2022 men's final",
+      "start": "2022-07-10",
+      "end": "2022-07-10",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2022_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+      "confidence": "high",
+      "note": "Djokovic beat Kyrgios; BBC"
+    },
+    {
+      "name": "The Open 2022",
+      "start": "2022-07-14",
+      "end": "2022-07-17",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2022_Open_Championship",
+      "confidence": "high",
+      "note": "150th Open, St Andrews; Cameron Smith won; Sky Sports"
+    },
+    {
+      "name": "Glorious Goodwood 2022",
+      "start": "2022-07-26",
+      "end": "2022-07-30",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Glorious_Goodwood",
+      "confidence": "high",
+      "note": "Sussex Stakes: Baaeed; ITV"
+    },
+    {
+      "name": "Women's Euro 2022 final",
+      "start": "2022-07-31",
+      "end": "2022-07-31",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_final",
+      "confidence": "high",
+      "note": "England 2-1 Germany (aet) at Wembley; BBC"
+    },
+    {
+      "name": "Premier League opening weekend 2022-23",
+      "start": "2022-08-05",
+      "end": "2022-08-07",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022–23_Premier_League",
+      "confidence": "high",
+      "note": "Fri Crystal Palace 0-2 Arsenal to Sun; Sky/BT Sport"
+    },
+    {
+      "name": "Usyk v Joshua II",
+      "start": "2022-08-20",
+      "end": "2022-08-20",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk_vs._Anthony_Joshua_II",
+      "confidence": "high",
+      "note": "Usyk won by split decision in Jeddah; Sky Sports Box Office"
+    },
+    {
+      "name": "FIFA World Cup 2022 (Qatar)",
+      "start": "2022-11-20",
+      "end": "2022-12-18",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+      "confidence": "high",
+      "note": "Argentina won; England out in QF to France; BBC/ITV"
+    },
+    {
+      "name": "Fury v Chisora III",
+      "start": "2022-12-03",
+      "end": "2022-12-03",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Derek_Chisora_III",
+      "confidence": "high",
+      "note": "Fury won by TKO10 at Tottenham; BT Sport Box Office"
+    },
+    {
+      "name": "PDC World Darts Championship 2023",
+      "start": "2022-12-15",
+      "end": "2023-01-03",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2023_PDC_World_Darts_Championship",
+      "confidence": "high",
+      "note": "Michael Smith beat Michael van Gerwen; Sky Sports"
+    },
+    {
+      "name": "FIFA World Cup 2022 final",
+      "start": "2022-12-18",
+      "end": "2022-12-18",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+      "confidence": "high",
+      "note": "Argentina 3-3 France, Argentina won on penalties; BBC/ITV"
+    },
+    {
+      "name": "Boxing Day football fixtures 2022",
+      "start": "2022-12-26",
+      "end": "2022-12-26",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022–23_Premier_League",
+      "confidence": "high",
+      "note": "PL resumed after World Cup (e.g. Brentford 2-2 Spurs, Liverpool 3-1 Villa)"
+    },
+    {
+      "name": "King George VI Chase 2022",
+      "start": "2022-12-26",
+      "end": "2022-12-26",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/King_George_VI_Chase",
+      "confidence": "high",
+      "note": "won by Bravemansgame; ITV"
+    },
+    {
+      "name": "Six Nations 2023",
+      "start": "2023-02-04",
+      "end": "2023-03-18",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2023_Six_Nations_Championship",
+      "confidence": "high",
+      "note": "Ireland Grand Slam; BBC/ITV"
+    },
+    {
+      "name": "Carabao Cup final 2023",
+      "start": "2023-02-26",
+      "end": "2023-02-26",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2023_EFL_Cup_final",
+      "confidence": "high",
+      "note": "Man Utd 2-0 Newcastle; Sky Sports"
     },
     {
       "name": "Cheltenham Festival 2023",
@@ -2889,6 +3150,303 @@
       "note": "Winner Galopin Des Champs. ITV."
     },
     {
+      "name": "Six Nations 2023 final weekend",
+      "start": "2023-03-18",
+      "end": "2023-03-18",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2023_Six_Nations_Championship",
+      "confidence": "high",
+      "note": "Ireland Grand Slam (Super Saturday); BBC/ITV"
+    },
+    {
+      "name": "Joshua v Franklin",
+      "start": "2023-04-01",
+      "end": "2023-04-01",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "confidence": "high",
+      "note": "Joshua won UD, O2 Arena London. DAZN, the first fight of Joshua's five-year DAZN deal."
+    },
+    {
+      "name": "The Masters 2023",
+      "start": "2023-04-06",
+      "end": "2023-04-09",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2023_Masters_Tournament",
+      "confidence": "high",
+      "note": "Jon Rahm won; Sky Sports/BBC highlights"
+    },
+    {
+      "name": "Grand National 2023",
+      "start": "2023-04-15",
+      "end": "2023-04-15",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2023_Grand_National",
+      "confidence": "high",
+      "note": "Winner Corach Rambler. Full Aintree festival ran 13-15 Apr 2023. ITV broadcast the race live."
+    },
+    {
+      "name": "World Snooker Championship 2023",
+      "start": "2023-04-15",
+      "end": "2023-05-01",
+      "kind": "snooker",
+      "source": "https://en.wikipedia.org/wiki/2023_World_Snooker_Championship",
+      "confidence": "high",
+      "note": "Luca Brecel won; BBC"
+    },
+    {
+      "name": "Premier League Darts finals night 2023",
+      "start": "2023-05-25",
+      "end": "2023-05-25",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2023_Premier_League_Darts",
+      "confidence": "high",
+      "note": "Michael van Gerwen beat Gerwyn Price 11-5 (O2); Sky Sports"
+    },
+    {
+      "name": "Premier League final day 2022-23",
+      "start": "2023-05-28",
+      "end": "2023-05-28",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2022–23_Premier_League",
+      "confidence": "high",
+      "note": "Man City already champions; Sky Sports"
+    },
+    {
+      "name": "Epsom Derby 2023",
+      "start": "2023-06-03",
+      "end": "2023-06-03",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2023_Epsom_Derby",
+      "confidence": "high",
+      "note": "won by Auguste Rodin; ITV"
+    },
+    {
+      "name": "FA Cup final 2023",
+      "start": "2023-06-03",
+      "end": "2023-06-03",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2023_FA_Cup_final",
+      "confidence": "high",
+      "note": "Man City 2-1 Man Utd; BBC/ITV"
+    },
+    {
+      "name": "Champions League final 2023",
+      "start": "2023-06-10",
+      "end": "2023-06-10",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "Manchester City 1-0 Inter Milan, Istanbul. UK broadcaster BT Sport. Free YouTube stream not confirmed for 2023."
+    },
+    {
+      "name": "The Ashes 2023 (England)",
+      "start": "2023-06-16",
+      "end": "2023-07-31",
+      "kind": "cricket",
+      "source": "https://en.wikipedia.org/wiki/2023_Ashes_series",
+      "confidence": "high",
+      "note": "series drawn 2-2, Australia retained; Sky Sports"
+    },
+    {
+      "name": "Royal Ascot 2023",
+      "start": "2023-06-20",
+      "end": "2023-06-24",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Royal_Ascot",
+      "confidence": "high",
+      "note": "Gold Cup: Courage Mon Ami; ITV"
+    },
+    {
+      "name": "Wimbledon 2023",
+      "start": "2023-07-03",
+      "end": "2023-07-16",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2023_Wimbledon_Championships",
+      "confidence": "high",
+      "note": "Alcaraz beat Djokovic; BBC"
+    },
+    {
+      "name": "British Grand Prix 2023",
+      "start": "2023-07-09",
+      "end": "2023-07-09",
+      "kind": "f1",
+      "source": "https://en.wikipedia.org/wiki/2023_British_Grand_Prix",
+      "confidence": "high",
+      "note": "Max Verstappen won; Sky Sports"
+    },
+    {
+      "name": "Wimbledon 2023 men's final",
+      "start": "2023-07-16",
+      "end": "2023-07-16",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2023_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+      "confidence": "high",
+      "note": "Alcaraz beat Djokovic; BBC"
+    },
+    {
+      "name": "The Open 2023",
+      "start": "2023-07-20",
+      "end": "2023-07-23",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2023_Open_Championship",
+      "confidence": "high",
+      "note": "Royal Liverpool; Brian Harman won; Sky Sports"
+    },
+    {
+      "name": "Glorious Goodwood 2023",
+      "start": "2023-08-01",
+      "end": "2023-08-05",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Glorious_Goodwood",
+      "confidence": "high",
+      "note": "Sussex Stakes: Paddington; ITV"
+    },
+    {
+      "name": "Premier League opening weekend 2023-24",
+      "start": "2023-08-11",
+      "end": "2023-08-14",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2023–24_Premier_League",
+      "confidence": "high",
+      "note": "Fri Burnley 0-3 Man City to Mon Man Utd v Wolves; Sky/TNT Sports"
+    },
+    {
+      "name": "Joshua v Helenius",
+      "start": "2023-08-12",
+      "end": "2023-08-12",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "confidence": "medium",
+      "note": "Joshua won KO7, O2 Arena London. Broadcaster not stated on the source page (likely DAZN under his deal, unverified)."
+    },
+    {
+      "name": "Women's World Cup 2023 final",
+      "start": "2023-08-20",
+      "end": "2023-08-20",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2023_FIFA_Women%27s_World_Cup_final",
+      "confidence": "high",
+      "note": "Spain 1-0 England in Sydney; BBC/ITV"
+    },
+    {
+      "name": "Usyk v Dubois I",
+      "start": "2023-08-26",
+      "end": "2023-08-26",
+      "kind": "boxing",
+      "source": "https://www.boxingnews24.com/2023/08/oleksandr-uysk-daniel-dubois-uk-fight-time-ticket-price-and-online-stream",
+      "confidence": "high",
+      "note": "Usyk won KO9, Wroclaw, Poland. UK: TNT Sports Box Office PPV £19.95. Date and result per https://en.wikipedia.org/wiki/Oleksandr_Usyk."
+    },
+    {
+      "name": "Rugby World Cup 2023 (France)",
+      "start": "2023-09-08",
+      "end": "2023-10-28",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2023_Rugby_World_Cup",
+      "confidence": "high",
+      "note": "South Africa won; England 3rd; ITV"
+    },
+    {
+      "name": "Ryder Cup 2023 (Rome)",
+      "start": "2023-09-29",
+      "end": "2023-10-01",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2023_Ryder_Cup",
+      "confidence": "high",
+      "note": "Europe won 16.5-11.5; Sky Sports"
+    },
+    {
+      "name": "Fury v Ngannou",
+      "start": "2023-10-28",
+      "end": "2023-10-28",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Tyson_Fury",
+      "confidence": "high",
+      "note": "Fury won SD, Kingdom Arena Riyadh. UK: TNT Sports Box Office PPV (UK buys unknown)."
+    },
+    {
+      "name": "Rugby World Cup 2023 final",
+      "start": "2023-10-28",
+      "end": "2023-10-28",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2023_Rugby_World_Cup_final",
+      "confidence": "high",
+      "note": "South Africa 12-11 New Zealand; ITV"
+    },
+    {
+      "name": "PDC World Darts Championship 2024",
+      "start": "2023-12-15",
+      "end": "2024-01-03",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2024_PDC_World_Darts_Championship",
+      "confidence": "high",
+      "note": "Luke Humphries beat Luke Littler; Sky Sports"
+    },
+    {
+      "name": "Day of Reckoning: Joshua v Wallin (and Wilder v Parker)",
+      "start": "2023-12-23",
+      "end": "2023-12-23",
+      "kind": "boxing",
+      "source": "https://tntsports.co.uk/boxing/how-to-watch-anthony-joshua-deontay-wilder-and-more-on-day-of-reckoning-on-tnt-sports-box-office-liv_sto9921641/story.shtml",
+      "confidence": "medium",
+      "note": "Joshua won RTD5, Riyadh. Main-event ringwalks about 22:30 UK. UK PPV £19.99. Sources disagree on the UK outlet: TNT says TNT Sports Box Office, DAZN's listing says DAZN. Date per https://en.wikipedia.org/wiki/Anthony_Joshua."
+    },
+    {
+      "name": "Christmas Day 2023",
+      "start": "2023-12-25",
+      "end": "2023-12-25",
+      "kind": "seasonal",
+      "source": "https://www.gov.uk/bank-holidays",
+      "confidence": "high",
+      "note": "Monday."
+    },
+    {
+      "name": "Boxing Day football fixtures 2023",
+      "start": "2023-12-26",
+      "end": "2023-12-26",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2023–24_Premier_League",
+      "confidence": "high",
+      "note": "full PL programme across 26-27 Dec"
+    },
+    {
+      "name": "King George VI Chase 2023",
+      "start": "2023-12-26",
+      "end": "2023-12-26",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/King_George_VI_Chase",
+      "confidence": "high",
+      "note": "won by Hewick; ITV"
+    },
+    {
+      "name": "Six Nations 2024",
+      "start": "2024-02-02",
+      "end": "2024-03-16",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2024_Six_Nations_Championship",
+      "confidence": "high",
+      "note": "Ireland champions; BBC/ITV"
+    },
+    {
+      "name": "Carabao Cup final 2024",
+      "start": "2024-02-25",
+      "end": "2024-02-25",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "confidence": "high",
+      "note": "Liverpool 1-0 Chelsea (aet); Sky Sports"
+    },
+    {
+      "name": "Joshua v Ngannou (Knockout Chaos)",
+      "start": "2024-03-08",
+      "end": "2024-03-08",
+      "kind": "boxing",
+      "source": "https://www.trustedreviews.com/news/joshua-vs-ngannou-live-stream-how-to-watch-aj-fight-in-the-uk-tonight-4445769",
+      "confidence": "high",
+      "note": "Friday night. Joshua won KO2, Kingdom Arena Riyadh. UK: DAZN PPV £19.99 and Sky Sports Box Office. Ringwalks about 22:50 UK. Date per https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Francis_Ngannou."
+    },
+    {
       "name": "Cheltenham Festival 2024",
       "start": "2024-03-12",
       "end": "2024-03-15",
@@ -2907,49 +3465,76 @@
       "note": "Winner Galopin Des Champs (back-to-back). Centenary Gold Cup. ITV."
     },
     {
-      "name": "Cheltenham Festival 2025",
-      "start": "2025-03-11",
-      "end": "2025-03-14",
-      "kind": "racing",
-      "source": "https://www.thestar.com.my/sport/others/2025/03/15/horse-racing-inothewayurthinkin-wins-cheltenham-gold-cup",
-      "confidence": "medium",
-      "note": "Gold Cup on Fri 14 Mar (final day) is confirmed. The Tue 11 Mar start is inferred from the four-day Tue-Fri format."
-    },
-    {
-      "name": "Cheltenham Gold Cup 2025",
-      "start": "2025-03-14",
-      "end": "2025-03-14",
-      "kind": "racing",
-      "source": "https://www.skysports.com/racing/news/12426/13328600/cheltenham-festival-inothewayurthinkin-takes-gold-cup-crown-from-dual-winner-galopin-des-champs",
+      "name": "Six Nations 2024 final weekend",
+      "start": "2024-03-16",
+      "end": "2024-03-16",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2024_Six_Nations_Championship",
       "confidence": "high",
-      "note": "Winner Inothewayurthinkin (15/2). ITV."
+      "note": "Ireland champions (Super Saturday); BBC/ITV"
     },
     {
-      "name": "Cheltenham Festival 2026",
-      "start": "2026-03-10",
-      "end": "2026-03-13",
-      "kind": "racing",
-      "source": "https://www.sportcal.com/media/cheltenham-draws-increased-attendance-itv-coverage-suffers-dip/",
+      "name": "The Masters 2024",
+      "start": "2024-04-11",
+      "end": "2024-04-14",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2024_Masters_Tournament",
       "confidence": "high",
-      "note": "Festival ran 10-13 March 2026. ITV."
+      "note": "Scottie Scheffler won; Sky Sports/BBC highlights"
     },
     {
-      "name": "Cheltenham Gold Cup 2026",
-      "start": "2026-03-13",
-      "end": "2026-03-13",
+      "name": "Grand National 2024",
+      "start": "2024-04-13",
+      "end": "2024-04-13",
       "kind": "racing",
-      "source": "https://www.rte.ie/sport/racing/2026/0313/1563200-gaelic-warrior-wins-gold-cup-as-mullins-equals-record",
+      "source": "https://en.wikipedia.org/wiki/2024_Grand_National",
       "confidence": "high",
-      "note": "Winner Gaelic Warrior. ITV."
+      "note": "Winner I Am Maximus. First year the race went off at the earlier 4pm time. ITV. Aintree festival likely Thu-Sat 11-13 Apr, but no source seen for that."
     },
     {
-      "name": "Champions League final 2023",
-      "start": "2023-06-10",
-      "end": "2023-06-10",
+      "name": "World Snooker Championship 2024",
+      "start": "2024-04-20",
+      "end": "2024-05-06",
+      "kind": "snooker",
+      "source": "https://en.wikipedia.org/wiki/2024_World_Snooker_Championship",
+      "confidence": "high",
+      "note": "Kyren Wilson won; BBC"
+    },
+    {
+      "name": "Usyk v Fury I",
+      "start": "2024-05-18",
+      "end": "2024-05-18",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk_vs._Tyson_Fury",
+      "confidence": "high",
+      "note": "Usyk won SD, Riyadh. Undisputed heavyweight title. UK PPV (about £24.95-£24.99) on DAZN PPV, Sky Sports Box Office and TNT Sports Box Office (https://ca.sports.yahoo.com/news/fury-vs-usyk-air-live-170200009.html)."
+    },
+    {
+      "name": "Premier League final day 2023-24",
+      "start": "2024-05-19",
+      "end": "2024-05-19",
       "kind": "football",
-      "source": "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
+      "source": "https://en.wikipedia.org/wiki/2023–24_Premier_League",
       "confidence": "high",
-      "note": "Manchester City 1-0 Inter Milan, Istanbul. UK broadcaster BT Sport. Free YouTube stream not confirmed for 2023."
+      "note": "Man City champions on final day (4th in a row); Sky Sports"
+    },
+    {
+      "name": "Premier League Darts finals night 2024",
+      "start": "2024-05-23",
+      "end": "2024-05-23",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2024_Premier_League_Darts",
+      "confidence": "high",
+      "note": "Luke Littler beat Luke Humphries 11-7 with nine-darter (O2); Sky Sports"
+    },
+    {
+      "name": "FA Cup final 2024",
+      "start": "2024-05-25",
+      "end": "2024-05-25",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "confidence": "high",
+      "note": "Man Utd 2-1 Man City; BBC/ITV"
     },
     {
       "name": "Champions League final 2024",
@@ -2961,22 +3546,13 @@
       "note": "Real Madrid 2-0 Borussia Dortmund, Wembley. UK: TNT Sports, plus a free stream on discovery+ (https://www.advanced-television.com/2024/05/15/uefa-finals-free-on-discovery)."
     },
     {
-      "name": "Champions League final 2025",
-      "start": "2025-05-31",
-      "end": "2025-05-31",
-      "kind": "football",
-      "source": "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final",
+      "name": "Epsom Derby 2024",
+      "start": "2024-06-01",
+      "end": "2024-06-01",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2024_Epsom_Derby",
       "confidence": "high",
-      "note": "PSG 5-0 Inter Milan, Munich. UK: TNT Sports, with a free stream on discovery+ announced before the match (from search snippet of a TNT Sports page)."
-    },
-    {
-      "name": "Champions League final 2026",
-      "start": "2026-05-30",
-      "end": "2026-05-30",
-      "kind": "football",
-      "source": "https://en.wikipedia.org/wiki/2026_UEFA_Champions_League_final",
-      "confidence": "high",
-      "note": "PSG 1-1 Arsenal (PSG won 4-3 on penalties), Puskas Arena, Budapest. Afternoon kick-off. UK: TNT Sports and HBO Max, behind the paywall with no free-to-air (https://www.insideworldfootball.com/2026/06/02/uefa-champions-league-final-broadcast-figures/)."
+      "note": "won by City of Troy; ITV"
     },
     {
       "name": "Euro 2024 tournament",
@@ -2988,6 +3564,33 @@
       "note": "Germany. UK broadcasters BBC and ITV."
     },
     {
+      "name": "Royal Ascot 2024",
+      "start": "2024-06-18",
+      "end": "2024-06-22",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Royal_Ascot",
+      "confidence": "high",
+      "note": "Gold Cup: Kyprios; ITV"
+    },
+    {
+      "name": "Wimbledon 2024",
+      "start": "2024-07-01",
+      "end": "2024-07-14",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2024_Wimbledon_Championships",
+      "confidence": "high",
+      "note": "Alcaraz beat Djokovic; BBC"
+    },
+    {
+      "name": "British Grand Prix 2024",
+      "start": "2024-07-07",
+      "end": "2024-07-07",
+      "kind": "f1",
+      "source": "https://en.wikipedia.org/wiki/2024_British_Grand_Prix",
+      "confidence": "high",
+      "note": "Lewis Hamilton won; Sky Sports"
+    },
+    {
       "name": "Euro 2024 final",
       "start": "2024-07-14",
       "end": "2024-07-14",
@@ -2997,94 +3600,40 @@
       "note": "Spain 2-1 England, Berlin, 21:00 CEST (20:00 UK). Simulcast on BBC and ITV."
     },
     {
-      "name": "FIFA Club World Cup 2025 final",
-      "start": "2025-07-13",
-      "end": "2025-07-13",
+      "name": "Wimbledon 2024 men's final",
+      "start": "2024-07-14",
+      "end": "2024-07-14",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2024_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+      "confidence": "high",
+      "note": "Alcaraz beat Djokovic; BBC"
+    },
+    {
+      "name": "The Open 2024",
+      "start": "2024-07-18",
+      "end": "2024-07-21",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2024_Open_Championship",
+      "confidence": "high",
+      "note": "Royal Troon; Xander Schauffele won; Sky Sports"
+    },
+    {
+      "name": "Glorious Goodwood 2024",
+      "start": "2024-07-30",
+      "end": "2024-08-03",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Glorious_Goodwood",
+      "confidence": "high",
+      "note": "Sussex Stakes: Notable Speech; ITV"
+    },
+    {
+      "name": "Premier League opening weekend 2024-25",
+      "start": "2024-08-16",
+      "end": "2024-08-19",
       "kind": "football",
-      "source": "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final",
+      "source": "https://en.wikipedia.org/wiki/2024–25_Premier_League",
       "confidence": "high",
-      "note": "Chelsea 3-0 PSG, MetLife Stadium. UK: DAZN (free) and Channel 5 (sublicence)."
-    },
-    {
-      "name": "FIFA World Cup 2026 tournament",
-      "start": "2026-06-11",
-      "end": "2026-07-19",
-      "kind": "football",
-      "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
-      "confidence": "high",
-      "note": "USA/Canada/Mexico. UK broadcasters BBC and ITV. England lost the semi-final to Argentina."
-    },
-    {
-      "name": "FIFA World Cup 2026 final",
-      "start": "2026-07-19",
-      "end": "2026-07-19",
-      "kind": "football",
-      "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
-      "confidence": "high",
-      "note": "Confirmed played 19 July 2026: Spain 1-0 Argentina after extra time, MetLife Stadium. BBC and ITV."
-    },
-    {
-      "name": "Joshua v Franklin",
-      "start": "2023-04-01",
-      "end": "2023-04-01",
-      "kind": "boxing",
-      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
-      "confidence": "high",
-      "note": "Joshua won UD, O2 Arena London. DAZN, the first fight of Joshua's five-year DAZN deal."
-    },
-    {
-      "name": "Joshua v Helenius",
-      "start": "2023-08-12",
-      "end": "2023-08-12",
-      "kind": "boxing",
-      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
-      "confidence": "medium",
-      "note": "Joshua won KO7, O2 Arena London. Broadcaster not stated on the source page (likely DAZN under his deal, unverified)."
-    },
-    {
-      "name": "Usyk v Dubois I",
-      "start": "2023-08-26",
-      "end": "2023-08-26",
-      "kind": "boxing",
-      "source": "https://www.boxingnews24.com/2023/08/oleksandr-uysk-daniel-dubois-uk-fight-time-ticket-price-and-online-stream",
-      "confidence": "high",
-      "note": "Usyk won KO9, Wroclaw, Poland. UK: TNT Sports Box Office PPV £19.95. Date and result per https://en.wikipedia.org/wiki/Oleksandr_Usyk."
-    },
-    {
-      "name": "Fury v Ngannou",
-      "start": "2023-10-28",
-      "end": "2023-10-28",
-      "kind": "boxing",
-      "source": "https://en.wikipedia.org/wiki/Tyson_Fury",
-      "confidence": "high",
-      "note": "Fury won SD, Kingdom Arena Riyadh. UK: TNT Sports Box Office PPV (UK buys unknown)."
-    },
-    {
-      "name": "Day of Reckoning: Joshua v Wallin (and Wilder v Parker)",
-      "start": "2023-12-23",
-      "end": "2023-12-23",
-      "kind": "boxing",
-      "source": "https://tntsports.co.uk/boxing/how-to-watch-anthony-joshua-deontay-wilder-and-more-on-day-of-reckoning-on-tnt-sports-box-office-liv_sto9921641/story.shtml",
-      "confidence": "medium",
-      "note": "Joshua won RTD5, Riyadh. Main-event ringwalks about 22:30 UK. UK PPV £19.99. Sources disagree on the UK outlet: TNT says TNT Sports Box Office, DAZN's listing says DAZN. Date per https://en.wikipedia.org/wiki/Anthony_Joshua."
-    },
-    {
-      "name": "Joshua v Ngannou (Knockout Chaos)",
-      "start": "2024-03-08",
-      "end": "2024-03-08",
-      "kind": "boxing",
-      "source": "https://www.trustedreviews.com/news/joshua-vs-ngannou-live-stream-how-to-watch-aj-fight-in-the-uk-tonight-4445769",
-      "confidence": "high",
-      "note": "Friday night. Joshua won KO2, Kingdom Arena Riyadh. UK: DAZN PPV £19.99 and Sky Sports Box Office. Ringwalks about 22:50 UK. Date per https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Francis_Ngannou."
-    },
-    {
-      "name": "Usyk v Fury I",
-      "start": "2024-05-18",
-      "end": "2024-05-18",
-      "kind": "boxing",
-      "source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk_vs._Tyson_Fury",
-      "confidence": "high",
-      "note": "Usyk won SD, Riyadh. Undisputed heavyweight title. UK PPV (about £24.95-£24.99) on DAZN PPV, Sky Sports Box Office and TNT Sports Box Office (https://ca.sports.yahoo.com/news/fury-vs-usyk-air-live-170200009.html)."
+      "note": "Fri Man Utd 1-0 Fulham to Mon Leicester v Spurs; Sky/TNT Sports"
     },
     {
       "name": "Joshua v Dubois",
@@ -3105,6 +3654,15 @@
       "note": "AT&T Stadium, Arlington, 15 Nov US time, which is the early hours of 16 Nov in the UK. Netflix (free to members). Ranked #1 on Netflix in the UK per Netflix."
     },
     {
+      "name": "PDC World Darts Championship 2025",
+      "start": "2024-12-15",
+      "end": "2025-01-03",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2025_PDC_World_Darts_Championship",
+      "confidence": "high",
+      "note": "Luke Littler beat Michael van Gerwen; Sky Sports"
+    },
+    {
       "name": "Usyk v Fury II",
       "start": "2024-12-21",
       "end": "2024-12-21",
@@ -3112,78 +3670,6 @@
       "source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk_vs._Tyson_Fury_II",
       "confidence": "high",
       "note": "Usyk won UD 116-112 x3, Kingdom Arena Riyadh. UK: DAZN, Sky Sports and TNT Sports PPV."
-    },
-    {
-      "name": "Taylor v Serrano III",
-      "start": "2025-07-11",
-      "end": "2025-07-12",
-      "kind": "boxing",
-      "source": "https://en.wikipedia.org/wiki/Katie_Taylor_vs._Amanda_Serrano_III",
-      "confidence": "high",
-      "note": "Correction to the brief: the fight was 11 July 2025, not 3 July. Madison Square Garden, New York. UK viewing ran into early 12 July. Netflix. Taylor won MD."
-    },
-    {
-      "name": "Usyk v Dubois II",
-      "start": "2025-07-19",
-      "end": "2025-07-19",
-      "kind": "boxing",
-      "source": "https://www.planetsport.com/boxing/news/usyk-vs-dubois-2-how-to-watch-live-stream-ppv-price-and-fight-time",
-      "confidence": "high",
-      "note": "Usyk won KO5, Wembley Stadium. UK: DAZN PPV £24.99, main event about 21:45 BST. Date per https://en.wikipedia.org/wiki/Oleksandr_Usyk."
-    },
-    {
-      "name": "Canelo v Crawford",
-      "start": "2025-09-13",
-      "end": "2025-09-14",
-      "kind": "boxing",
-      "source": "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez_vs._Terence_Crawford",
-      "confidence": "high",
-      "note": "Allegiant Stadium, Las Vegas area, 13 Sep US time, which is the early hours of 14 Sep in the UK. Netflix worldwide. Crawford won UD. Ranked #1 on Netflix in the UK."
-    },
-    {
-      "name": "Jake Paul v Anthony Joshua",
-      "start": "2025-12-19",
-      "end": "2025-12-20",
-      "kind": "boxing",
-      "source": "https://www.netflix.com/tudum/articles/jake-vs-joshua-uk-start-time",
-      "confidence": "high",
-      "note": "Kaseya Center, Miami, Fri 19 Dec. UK prelims 21:45 Fri 19 Dec, main card 01:00 Sat 20 Dec GMT. Netflix. Joshua won KO6."
-    },
-    {
-      "name": "Tyson Fury v Arslanbek Makhmudov",
-      "start": "2026-04-11",
-      "end": "2026-04-11",
-      "kind": "boxing",
-      "source": "https://www.advanced-television.com/2026/04/15/netflix-5m-uk-viewers-watched-fury-vs-makhmudov/",
-      "confidence": "high",
-      "note": "Tottenham Hotspur Stadium, London. Netflix. Fury won UD. Sky Vegas partnered with/sponsored Netflix's broadcast (https://igamingexpert.com/news/affiliates/sky-vegas-netflix-tyson-fury-igaming/). Conor Benn on the card. Same day as the Grand National."
-    },
-    {
-      "name": "Joshua v Prenga",
-      "start": "2026-07-25",
-      "end": "2026-07-25",
-      "kind": "boxing",
-      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
-      "confidence": "medium",
-      "note": "Joshua won KO2, Jeddah Superdome. DAZN exclusive. Lower UK interest."
-    },
-    {
-      "name": "Tyson Fury v Anthony Joshua (scheduled)",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "kind": "boxing",
-      "source": "https://www.aljazeera.com/sports/2026/9/24/tyson-fury-to-face-british-rival-anthony-joshua-in-cardiff-on-december-11",
-      "confidence": "medium",
-      "note": "Future event, announced 24 Sep 2026: Fri 11 Dec 2026, Principality Stadium, Cardiff, live on Netflix at no extra cost (https://www.advanced-television.com/2026/09/25/fury-vs-joshua-to-stream-live-on-netflix/). Ringwalks reported for about 01:00 GMT, so the main event may fall on 12 Dec UK time. A Netflix Tudum page once says 'Dec. 19' (typo)."
-    },
-    {
-      "name": "Christmas Day 2023",
-      "start": "2023-12-25",
-      "end": "2023-12-25",
-      "kind": "seasonal",
-      "source": "https://www.gov.uk/bank-holidays",
-      "confidence": "high",
-      "note": "Monday."
     },
     {
       "name": "Christmas Day 2024",
@@ -3195,6 +3681,321 @@
       "note": "Wednesday. Usyk v Fury II was 4 days earlier."
     },
     {
+      "name": "Boxing Day football fixtures 2024",
+      "start": "2024-12-26",
+      "end": "2024-12-26",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2024–25_Premier_League",
+      "confidence": "high",
+      "note": "full PL programme (Thursday)"
+    },
+    {
+      "name": "King George VI Chase 2024",
+      "start": "2024-12-26",
+      "end": "2024-12-26",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/King_George_VI_Chase",
+      "confidence": "high",
+      "note": "won by Banbridge; ITV"
+    },
+    {
+      "name": "Six Nations 2025",
+      "start": "2025-01-31",
+      "end": "2025-03-15",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2025_Six_Nations_Championship",
+      "confidence": "high",
+      "note": "France champions; BBC/ITV"
+    },
+    {
+      "name": "Cheltenham Festival 2025",
+      "start": "2025-03-11",
+      "end": "2025-03-14",
+      "kind": "racing",
+      "source": "https://www.thestar.com.my/sport/others/2025/03/15/horse-racing-inothewayurthinkin-wins-cheltenham-gold-cup",
+      "confidence": "medium",
+      "note": "Gold Cup on Fri 14 Mar (final day) is confirmed. The Tue 11 Mar start is inferred from the four-day Tue-Fri format."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2025",
+      "start": "2025-03-14",
+      "end": "2025-03-14",
+      "kind": "racing",
+      "source": "https://www.skysports.com/racing/news/12426/13328600/cheltenham-festival-inothewayurthinkin-takes-gold-cup-crown-from-dual-winner-galopin-des-champs",
+      "confidence": "high",
+      "note": "Winner Inothewayurthinkin (15/2). ITV."
+    },
+    {
+      "name": "Six Nations 2025 final weekend",
+      "start": "2025-03-15",
+      "end": "2025-03-15",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2025_Six_Nations_Championship",
+      "confidence": "high",
+      "note": "France champions (Super Saturday); BBC/ITV"
+    },
+    {
+      "name": "Carabao Cup final 2025",
+      "start": "2025-03-16",
+      "end": "2025-03-16",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2025_EFL_Cup_final",
+      "confidence": "high",
+      "note": "Newcastle 2-1 Liverpool; Sky Sports"
+    },
+    {
+      "name": "Grand National 2025",
+      "start": "2025-04-05",
+      "end": "2025-04-05",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2025_Grand_National",
+      "confidence": "high",
+      "note": "Winner Nick Rockett (33/1). ITV. Festival dates not confirmed."
+    },
+    {
+      "name": "The Masters 2025",
+      "start": "2025-04-10",
+      "end": "2025-04-13",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2025_Masters_Tournament",
+      "confidence": "high",
+      "note": "Rory McIlroy won (career Grand Slam); Sky Sports/BBC highlights"
+    },
+    {
+      "name": "World Snooker Championship 2025",
+      "start": "2025-04-19",
+      "end": "2025-05-05",
+      "kind": "snooker",
+      "source": "https://en.wikipedia.org/wiki/2025_World_Snooker_Championship",
+      "confidence": "high",
+      "note": "Zhao Xintong won; BBC"
+    },
+    {
+      "name": "Eubank Jr v Benn",
+      "start": "2025-04-26",
+      "end": "2025-04-26",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Chris_Eubank_Jr._vs._Conor_Benn",
+      "confidence": "high",
+      "note": "Eubank Jr won by unanimous decision at Tottenham; DAZN PPV"
+    },
+    {
+      "name": "FA Cup final 2025",
+      "start": "2025-05-17",
+      "end": "2025-05-17",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2025_FA_Cup_final",
+      "confidence": "high",
+      "note": "Crystal Palace 1-0 Man City; BBC/ITV"
+    },
+    {
+      "name": "Premier League final day 2024-25",
+      "start": "2025-05-25",
+      "end": "2025-05-25",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2024–25_Premier_League",
+      "confidence": "high",
+      "note": "Liverpool already champions; Sky Sports"
+    },
+    {
+      "name": "Premier League Darts finals night 2025",
+      "start": "2025-05-29",
+      "end": "2025-05-29",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2025_Premier_League_Darts",
+      "confidence": "high",
+      "note": "Luke Humphries beat Luke Littler 11-8 (O2); Sky Sports"
+    },
+    {
+      "name": "Champions League final 2025",
+      "start": "2025-05-31",
+      "end": "2025-05-31",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "PSG 5-0 Inter Milan, Munich. UK: TNT Sports, with a free stream on discovery+ announced before the match (from search snippet of a TNT Sports page)."
+    },
+    {
+      "name": "Epsom Derby 2025",
+      "start": "2025-06-07",
+      "end": "2025-06-07",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2025_Epsom_Derby",
+      "confidence": "high",
+      "note": "won by Lambourn; ITV"
+    },
+    {
+      "name": "Royal Ascot 2025",
+      "start": "2025-06-17",
+      "end": "2025-06-21",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Royal_Ascot",
+      "confidence": "high",
+      "note": "Gold Cup: Trawlerman; ITV"
+    },
+    {
+      "name": "Wimbledon 2025",
+      "start": "2025-06-30",
+      "end": "2025-07-13",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships",
+      "confidence": "high",
+      "note": "Sinner beat Alcaraz; BBC"
+    },
+    {
+      "name": "British Grand Prix 2025",
+      "start": "2025-07-06",
+      "end": "2025-07-06",
+      "kind": "f1",
+      "source": "https://en.wikipedia.org/wiki/2025_British_Grand_Prix",
+      "confidence": "high",
+      "note": "Lando Norris won; Sky Sports"
+    },
+    {
+      "name": "Taylor v Serrano III",
+      "start": "2025-07-11",
+      "end": "2025-07-12",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Katie_Taylor_vs._Amanda_Serrano_III",
+      "confidence": "high",
+      "note": "Correction to the brief: the fight was 11 July 2025, not 3 July. Madison Square Garden, New York. UK viewing ran into early 12 July. Netflix. Taylor won MD."
+    },
+    {
+      "name": "FIFA Club World Cup 2025 final",
+      "start": "2025-07-13",
+      "end": "2025-07-13",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final",
+      "confidence": "high",
+      "note": "Chelsea 3-0 PSG, MetLife Stadium. UK: DAZN (free) and Channel 5 (sublicence)."
+    },
+    {
+      "name": "Wimbledon 2025 men's final",
+      "start": "2025-07-13",
+      "end": "2025-07-13",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+      "confidence": "high",
+      "note": "Sinner beat Alcaraz; BBC"
+    },
+    {
+      "name": "The Open 2025",
+      "start": "2025-07-17",
+      "end": "2025-07-20",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2025_Open_Championship",
+      "confidence": "high",
+      "note": "Royal Portrush; Scottie Scheffler won; Sky Sports"
+    },
+    {
+      "name": "Usyk v Dubois II",
+      "start": "2025-07-19",
+      "end": "2025-07-19",
+      "kind": "boxing",
+      "source": "https://www.planetsport.com/boxing/news/usyk-vs-dubois-2-how-to-watch-live-stream-ppv-price-and-fight-time",
+      "confidence": "high",
+      "note": "Usyk won KO5, Wembley Stadium. UK: DAZN PPV £24.99, main event about 21:45 BST. Date per https://en.wikipedia.org/wiki/Oleksandr_Usyk."
+    },
+    {
+      "name": "Women's Euro 2025 final",
+      "start": "2025-07-27",
+      "end": "2025-07-27",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025_final",
+      "confidence": "high",
+      "note": "England beat Spain on penalties (1-1) in Basel; BBC/ITV"
+    },
+    {
+      "name": "Glorious Goodwood 2025",
+      "start": "2025-07-29",
+      "end": "2025-08-02",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Glorious_Goodwood",
+      "confidence": "high",
+      "note": "Sussex Stakes: Field Of Gold; ITV"
+    },
+    {
+      "name": "Premier League opening weekend 2025-26",
+      "start": "2025-08-15",
+      "end": "2025-08-18",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2025–26_Premier_League",
+      "confidence": "high",
+      "note": "Fri Liverpool 4-2 Bournemouth to Mon Leeds v Everton; Sky/TNT Sports"
+    },
+    {
+      "name": "Women's Rugby World Cup 2025 (England)",
+      "start": "2025-08-22",
+      "end": "2025-09-27",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2025_Women%27s_Rugby_World_Cup",
+      "confidence": "high",
+      "note": "England won on home soil; BBC"
+    },
+    {
+      "name": "Canelo v Crawford",
+      "start": "2025-09-13",
+      "end": "2025-09-14",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez_vs._Terence_Crawford",
+      "confidence": "high",
+      "note": "Allegiant Stadium, Las Vegas area, 13 Sep US time, which is the early hours of 14 Sep in the UK. Netflix worldwide. Crawford won UD. Ranked #1 on Netflix in the UK."
+    },
+    {
+      "name": "Ryder Cup 2025 (Bethpage)",
+      "start": "2025-09-26",
+      "end": "2025-09-28",
+      "kind": "golf",
+      "source": "https://en.wikipedia.org/wiki/2025_Ryder_Cup",
+      "confidence": "high",
+      "note": "Europe won 15-13; Sky Sports"
+    },
+    {
+      "name": "Women's Rugby World Cup 2025 final",
+      "start": "2025-09-27",
+      "end": "2025-09-27",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2025_Women%27s_Rugby_World_Cup_final",
+      "confidence": "high",
+      "note": "England 33-13 Canada at Twickenham; BBC"
+    },
+    {
+      "name": "Benn v Eubank Jr II",
+      "start": "2025-11-15",
+      "end": "2025-11-15",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Chris_Eubank_Jr._vs._Conor_Benn_II",
+      "confidence": "high",
+      "note": "Benn won by unanimous decision at Tottenham; DAZN PPV"
+    },
+    {
+      "name": "The Ashes 2025-26 (Australia)",
+      "start": "2025-11-21",
+      "end": "2026-01-08",
+      "kind": "cricket",
+      "source": "https://www.skysports.com/cricket/news/12123/13491856/the-ashes-australia-win-series-4-1-after-earning-nervy-five-wicket-win-over-england-on-final-day-in-sydney",
+      "confidence": "high",
+      "note": "Australia won 4-1; TNT Sports"
+    },
+    {
+      "name": "PDC World Darts Championship 2026",
+      "start": "2025-12-11",
+      "end": "2026-01-03",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/2026_PDC_World_Darts_Championship",
+      "confidence": "high",
+      "note": "Luke Littler beat Gian van Veen 7-1; Sky Sports"
+    },
+    {
+      "name": "Jake Paul v Anthony Joshua",
+      "start": "2025-12-19",
+      "end": "2025-12-20",
+      "kind": "boxing",
+      "source": "https://www.netflix.com/tudum/articles/jake-vs-joshua-uk-start-time",
+      "confidence": "high",
+      "note": "Kaseya Center, Miami, Fri 19 Dec. UK prelims 21:45 Fri 19 Dec, main card 01:00 Sat 20 Dec GMT. Netflix. Joshua won KO6."
+    },
+    {
       "name": "Christmas Day 2025",
       "start": "2025-12-25",
       "end": "2025-12-25",
@@ -3204,6 +4005,258 @@
       "note": "Thursday. Paul v Joshua was 6 days earlier."
     },
     {
+      "name": "Boxing Day football fixtures 2025",
+      "start": "2025-12-26",
+      "end": "2025-12-26",
+      "kind": "football",
+      "source": "https://www.foxsports.com/articles/soccer/why-there-is-only-one-premier-league-match-on-boxing-day-this-year",
+      "confidence": "high",
+      "note": "only one PL match (Man Utd 1-0 Newcastle), rest moved to 27 Dec"
+    },
+    {
+      "name": "King George VI Chase 2025",
+      "start": "2025-12-26",
+      "end": "2025-12-26",
+      "kind": "racing",
+      "source": "https://www.skysports.com/racing/news/12040/13487425/kempton-the-jukebox-man-wins-thrilling-renewal-of-king-george-for-harry-redknapp",
+      "confidence": "high",
+      "note": "won by The Jukebox Man; ITV"
+    },
+    {
+      "name": "Six Nations 2026",
+      "start": "2026-02-05",
+      "end": "2026-03-14",
+      "kind": "rugby",
+      "source": "https://en.wikipedia.org/wiki/2026_Six_Nations_Championship",
+      "confidence": "high",
+      "note": "France champions; opened Thu 5 Feb (Winter Olympics clash); BBC/ITV"
+    },
+    {
+      "name": "Cheltenham Festival 2026",
+      "start": "2026-03-10",
+      "end": "2026-03-13",
+      "kind": "racing",
+      "source": "https://www.sportcal.com/media/cheltenham-draws-increased-attendance-itv-coverage-suffers-dip/",
+      "confidence": "high",
+      "note": "Festival ran 10-13 March 2026. ITV."
+    },
+    {
+      "name": "Cheltenham Gold Cup 2026",
+      "start": "2026-03-13",
+      "end": "2026-03-13",
+      "kind": "racing",
+      "source": "https://www.rte.ie/sport/racing/2026/0313/1563200-gaelic-warrior-wins-gold-cup-as-mullins-equals-record",
+      "confidence": "high",
+      "note": "Winner Gaelic Warrior. ITV."
+    },
+    {
+      "name": "Six Nations 2026 final weekend",
+      "start": "2026-03-14",
+      "end": "2026-03-14",
+      "kind": "rugby",
+      "source": "https://www.skysports.com/rugby-union/news/12321/13519954/six-nations-2026-review-frances-winning-contradictions-englands-optimistic-loss-scotlands-eternal-issue-wales-relief-and-irelands-slip-up",
+      "confidence": "high",
+      "note": "France 48-46 England in Paris to win title; BBC/ITV"
+    },
+    {
+      "name": "Carabao Cup final 2026",
+      "start": "2026-03-22",
+      "end": "2026-03-22",
+      "kind": "football",
+      "source": "https://www.beinsports.com/en-us/soccer/league-cup/articles/arsenal-0-2-manchester-city-oreilly-double-decides-efl-cup-final-in-guardiolas-favour-2026-03-22",
+      "confidence": "high",
+      "note": "Man City 2-0 Arsenal (O'Reilly 2); Sky Sports"
+    },
+    {
+      "name": "The Masters 2026",
+      "start": "2026-04-09",
+      "end": "2026-04-12",
+      "kind": "golf",
+      "source": "https://www.pgatour.com/article/news/daily-wrapup/2026/04/12/rory-mcilroy-wins-90th-masters-augusta-national-leaderboard-results-scores-round-4-scottie-scheffler-cameron-young",
+      "confidence": "high",
+      "note": "Rory McIlroy won again (back-to-back); Sky Sports"
+    },
+    {
+      "name": "Grand National 2026",
+      "start": "2026-04-11",
+      "end": "2026-04-11",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2026_Grand_National",
+      "confidence": "high",
+      "note": "Winner I Am Maximus (second win). ITV. Same day as Fury v Makhmudov (Netflix)."
+    },
+    {
+      "name": "Tyson Fury v Arslanbek Makhmudov",
+      "start": "2026-04-11",
+      "end": "2026-04-11",
+      "kind": "boxing",
+      "source": "https://www.advanced-television.com/2026/04/15/netflix-5m-uk-viewers-watched-fury-vs-makhmudov/",
+      "confidence": "high",
+      "note": "Tottenham Hotspur Stadium, London. Netflix. Fury won UD. Sky Vegas partnered with/sponsored Netflix's broadcast (https://igamingexpert.com/news/affiliates/sky-vegas-netflix-tyson-fury-igaming/). Conor Benn on the card. Same day as the Grand National."
+    },
+    {
+      "name": "World Snooker Championship 2026",
+      "start": "2026-04-18",
+      "end": "2026-05-04",
+      "kind": "snooker",
+      "source": "https://www.skysports.com/more-sports/snooker/news/29876/13540204/wu-yize-wins-2026-world-snooker-championship-as-he-beats-shaun-murphy-in-final-frame-epic-at-crucible",
+      "confidence": "high",
+      "note": "Wu Yize beat Shaun Murphy 18-17; BBC"
+    },
+    {
+      "name": "FA Cup final 2026",
+      "start": "2026-05-16",
+      "end": "2026-05-16",
+      "kind": "football",
+      "source": "https://www.thefa.com/news/2026/may/16/emirates-fa-cup-final-chelsea-v-manchester-city-report-20261605",
+      "confidence": "high",
+      "note": "Man City 1-0 Chelsea (Semenyo); BBC/TNT Sports"
+    },
+    {
+      "name": "Premier League final day 2025-26",
+      "start": "2026-05-24",
+      "end": "2026-05-24",
+      "kind": "football",
+      "source": "https://www.premierleague.com/en/news/4668605",
+      "confidence": "high",
+      "note": "Arsenal already champions, lifted trophy at Palace; West Ham relegated; Sky Sports"
+    },
+    {
+      "name": "Premier League Darts finals night 2026",
+      "start": "2026-05-28",
+      "end": "2026-05-28",
+      "kind": "darts",
+      "source": "https://www.skysports.com/darts/news/12040/13548717/premier-league-darts-luke-littler-crowned-champion-after-dramatic-11-10-victory-over-luke-humphries-in-final",
+      "confidence": "high",
+      "note": "Luke Littler beat Luke Humphries 11-10 (O2); Sky Sports"
+    },
+    {
+      "name": "Champions League final 2026",
+      "start": "2026-05-30",
+      "end": "2026-05-30",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2026_UEFA_Champions_League_final",
+      "confidence": "high",
+      "note": "PSG 1-1 Arsenal (PSG won 4-3 on penalties), Puskas Arena, Budapest. Afternoon kick-off. UK: TNT Sports and HBO Max, behind the paywall with no free-to-air (https://www.insideworldfootball.com/2026/06/02/uefa-champions-league-final-broadcast-figures/)."
+    },
+    {
+      "name": "Epsom Derby 2026",
+      "start": "2026-06-06",
+      "end": "2026-06-06",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/2026_Epsom_Derby",
+      "confidence": "high",
+      "note": "won by Christmas Day (Aidan O'Brien's 12th); ITV"
+    },
+    {
+      "name": "FIFA World Cup 2026 tournament",
+      "start": "2026-06-11",
+      "end": "2026-07-19",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+      "confidence": "high",
+      "note": "USA/Canada/Mexico. UK broadcasters BBC and ITV. England lost the semi-final to Argentina."
+    },
+    {
+      "name": "Royal Ascot 2026",
+      "start": "2026-06-16",
+      "end": "2026-06-20",
+      "kind": "racing",
+      "source": "https://www.sportinglife.com/racing/news/scandinavia-pips-trawlerman-in-vintage-gold-cup-at-royal-ascot-or-report-reaction-free-video-replay/232744",
+      "confidence": "high",
+      "note": "Gold Cup (Thu 18 Jun): Scandinavia; ITV"
+    },
+    {
+      "name": "Wimbledon 2026",
+      "start": "2026-06-29",
+      "end": "2026-07-12",
+      "kind": "tennis",
+      "source": "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships",
+      "confidence": "high",
+      "note": "Sinner beat Zverev; BBC"
+    },
+    {
+      "name": "British Grand Prix 2026",
+      "start": "2026-07-05",
+      "end": "2026-07-05",
+      "kind": "f1",
+      "source": "https://www.silverstone.co.uk/news/2026-british-grand-prix-f1-results-leclerc-wins-russell-and-hamilton-take-home-podiums",
+      "confidence": "high",
+      "note": "Charles Leclerc won; Sky Sports"
+    },
+    {
+      "name": "Wimbledon 2026 men's final",
+      "start": "2026-07-12",
+      "end": "2026-07-12",
+      "kind": "tennis",
+      "source": "https://www.atptour.com/en/news/sinner-zverev-wimbledon-2026-final-sunday",
+      "confidence": "high",
+      "note": "Sinner beat Zverev 6-7 7-6 6-3 6-4; BBC"
+    },
+    {
+      "name": "The Open 2026",
+      "start": "2026-07-16",
+      "end": "2026-07-19",
+      "kind": "golf",
+      "source": "https://www.theopen.com/previous-opens/royal-birkdale-154th-open",
+      "confidence": "high",
+      "note": "Royal Birkdale; Ryan Fox won; Sky Sports"
+    },
+    {
+      "name": "FIFA World Cup 2026 final",
+      "start": "2026-07-19",
+      "end": "2026-07-19",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+      "confidence": "high",
+      "note": "Confirmed played 19 July 2026: Spain 1-0 Argentina after extra time, MetLife Stadium. BBC and ITV."
+    },
+    {
+      "name": "Joshua v Prenga",
+      "start": "2026-07-25",
+      "end": "2026-07-25",
+      "kind": "boxing",
+      "source": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "confidence": "medium",
+      "note": "Joshua won KO2, Jeddah Superdome. DAZN exclusive. Lower UK interest."
+    },
+    {
+      "name": "Glorious Goodwood 2026",
+      "start": "2026-07-28",
+      "end": "2026-08-01",
+      "kind": "racing",
+      "source": "https://www.sportinglife.com/racing/news/bow-echo-wins-qatar-sussex-stakes-report-reaction-and-free-video-replay/233495",
+      "confidence": "high",
+      "note": "Sussex Stakes: Bow Echo; ITV"
+    },
+    {
+      "name": "Premier League opening weekend 2026-27",
+      "start": "2026-08-21",
+      "end": "2026-08-24",
+      "kind": "football",
+      "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "confidence": "high",
+      "note": "Fri Arsenal v Coventry to Mon Fulham v Chelsea; Sky/TNT Sports"
+    },
+    {
+      "name": "PDC World Darts Championship 2027",
+      "start": "2026-12-11",
+      "end": "2027-01-03",
+      "kind": "darts",
+      "source": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time",
+      "confidence": "high",
+      "note": "scheduled; Alexandra Palace Great Hall, Sunday final; Sky Sports"
+    },
+    {
+      "name": "Tyson Fury v Anthony Joshua (scheduled)",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "kind": "boxing",
+      "source": "https://www.aljazeera.com/sports/2026/9/24/tyson-fury-to-face-british-rival-anthony-joshua-in-cardiff-on-december-11",
+      "confidence": "medium",
+      "note": "Future event, announced 24 Sep 2026: Fri 11 Dec 2026, Principality Stadium, Cardiff, live on Netflix at no extra cost (https://www.advanced-television.com/2026/09/25/fury-vs-joshua-to-stream-live-on-netflix/). Ringwalks reported for about 01:00 GMT, so the main event may fall on 12 Dec UK time. A Netflix Tudum page once says 'Dec. 19' (typo)."
+    },
+    {
       "name": "Christmas Day 2026",
       "start": "2026-12-25",
       "end": "2026-12-25",
@@ -3211,7 +4264,268 @@
       "source": "https://www.gov.uk/bank-holidays",
       "confidence": "high",
       "note": "Friday. Boxing Day substitute holiday Mon 28 Dec 2026. Fury v Joshua is 2 weeks earlier."
+    },
+    {
+      "name": "Boxing Day football fixtures 2026",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "kind": "football",
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+      "confidence": "high",
+      "note": "scheduled; seven PL matches confirmed (Saturday)"
+    },
+    {
+      "name": "King George VI Chase 2026",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "kind": "racing",
+      "source": "https://www.thejockeyclub.co.uk/kempton/events-tickets/christmas-festival/day-1/",
+      "confidence": "high",
+      "note": "scheduled; Kempton Christmas Festival day 1; ITV"
+    },
+    {
+      "name": "Six Nations 2027",
+      "start": "2027-02-05",
+      "end": "2027-03-13",
+      "kind": "rugby",
+      "source": "https://www.irishrugby.ie/2026/03/09/guinness-mens-six-nations-fixtures-confirmed-for-2027",
+      "confidence": "high",
+      "note": "scheduled; opens Ireland v England Fri 5 Feb"
+    },
+    {
+      "name": "Carabao Cup final 2027",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "kind": "football",
+      "source": "https://days.to/carabao-cup-final/2027",
+      "confidence": "low",
+      "note": "estimated; aggregator sites give 28 Feb, one listing gives 21 Mar 2027; no official EFL date found"
+    },
+    {
+      "name": "Six Nations 2027 final weekend",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "kind": "rugby",
+      "source": "https://www.irishrugby.ie/2026/03/09/guinness-mens-six-nations-fixtures-confirmed-for-2027",
+      "confidence": "high",
+      "note": "scheduled; incl. England v Scotland, Ireland v France"
+    },
+    {
+      "name": "Cheltenham Festival 2027",
+      "start": "2027-03-16",
+      "end": "2027-03-19",
+      "kind": "racing",
+      "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/event-schedule",
+      "confidence": "high",
+      "note": "scheduled; ITV"
+    },
+    {
+      "name": "Cheltenham Gold Cup 2027",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "kind": "racing",
+      "source": "https://www.thejockeyclub.co.uk/cheltenham-festival/event-schedule",
+      "confidence": "high",
+      "note": "scheduled; ITV"
+    },
+    {
+      "name": "Grand National Festival 2027",
+      "start": "2027-04-08",
+      "end": "2027-04-10",
+      "kind": "racing",
+      "source": "https://www.thejockeyclub.co.uk/the-grand-national/grand-national-day/",
+      "confidence": "high",
+      "note": "scheduled; Aintree Thu-Sat"
+    },
+    {
+      "name": "The Masters 2027",
+      "start": "2027-04-08",
+      "end": "2027-04-11",
+      "kind": "golf",
+      "source": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more",
+      "confidence": "high",
+      "note": "scheduled"
+    },
+    {
+      "name": "Grand National 2027",
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "kind": "racing",
+      "source": "https://www.thejockeyclub.co.uk/the-grand-national/grand-national-day/",
+      "confidence": "high",
+      "note": "scheduled; ITV"
+    },
+    {
+      "name": "World Snooker Championship 2027",
+      "start": "2027-04-17",
+      "end": "2027-05-03",
+      "kind": "snooker",
+      "source": "https://en.wikipedia.org/wiki/2027_World_Snooker_Championship",
+      "confidence": "medium",
+      "note": "scheduled; WST calendar provisional"
+    },
+    {
+      "name": "FA Cup final 2027",
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "kind": "football",
+      "source": "https://www.thefa.com/competitions/thefacup/round-dates",
+      "confidence": "high",
+      "note": "scheduled (FA round dates)"
+    },
+    {
+      "name": "Premier League Darts finals night 2027",
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "kind": "darts",
+      "source": "https://news.bet365.com/en-gb/article/2027-premier-league-darts-schedule-revealed/2026092509034734584",
+      "confidence": "high",
+      "note": "scheduled; The O2, London"
+    },
+    {
+      "name": "Premier League final day 2026-27",
+      "start": "2027-05-30",
+      "end": "2027-05-30",
+      "kind": "football",
+      "source": "https://www.premierleague.com/en/news/4675508",
+      "confidence": "high",
+      "note": "scheduled (season ends Sun 30 May 2027)"
+    },
+    {
+      "name": "Champions League final 2027",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "kind": "football",
+      "source": "https://www.uefa.com/uefachampionsleague/news/029d-1eb2d5faf53c-d67c9fed04fa-1000--2027-uefa-champions-league-final-estadio-metropolitano-madrid/",
+      "confidence": "high",
+      "note": "scheduled; Estadio Metropolitano, Madrid"
+    },
+    {
+      "name": "Epsom Derby 2027",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "kind": "racing",
+      "source": "https://www.thejockeyclub.co.uk/epsom/the-derby/",
+      "confidence": "medium",
+      "note": "scheduled; Jockey Club lists 5 June 2027 (provisional)"
+    },
+    {
+      "name": "Royal Ascot 2027",
+      "start": "2027-06-15",
+      "end": "2027-06-19",
+      "kind": "racing",
+      "source": "https://www.ascot.com/royal-ascot-2027",
+      "confidence": "high",
+      "note": "scheduled (Ascot lists 15-19 June 2027)"
+    },
+    {
+      "name": "Wimbledon 2027",
+      "start": "2027-06-28",
+      "end": "2027-07-11",
+      "kind": "tennis",
+      "source": "https://www.wimbledon.com/en_GB/atoz/dates.html",
+      "confidence": "high",
+      "note": "scheduled; BBC"
+    },
+    {
+      "name": "British Grand Prix 2027",
+      "start": "2027-07-04",
+      "end": "2027-07-04",
+      "kind": "f1",
+      "source": "https://www.silverstone.co.uk/news/f1-2027-calendar-full-list-venues-key-dates",
+      "confidence": "high",
+      "note": "scheduled; sprint weekend 2-4 July"
+    },
+    {
+      "name": "Wimbledon 2027 men's final",
+      "start": "2027-07-11",
+      "end": "2027-07-11",
+      "kind": "tennis",
+      "source": "https://www.wimbledon.com/en_GB/atoz/dates.html",
+      "confidence": "high",
+      "note": "scheduled; BBC"
+    },
+    {
+      "name": "The Open 2027",
+      "start": "2027-07-15",
+      "end": "2027-07-18",
+      "kind": "golf",
+      "source": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more",
+      "confidence": "high",
+      "note": "scheduled; 155th Open, St Andrews"
+    },
+    {
+      "name": "Glorious Goodwood 2027",
+      "start": "2027-07-27",
+      "end": "2027-07-31",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/Glorious_Goodwood",
+      "confidence": "low",
+      "note": "estimated (usually last Tue-Sat of July); dates not confirmed"
+    },
+    {
+      "name": "Premier League opening weekend 2027-28",
+      "start": "2027-08-13",
+      "end": "2027-08-16",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2027–28_Premier_League",
+      "confidence": "low",
+      "note": "estimated; fixtures not yet published"
+    },
+    {
+      "name": "Ryder Cup 2027 (Adare Manor)",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "kind": "golf",
+      "source": "https://www.rydercup.com/future-venues/2027",
+      "confidence": "high",
+      "note": "scheduled; competition days (event week 13-19 Sep)"
+    },
+    {
+      "name": "Rugby World Cup 2027 (Australia)",
+      "start": "2027-10-01",
+      "end": "2027-11-13",
+      "kind": "rugby",
+      "source": "https://www.world.rugby/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february",
+      "confidence": "high",
+      "note": "scheduled"
+    },
+    {
+      "name": "Rugby World Cup 2027 final",
+      "start": "2027-11-13",
+      "end": "2027-11-13",
+      "kind": "rugby",
+      "source": "https://www.world.rugby/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february",
+      "confidence": "high",
+      "note": "scheduled; Stadium Australia, Sydney"
+    },
+    {
+      "name": "PDC World Darts Championship 2028",
+      "start": "2027-12-10",
+      "end": "2028-01-03",
+      "kind": "darts",
+      "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship",
+      "confidence": "low",
+      "note": "estimated; dates not published (ends after range)"
+    },
+    {
+      "name": "Boxing Day football fixtures 2027",
+      "start": "2027-12-26",
+      "end": "2027-12-26",
+      "kind": "football",
+      "source": "https://en.wikipedia.org/wiki/2027–28_Premier_League",
+      "confidence": "low",
+      "note": "estimated; falls on a Sunday, festive fixtures not yet published"
+    },
+    {
+      "name": "King George VI Chase 2027",
+      "start": "2027-12-26",
+      "end": "2027-12-26",
+      "kind": "racing",
+      "source": "https://en.wikipedia.org/wiki/King_George_VI_Chase",
+      "confidence": "low",
+      "note": "estimated; traditional Boxing Day fixture, 2027 card not published"
     }
   ],
-  "_research": "atl, viewership, events, drivers.safer_gambling_week and drivers.flags were researched from public sources on 2 Dec 2026. Every row has a source and a confidence level (high = broadcaster/brand/official; medium = trade press or Wikipedia citing BARB; low = unconfirmed or estimate). Check medium and low rows before quoting them."
+  "_research": "atl, viewership, events, drivers.safer_gambling_week and drivers.flags were researched from public sources on 2 Dec 2026. Every row has a source and a confidence level (high = broadcaster/brand/official; medium = trade press or Wikipedia citing BARB; low = unconfirmed or estimate). Check medium and low rows before quoting them. Sports calendar (events) extended on 2026-12-08 to 2022-2027: football, racing, rugby, golf, darts, tennis, F1, snooker, cricket and boxing. Rows marked low or medium are estimated or provisional."
 }
