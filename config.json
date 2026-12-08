@@ -68,7 +68,6 @@
       ],
       "kind": "query",
       "queries": [
-        "live blackjack",
         "live casino uk"
       ],
       "related_queries": [],
@@ -85,7 +84,6 @@
       ],
       "type": "Game",
       "queries": [
-        "live roulette",
         "online roulette"
       ],
       "related_queries": [],
@@ -122,6 +120,63 @@
       "trends_name": "Baccarat (Google Trends topic: Card game)"
     },
     {
+      "id": "live_blackjack",
+      "label": "Live Blackjack",
+      "category": "casino",
+      "term": "live blackjack",
+      "search": "live blackjack",
+      "titles": [
+        "live blackjack"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"live blackjack\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "live_roulette",
+      "label": "Live Roulette",
+      "category": "casino",
+      "term": "live roulette",
+      "search": "live roulette",
+      "titles": [
+        "live roulette"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"live roulette\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "live_game_shows",
+      "label": "Live Game Shows",
+      "category": "casino",
+      "term": "live game shows",
+      "search": "live game shows",
+      "titles": [
+        "live game shows"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"live game shows\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
+    },
+    {
+      "id": "macau",
+      "label": "Macau",
+      "category": "casino",
+      "term": "macau",
+      "search": "macau",
+      "titles": [
+        "macau"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"macau\" (search term. Ambiguous: it is also the place, so much of the volume is travel and news. Kept out of the combined headline)",
+      "in_combined": false
+    },
+    {
       "id": "slot_machine",
       "label": "Slot Machine",
       "category": "slots",
@@ -153,6 +208,20 @@
       ],
       "related_queries": [],
       "trends_name": "\"online slots\" (search term: Google Trends has no topic for it, set by hand)"
+    },
+    {
+      "id": "new_slots",
+      "label": "New Slots",
+      "category": "slots",
+      "term": "new slots",
+      "search": "new slots",
+      "titles": [
+        "new slots"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"new slots\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
     },
     {
       "id": "progressive_jackpot",
@@ -273,6 +342,20 @@
       ],
       "related_queries": [],
       "trends_name": "Texas hold 'em (Google Trends topic: Card game)"
+    },
+    {
+      "id": "poker_tournaments",
+      "label": "Poker Tournaments",
+      "category": "poker",
+      "term": "poker tournaments",
+      "search": "poker tournaments",
+      "titles": [
+        "poker tournaments"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"poker tournaments\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)"
     },
     {
       "id": "free_spins",
@@ -712,6 +795,38 @@
       "compare": false
     },
     {
+      "id": "plinko",
+      "label": "Plinko",
+      "category": "games",
+      "term": "plinko",
+      "search": "plinko",
+      "titles": [
+        "plinko"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"plinko\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
+      "id": "ice_fishing_game",
+      "label": "Ice Fishing Game",
+      "category": "games",
+      "term": "ice fishing game",
+      "search": "ice fishing game",
+      "titles": [
+        "ice fishing game"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"ice fishing game\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
+      "in_combined": false,
+      "compare": false
+    },
+    {
       "id": "lottery",
       "label": "Lottery",
       "category": "lottery",
@@ -777,6 +892,21 @@
       ],
       "related_queries": [],
       "trends_name": "The National Lottery (Google Trends topic: United Kingdom lottery, set by hand: the plain 'National Lottery' topic is generic)",
+      "in_combined": false
+    },
+    {
+      "id": "instant_wins",
+      "label": "Instant Wins",
+      "category": "lottery",
+      "term": "instant wins",
+      "search": "instant wins",
+      "titles": [
+        "instant wins"
+      ],
+      "kind": "query",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "\"instant wins\" (search term: Google Trends has no topic for it, so this counts only that exact phrase)",
       "in_combined": false
     }
   ],
