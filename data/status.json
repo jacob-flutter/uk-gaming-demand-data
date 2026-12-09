@@ -468,10 +468,10 @@
   "tried_at": "2026-12-09T07:55:49Z"
  },
  "drivers:calendar": {
-  "error": "RuntimeError: euromillions 2026: <urlopen error timed out>; lotto 2026: <urlopen error timed out>",
-  "ok_at": "2026-12-08T10:50:42Z",
+  "error": null,
+  "ok_at": "2026-12-09T10:57:58Z",
   "source": "gov.uk + lottery.co.uk",
-  "tried_at": "2026-12-09T07:27:09Z"
+  "tried_at": "2026-12-09T10:57:52Z"
  },
  "q_best_online_casino_uk": {
   "error": null,
@@ -1237,9 +1237,9 @@
  },
  "yoy:eye of horus slot": {
   "error": null,
-  "ok_at": "2026-12-08T14:11:33Z",
+  "ok_at": "2026-12-09T10:59:25Z",
   "source": "google",
-  "tried_at": "2026-12-08T14:10:04Z"
+  "tried_at": "2026-12-09T10:57:58Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
