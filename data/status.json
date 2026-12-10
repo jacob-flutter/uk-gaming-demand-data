@@ -169,9 +169,9 @@
  },
  "cmp:mtd:instant wins": {
   "error": null,
-  "ok_at": "2026-12-09T15:15:51Z",
+  "ok_at": "2026-12-10T14:47:55Z",
   "source": "google",
-  "tried_at": "2026-12-09T15:15:41Z"
+  "tried_at": "2026-12-10T14:47:41Z"
  },
  "cmp:mtd:jackpot games": {
   "error": null,
@@ -211,9 +211,9 @@
  },
  "cmp:mtd:macau": {
   "error": null,
-  "ok_at": "2026-12-09T15:07:27Z",
+  "ok_at": "2026-12-10T14:45:52Z",
   "source": "google",
-  "tried_at": "2026-12-09T14:59:48Z"
+  "tried_at": "2026-12-10T14:44:24Z"
  },
  "cmp:mtd:megaways": {
   "error": null,
@@ -223,9 +223,9 @@
  },
  "cmp:mtd:new slots": {
   "error": null,
-  "ok_at": "2026-12-09T15:15:13Z",
+  "ok_at": "2026-12-10T14:46:12Z",
   "source": "google",
-  "tried_at": "2026-12-09T15:07:41Z"
+  "tried_at": "2026-12-10T14:46:04Z"
  },
  "cmp:mtd:online slots": {
   "error": null,
@@ -235,9 +235,9 @@
  },
  "cmp:mtd:poker tournaments": {
   "error": null,
-  "ok_at": "2026-12-09T15:15:29Z",
+  "ok_at": "2026-12-10T14:47:33Z",
   "source": "google",
-  "tried_at": "2026-12-09T15:15:19Z"
+  "tried_at": "2026-12-10T14:46:20Z"
  },
  "cmp:mtd:welcome offer": {
   "error": null,
