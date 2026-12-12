@@ -663,7 +663,7 @@
   "error": "google: ValueError: no related queries returned",
   "ok_at": "2026-12-08T10:28:30Z",
   "source": "google",
-  "tried_at": "2026-12-12T07:47:38Z"
+  "tried_at": "2026-12-12T10:29:53Z"
  },
  "related:/m/077hz": {
   "error": null,
@@ -1236,10 +1236,10 @@
   "tried_at": "2026-12-12T07:15:09Z"
  },
  "yoy:eye of horus slot": {
-  "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
-  "ok_at": "2026-12-11T10:57:36Z",
+  "error": null,
+  "ok_at": "2026-12-12T10:29:45Z",
   "source": "google",
-  "tried_at": "2026-12-12T07:18:51Z"
+  "tried_at": "2026-12-12T10:28:14Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
