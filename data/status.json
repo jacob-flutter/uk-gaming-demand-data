@@ -468,10 +468,10 @@
   "tried_at": "2026-12-14T07:55:52Z"
  },
  "drivers:calendar": {
-  "error": null,
+  "error": "RuntimeError: euromillions 2026: <urlopen error timed out>; lotto 2026: <urlopen error timed out>",
   "ok_at": "2026-12-13T14:09:52Z",
   "source": "gov.uk + lottery.co.uk",
-  "tried_at": "2026-12-13T14:09:46Z"
+  "tried_at": "2026-12-14T11:04:07Z"
  },
  "q_best_online_casino_uk": {
   "error": null,
@@ -654,10 +654,10 @@
   "tried_at": "2026-12-13T14:25:45Z"
  },
  "related:/m/01mvp": {
-  "error": "google: ValueError: no related queries returned",
-  "ok_at": "2026-12-11T08:14:44Z",
+  "error": null,
+  "ok_at": "2026-12-14T11:08:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:18:31Z"
+  "tried_at": "2026-12-14T11:07:48Z"
  },
  "related:/m/05p7kj": {
   "error": null,
@@ -1518,10 +1518,10 @@
   "tried_at": "2026-12-13T08:26:30Z"
  },
  "yoy:starburst slot": {
-  "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
-  "ok_at": "2026-12-13T10:40:56Z",
+  "error": null,
+  "ok_at": "2026-12-14T11:07:35Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:41:20Z"
+  "tried_at": "2026-12-14T11:06:13Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
