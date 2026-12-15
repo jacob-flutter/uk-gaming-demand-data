@@ -1,477 +1,477 @@
 {
  "br1": {
   "error": null,
-  "ok_at": "2026-12-08T17:36:52Z",
+  "ok_at": "2026-12-15T08:28:51Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:35:23Z"
+  "tried_at": "2026-12-15T08:28:44Z"
  },
  "br2": {
   "error": null,
-  "ok_at": "2026-12-08T17:37:12Z",
+  "ok_at": "2026-12-15T08:29:19Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:37:03Z"
+  "tried_at": "2026-12-15T08:29:05Z"
  },
  "br3": {
   "error": null,
-  "ok_at": "2026-12-08T17:37:38Z",
+  "ok_at": "2026-12-15T08:29:39Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:37:26Z"
+  "tried_at": "2026-12-15T08:29:30Z"
  },
  "br4": {
   "error": null,
-  "ok_at": "2026-12-08T17:37:58Z",
+  "ok_at": "2026-12-15T08:30:04Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:37:45Z"
+  "tried_at": "2026-12-15T08:29:52Z"
  },
  "cmp:mtd:/g/11bc57wn9x": {
   "error": null,
-  "ok_at": "2026-12-14T08:02:55Z",
+  "ok_at": "2026-12-15T08:05:24Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:02:44Z"
+  "tried_at": "2026-12-15T08:05:11Z"
  },
  "cmp:mtd:/m/019d6": {
   "error": null,
-  "ok_at": "2026-12-14T08:02:34Z",
+  "ok_at": "2026-12-15T08:04:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:02:24Z"
+  "tried_at": "2026-12-15T08:04:47Z"
  },
  "cmp:mtd:/m/01dknw": {
   "error": null,
-  "ok_at": "2026-12-14T08:07:54Z",
+  "ok_at": "2026-12-15T08:09:14Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:07:46Z"
+  "tried_at": "2026-12-15T08:09:00Z"
  },
  "cmp:mtd:/m/01h8pw": {
   "error": null,
-  "ok_at": "2026-12-14T08:14:25Z",
+  "ok_at": "2026-12-15T08:14:41Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:14:13Z"
+  "tried_at": "2026-12-15T08:14:28Z"
  },
  "cmp:mtd:/m/01mvp": {
   "error": null,
-  "ok_at": "2026-12-14T08:00:18Z",
+  "ok_at": "2026-12-15T08:03:54Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:00:06Z"
+  "tried_at": "2026-12-15T08:03:44Z"
  },
  "cmp:mtd:/m/02m37y": {
   "error": null,
-  "ok_at": "2026-12-14T08:09:54Z",
+  "ok_at": "2026-12-15T08:10:14Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:08:37Z"
+  "tried_at": "2026-12-15T08:10:02Z"
  },
  "cmp:mtd:/m/02ztws": {
   "error": null,
-  "ok_at": "2026-12-14T08:15:35Z",
+  "ok_at": "2026-12-15T08:15:40Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:15:24Z"
+  "tried_at": "2026-12-15T08:15:26Z"
  },
  "cmp:mtd:/m/033_l8": {
   "error": null,
-  "ok_at": "2026-12-14T07:59:53Z",
+  "ok_at": "2026-12-15T08:03:34Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:59:41Z"
+  "tried_at": "2026-12-15T08:03:28Z"
  },
  "cmp:mtd:/m/034dj": {
   "error": null,
-  "ok_at": "2026-12-14T08:13:01Z",
+  "ok_at": "2026-12-15T08:13:18Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:12:54Z"
+  "tried_at": "2026-12-15T08:13:10Z"
  },
  "cmp:mtd:/m/05p7kj": {
   "error": null,
-  "ok_at": "2026-12-14T08:08:12Z",
+  "ok_at": "2026-12-15T08:09:33Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:08:05Z"
+  "tried_at": "2026-12-15T08:09:21Z"
  },
  "cmp:mtd:/m/05r1j": {
   "error": null,
-  "ok_at": "2026-12-14T08:08:31Z",
+  "ok_at": "2026-12-15T08:09:55Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:08:19Z"
+  "tried_at": "2026-12-15T08:09:42Z"
  },
  "cmp:mtd:/m/05vjjv": {
   "error": null,
-  "ok_at": "2026-12-14T08:06:54Z",
+  "ok_at": "2026-12-15T08:08:05Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:05:37Z"
+  "tried_at": "2026-12-15T08:07:51Z"
  },
  "cmp:mtd:/m/06lpz": {
   "error": null,
-  "ok_at": "2026-12-14T08:02:11Z",
+  "ok_at": "2026-12-15T08:04:40Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:00:46Z"
+  "tried_at": "2026-12-15T08:04:25Z"
  },
  "cmp:mtd:/m/06wfzt": {
   "error": null,
-  "ok_at": "2026-12-14T08:13:22Z",
+  "ok_at": "2026-12-15T08:13:38Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:13:15Z"
+  "tried_at": "2026-12-15T08:13:30Z"
  },
  "cmp:mtd:/m/077hz": {
   "error": null,
-  "ok_at": "2026-12-14T08:04:48Z",
+  "ok_at": "2026-12-15T08:06:59Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:04:35Z"
+  "tried_at": "2026-12-15T08:06:48Z"
  },
  "cmp:mtd:/m/07cxd5": {
   "error": null,
-  "ok_at": "2026-12-14T08:15:12Z",
+  "ok_at": "2026-12-15T08:15:18Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:15:03Z"
+  "tried_at": "2026-12-15T08:15:06Z"
  },
  "cmp:mtd:/m/08kgr3": {
   "error": null,
-  "ok_at": "2026-12-14T08:14:51Z",
+  "ok_at": "2026-12-15T08:14:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:14:38Z"
+  "tried_at": "2026-12-15T08:14:47Z"
  },
  "cmp:mtd:/m/0k149": {
   "error": null,
-  "ok_at": "2026-12-14T08:10:12Z",
+  "ok_at": "2026-12-15T08:10:37Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:10:05Z"
+  "tried_at": "2026-12-15T08:10:24Z"
  },
  "cmp:mtd:bingo promotions": {
   "error": null,
-  "ok_at": "2026-12-14T08:12:20Z",
+  "ok_at": "2026-12-15T08:12:39Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:12:09Z"
+  "tried_at": "2026-12-15T08:12:30Z"
  },
  "cmp:mtd:casino bonus": {
   "error": null,
-  "ok_at": "2026-12-14T08:11:15Z",
+  "ok_at": "2026-12-15T08:11:39Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:11:06Z"
+  "tried_at": "2026-12-15T08:11:32Z"
  },
  "cmp:mtd:casino offers": {
   "error": null,
-  "ok_at": "2026-12-14T08:11:33Z",
+  "ok_at": "2026-12-15T08:11:57Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:11:22Z"
+  "tried_at": "2026-12-15T08:11:48Z"
  },
  "cmp:mtd:casino promotions": {
   "error": null,
-  "ok_at": "2026-12-14T08:11:59Z",
+  "ok_at": "2026-12-15T08:12:22Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:11:46Z"
+  "tried_at": "2026-12-15T08:12:09Z"
  },
  "cmp:mtd:free spins": {
   "error": null,
-  "ok_at": "2026-12-14T08:10:53Z",
+  "ok_at": "2026-12-15T08:11:25Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:10:43Z"
+  "tried_at": "2026-12-15T08:11:11Z"
  },
  "cmp:mtd:gambling games": {
   "error": null,
-  "ok_at": "2026-12-14T08:13:43Z",
+  "ok_at": "2026-12-15T08:13:57Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:13:32Z"
+  "tried_at": "2026-12-15T08:13:49Z"
  },
  "cmp:mtd:instant wins": {
   "error": null,
-  "ok_at": "2026-12-14T08:15:51Z",
+  "ok_at": "2026-12-15T08:16:02Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:15:41Z"
+  "tried_at": "2026-12-15T08:15:50Z"
  },
  "cmp:mtd:jackpot games": {
   "error": null,
-  "ok_at": "2026-12-14T08:07:34Z",
+  "ok_at": "2026-12-15T08:08:51Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:07:21Z"
+  "tried_at": "2026-12-15T08:08:38Z"
  },
  "cmp:mtd:jackpot slots": {
   "error": null,
-  "ok_at": "2026-12-14T08:07:12Z",
+  "ok_at": "2026-12-15T08:08:29Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:07:02Z"
+  "tried_at": "2026-12-15T08:08:17Z"
  },
  "cmp:mtd:live blackjack": {
   "error": null,
-  "ok_at": "2026-12-14T08:03:16Z",
+  "ok_at": "2026-12-15T08:05:45Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:03:04Z"
+  "tried_at": "2026-12-15T08:05:31Z"
  },
  "cmp:mtd:live casino": {
   "error": null,
-  "ok_at": "2026-12-14T08:00:35Z",
+  "ok_at": "2026-12-15T08:04:17Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:00:26Z"
+  "tried_at": "2026-12-15T08:04:07Z"
  },
  "cmp:mtd:live game shows": {
   "error": null,
-  "ok_at": "2026-12-14T08:04:00Z",
+  "ok_at": "2026-12-15T08:06:26Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:03:47Z"
+  "tried_at": "2026-12-15T08:06:13Z"
  },
  "cmp:mtd:live roulette": {
   "error": null,
-  "ok_at": "2026-12-14T08:03:38Z",
+  "ok_at": "2026-12-15T08:06:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:03:27Z"
+  "tried_at": "2026-12-15T08:05:53Z"
  },
  "cmp:mtd:macau": {
   "error": null,
-  "ok_at": "2026-12-14T08:04:23Z",
+  "ok_at": "2026-12-15T08:06:41Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:04:09Z"
+  "tried_at": "2026-12-15T08:06:32Z"
  },
  "cmp:mtd:megaways": {
   "error": null,
-  "ok_at": "2026-12-14T08:14:07Z",
+  "ok_at": "2026-12-15T08:14:18Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:13:53Z"
+  "tried_at": "2026-12-15T08:14:10Z"
  },
  "cmp:mtd:new slots": {
   "error": null,
-  "ok_at": "2026-12-14T08:05:30Z",
+  "ok_at": "2026-12-15T08:07:42Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:05:19Z"
+  "tried_at": "2026-12-15T08:07:30Z"
  },
  "cmp:mtd:online slots": {
   "error": null,
-  "ok_at": "2026-12-14T08:05:08Z",
+  "ok_at": "2026-12-15T08:07:17Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:04:57Z"
+  "tried_at": "2026-12-15T08:07:09Z"
  },
  "cmp:mtd:poker tournaments": {
   "error": null,
-  "ok_at": "2026-12-14T08:10:36Z",
+  "ok_at": "2026-12-15T08:10:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:10:22Z"
+  "tried_at": "2026-12-15T08:10:50Z"
  },
  "cmp:mtd:welcome offer": {
   "error": null,
-  "ok_at": "2026-12-14T08:12:45Z",
+  "ok_at": "2026-12-15T08:13:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T08:12:32Z"
+  "tried_at": "2026-12-15T08:12:47Z"
  },
  "cmp:week:/g/11bc57wn9x": {
   "error": null,
-  "ok_at": "2026-12-14T07:48:24Z",
+  "ok_at": "2026-12-15T07:52:36Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:48:15Z"
+  "tried_at": "2026-12-15T07:52:22Z"
  },
  "cmp:week:/m/019d6": {
   "error": null,
-  "ok_at": "2026-12-14T07:48:03Z",
+  "ok_at": "2026-12-15T07:52:12Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:47:52Z"
+  "tried_at": "2026-12-15T07:52:02Z"
  },
  "cmp:week:/m/01dknw": {
   "error": null,
-  "ok_at": "2026-12-14T07:52:21Z",
+  "ok_at": "2026-12-15T07:56:34Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:52:10Z"
+  "tried_at": "2026-12-15T07:56:21Z"
  },
  "cmp:week:/m/01h8pw": {
   "error": null,
-  "ok_at": "2026-12-14T07:57:56Z",
+  "ok_at": "2026-12-15T08:01:56Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:57:42Z"
+  "tried_at": "2026-12-15T08:01:49Z"
  },
  "cmp:week:/m/01mvp": {
   "error": null,
-  "ok_at": "2026-12-14T07:46:52Z",
+  "ok_at": "2026-12-15T07:51:11Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:46:44Z"
+  "tried_at": "2026-12-15T07:51:02Z"
  },
  "cmp:week:/m/02m37y": {
   "error": null,
-  "ok_at": "2026-12-14T07:53:26Z",
+  "ok_at": "2026-12-15T07:57:41Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:53:18Z"
+  "tried_at": "2026-12-15T07:57:28Z"
  },
  "cmp:week:/m/02ztws": {
   "error": null,
-  "ok_at": "2026-12-14T07:59:09Z",
+  "ok_at": "2026-12-15T08:02:56Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:58:55Z"
+  "tried_at": "2026-12-15T08:02:43Z"
  },
  "cmp:week:/m/033_l8": {
   "error": null,
-  "ok_at": "2026-12-14T07:46:37Z",
+  "ok_at": "2026-12-15T07:50:51Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:46:27Z"
+  "tried_at": "2026-12-15T07:50:44Z"
  },
  "cmp:week:/m/034dj": {
   "error": null,
-  "ok_at": "2026-12-14T07:56:25Z",
+  "ok_at": "2026-12-15T08:00:45Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:56:13Z"
+  "tried_at": "2026-12-15T08:00:32Z"
  },
  "cmp:week:/m/05p7kj": {
   "error": null,
-  "ok_at": "2026-12-14T07:52:42Z",
+  "ok_at": "2026-12-15T07:57:01Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:52:34Z"
+  "tried_at": "2026-12-15T07:56:47Z"
  },
  "cmp:week:/m/05r1j": {
   "error": null,
-  "ok_at": "2026-12-14T07:53:05Z",
+  "ok_at": "2026-12-15T07:57:21Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:52:52Z"
+  "tried_at": "2026-12-15T07:57:07Z"
  },
  "cmp:week:/m/05vjjv": {
   "error": null,
-  "ok_at": "2026-12-14T07:51:21Z",
+  "ok_at": "2026-12-15T07:55:33Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:51:09Z"
+  "tried_at": "2026-12-15T07:55:22Z"
  },
  "cmp:week:/m/06lpz": {
   "error": null,
-  "ok_at": "2026-12-14T07:47:40Z",
+  "ok_at": "2026-12-15T07:51:55Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:47:28Z"
+  "tried_at": "2026-12-15T07:51:47Z"
  },
  "cmp:week:/m/06wfzt": {
   "error": null,
-  "ok_at": "2026-12-14T07:56:46Z",
+  "ok_at": "2026-12-15T08:01:07Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:56:38Z"
+  "tried_at": "2026-12-15T08:00:56Z"
  },
  "cmp:week:/m/077hz": {
   "error": null,
-  "ok_at": "2026-12-14T07:50:08Z",
+  "ok_at": "2026-12-15T07:54:24Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:49:58Z"
+  "tried_at": "2026-12-15T07:54:13Z"
  },
  "cmp:week:/m/07cxd5": {
   "error": null,
-  "ok_at": "2026-12-14T07:58:46Z",
+  "ok_at": "2026-12-15T08:02:34Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:58:32Z"
+  "tried_at": "2026-12-15T08:02:25Z"
  },
  "cmp:week:/m/08kgr3": {
   "error": null,
-  "ok_at": "2026-12-14T07:58:19Z",
+  "ok_at": "2026-12-15T08:02:18Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:58:08Z"
+  "tried_at": "2026-12-15T08:02:08Z"
  },
  "cmp:week:/m/0k149": {
   "error": null,
-  "ok_at": "2026-12-14T07:53:48Z",
+  "ok_at": "2026-12-15T07:58:02Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:53:35Z"
+  "tried_at": "2026-12-15T07:57:52Z"
  },
  "cmp:week:bingo promotions": {
   "error": null,
-  "ok_at": "2026-12-14T07:55:40Z",
+  "ok_at": "2026-12-15T08:00:05Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:55:29Z"
+  "tried_at": "2026-12-15T07:59:54Z"
  },
  "cmp:week:casino bonus": {
   "error": null,
-  "ok_at": "2026-12-14T07:54:49Z",
+  "ok_at": "2026-12-15T07:59:08Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:54:39Z"
+  "tried_at": "2026-12-15T07:59:00Z"
  },
  "cmp:week:casino offers": {
   "error": null,
-  "ok_at": "2026-12-14T07:55:02Z",
+  "ok_at": "2026-12-15T07:59:27Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:54:55Z"
+  "tried_at": "2026-12-15T07:59:15Z"
  },
  "cmp:week:casino promotions": {
   "error": null,
-  "ok_at": "2026-12-14T07:55:22Z",
+  "ok_at": "2026-12-15T07:59:47Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:55:13Z"
+  "tried_at": "2026-12-15T07:59:35Z"
  },
  "cmp:week:free spins": {
   "error": null,
-  "ok_at": "2026-12-14T07:54:30Z",
+  "ok_at": "2026-12-15T07:58:49Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:54:21Z"
+  "tried_at": "2026-12-15T07:58:38Z"
  },
  "cmp:week:gambling games": {
   "error": null,
-  "ok_at": "2026-12-14T07:57:06Z",
+  "ok_at": "2026-12-15T08:01:23Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:56:57Z"
+  "tried_at": "2026-12-15T08:01:16Z"
  },
  "cmp:week:instant wins": {
   "error": null,
-  "ok_at": "2026-12-14T07:59:30Z",
+  "ok_at": "2026-12-15T08:03:19Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:59:20Z"
+  "tried_at": "2026-12-15T08:03:06Z"
  },
  "cmp:week:jackpot games": {
   "error": null,
-  "ok_at": "2026-12-14T07:51:58Z",
+  "ok_at": "2026-12-15T07:56:12Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:51:50Z"
+  "tried_at": "2026-12-15T07:56:00Z"
  },
  "cmp:week:jackpot slots": {
   "error": null,
-  "ok_at": "2026-12-14T07:51:38Z",
+  "ok_at": "2026-12-15T07:55:50Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:51:28Z"
+  "tried_at": "2026-12-15T07:55:40Z"
  },
  "cmp:week:live blackjack": {
   "error": null,
-  "ok_at": "2026-12-14T07:48:42Z",
+  "ok_at": "2026-12-15T07:52:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:48:34Z"
+  "tried_at": "2026-12-15T07:52:47Z"
  },
  "cmp:week:live casino": {
   "error": null,
-  "ok_at": "2026-12-14T07:47:18Z",
+  "ok_at": "2026-12-15T07:51:37Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:47:05Z"
+  "tried_at": "2026-12-15T07:51:25Z"
  },
  "cmp:week:live game shows": {
   "error": null,
-  "ok_at": "2026-12-14T07:49:26Z",
+  "ok_at": "2026-12-15T07:53:42Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:49:14Z"
+  "tried_at": "2026-12-15T07:53:30Z"
  },
  "cmp:week:live roulette": {
   "error": null,
-  "ok_at": "2026-12-14T07:49:02Z",
+  "ok_at": "2026-12-15T07:53:19Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:48:54Z"
+  "tried_at": "2026-12-15T07:53:05Z"
  },
  "cmp:week:macau": {
   "error": null,
-  "ok_at": "2026-12-14T07:49:50Z",
+  "ok_at": "2026-12-15T07:54:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:49:38Z"
+  "tried_at": "2026-12-15T07:53:49Z"
  },
  "cmp:week:megaways": {
   "error": null,
-  "ok_at": "2026-12-14T07:57:30Z",
+  "ok_at": "2026-12-15T08:01:40Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:57:18Z"
+  "tried_at": "2026-12-15T08:01:31Z"
  },
  "cmp:week:new slots": {
   "error": null,
-  "ok_at": "2026-12-14T07:50:59Z",
+  "ok_at": "2026-12-15T07:55:11Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:50:46Z"
+  "tried_at": "2026-12-15T07:54:57Z"
  },
  "cmp:week:online slots": {
   "error": null,
-  "ok_at": "2026-12-14T07:50:34Z",
+  "ok_at": "2026-12-15T07:54:50Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:50:20Z"
+  "tried_at": "2026-12-15T07:54:36Z"
  },
  "cmp:week:poker tournaments": {
   "error": null,
-  "ok_at": "2026-12-14T07:54:12Z",
+  "ok_at": "2026-12-15T07:58:28Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:53:59Z"
+  "tried_at": "2026-12-15T07:58:14Z"
  },
  "cmp:week:welcome offer": {
   "error": null,
-  "ok_at": "2026-12-14T07:56:06Z",
+  "ok_at": "2026-12-15T08:00:19Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:55:52Z"
+  "tried_at": "2026-12-15T08:00:12Z"
  },
  "drivers:calendar": {
-  "error": "RuntimeError: euromillions 2026: <urlopen error timed out>; lotto 2026: <urlopen error timed out>",
-  "ok_at": "2026-12-13T14:09:52Z",
+  "error": null,
+  "ok_at": "2026-12-15T07:27:33Z",
   "source": "gov.uk + lottery.co.uk",
-  "tried_at": "2026-12-14T14:41:26Z"
+  "tried_at": "2026-12-15T07:27:26Z"
  },
  "q_best_online_casino_uk": {
   "error": null,
@@ -691,21 +691,21 @@
  },
  "topic_big_bass_bonanza": {
   "error": null,
-  "ok_at": "2026-12-08T17:26:36Z",
+  "ok_at": "2026-12-15T08:24:14Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:26:24Z"
+  "tried_at": "2026-12-15T08:22:47Z"
  },
  "topic_big_bass_splash": {
   "error": null,
-  "ok_at": "2026-12-08T17:32:52Z",
+  "ok_at": "2026-12-15T08:27:43Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:32:42Z"
+  "tried_at": "2026-12-15T08:27:35Z"
  },
  "topic_big_time_gaming": {
   "error": null,
-  "ok_at": "2026-12-08T17:26:11Z",
+  "ok_at": "2026-12-15T08:22:36Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:26:04Z"
+  "tried_at": "2026-12-15T08:22:23Z"
  },
  "topic_bingo": {
   "error": null,
@@ -715,9 +715,9 @@
  },
  "topic_bingo_promotions": {
   "error": null,
-  "ok_at": "2026-12-08T17:23:39Z",
+  "ok_at": "2026-12-15T08:19:48Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:23:28Z"
+  "tried_at": "2026-12-15T08:19:38Z"
  },
  "topic_blackjack": {
   "error": null,
@@ -727,21 +727,21 @@
  },
  "topic_blueprint_gaming": {
   "error": null,
-  "ok_at": "2026-12-08T17:24:50Z",
+  "ok_at": "2026-12-15T08:21:16Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:24:40Z"
+  "tried_at": "2026-12-15T08:21:08Z"
  },
  "topic_book_of_dead": {
   "error": null,
-  "ok_at": "2026-12-08T17:29:18Z",
+  "ok_at": "2026-12-15T08:25:25Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:29:07Z"
+  "tried_at": "2026-12-15T08:25:18Z"
  },
  "topic_casino_bonus": {
   "error": null,
-  "ok_at": "2026-12-08T17:22:34Z",
+  "ok_at": "2026-12-15T08:18:41Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:22:27Z"
+  "tried_at": "2026-12-15T08:18:29Z"
  },
  "topic_casino_game": {
   "error": null,
@@ -751,21 +751,21 @@
  },
  "topic_casino_offers": {
   "error": null,
-  "ok_at": "2026-12-08T17:22:56Z",
+  "ok_at": "2026-12-15T08:19:02Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:22:42Z"
+  "tried_at": "2026-12-15T08:18:52Z"
  },
  "topic_casino_promotions": {
   "error": null,
-  "ok_at": "2026-12-08T17:23:16Z",
+  "ok_at": "2026-12-15T08:19:30Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:23:04Z"
+  "tried_at": "2026-12-15T08:19:16Z"
  },
  "topic_crazy_time": {
   "error": null,
-  "ok_at": "2026-12-08T17:31:00Z",
+  "ok_at": "2026-12-15T08:27:04Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:30:54Z"
+  "tried_at": "2026-12-15T08:26:53Z"
  },
  "topic_euromillions": {
   "error": null,
@@ -775,21 +775,21 @@
  },
  "topic_evolution_gaming": {
   "error": null,
-  "ok_at": "2026-12-08T17:25:33Z",
+  "ok_at": "2026-12-15T08:21:54Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:25:25Z"
+  "tried_at": "2026-12-15T08:21:41Z"
  },
  "topic_eye_of_horus": {
   "error": null,
-  "ok_at": "2026-12-08T17:30:24Z",
+  "ok_at": "2026-12-15T08:26:24Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:30:14Z"
+  "tried_at": "2026-12-15T08:26:12Z"
  },
  "topic_fishin_frenzy": {
   "error": null,
-  "ok_at": "2026-12-08T17:30:00Z",
+  "ok_at": "2026-12-15T08:26:03Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:29:47Z"
+  "tried_at": "2026-12-15T08:25:50Z"
  },
  "topic_free_spins": {
   "error": null,
@@ -805,33 +805,33 @@
  },
  "topic_gambling_games": {
   "error": null,
-  "ok_at": "2026-12-08T17:24:14Z",
+  "ok_at": "2026-12-15T08:20:27Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:24:06Z"
+  "tried_at": "2026-12-15T08:20:19Z"
  },
  "topic_gates_of_olympus": {
   "error": null,
-  "ok_at": "2026-12-08T17:26:58Z",
+  "ok_at": "2026-12-15T08:24:33Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:26:50Z"
+  "tried_at": "2026-12-15T08:24:26Z"
  },
  "topic_ice_fishing_game": {
   "error": null,
-  "ok_at": "2026-12-08T17:34:50Z",
+  "ok_at": "2026-12-15T08:28:15Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:33:26Z"
+  "tried_at": "2026-12-15T08:28:06Z"
  },
  "topic_instant_wins": {
   "error": null,
-  "ok_at": "2026-12-08T17:35:11Z",
+  "ok_at": "2026-12-15T08:28:33Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:35:03Z"
+  "tried_at": "2026-12-15T08:28:22Z"
  },
  "topic_jackpot_games": {
   "error": null,
-  "ok_at": "2026-12-08T17:22:03Z",
+  "ok_at": "2026-12-15T08:18:04Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:21:54Z"
+  "tried_at": "2026-12-15T08:17:51Z"
  },
  "topic_jackpot_slots": {
   "error": null,
@@ -841,15 +841,15 @@
  },
  "topic_lightning_roulette": {
   "error": null,
-  "ok_at": "2026-12-08T17:30:46Z",
+  "ok_at": "2026-12-15T08:26:41Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:30:32Z"
+  "tried_at": "2026-12-15T08:26:31Z"
  },
  "topic_live_blackjack": {
   "error": null,
-  "ok_at": "2026-12-08T17:20:13Z",
+  "ok_at": "2026-12-15T08:16:22Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:19:59Z"
+  "tried_at": "2026-12-15T08:16:10Z"
  },
  "topic_live_casino": {
   "error": null,
@@ -859,15 +859,15 @@
  },
  "topic_live_game_shows": {
   "error": null,
-  "ok_at": "2026-12-08T17:20:58Z",
+  "ok_at": "2026-12-15T08:17:00Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:20:51Z"
+  "tried_at": "2026-12-15T08:16:47Z"
  },
  "topic_live_roulette": {
   "error": null,
-  "ok_at": "2026-12-08T17:20:38Z",
+  "ok_at": "2026-12-15T08:16:40Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:20:25Z"
+  "tried_at": "2026-12-15T08:16:33Z"
  },
  "topic_lottery": {
   "error": null,
@@ -877,9 +877,9 @@
  },
  "topic_macau": {
   "error": null,
-  "ok_at": "2026-12-08T17:21:23Z",
+  "ok_at": "2026-12-15T08:17:22Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:21:11Z"
+  "tried_at": "2026-12-15T08:17:08Z"
  },
  "topic_megaways": {
   "error": null,
@@ -889,9 +889,9 @@
  },
  "topic_monopoly_live": {
   "error": null,
-  "ok_at": "2026-12-08T17:32:29Z",
+  "ok_at": "2026-12-15T08:27:25Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:31:13Z"
+  "tried_at": "2026-12-15T08:27:12Z"
  },
  "topic_national_lottery": {
   "error": null,
@@ -901,15 +901,15 @@
  },
  "topic_netent": {
   "error": null,
-  "ok_at": "2026-12-08T17:25:50Z",
+  "ok_at": "2026-12-15T08:22:15Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:25:43Z"
+  "tried_at": "2026-12-15T08:22:03Z"
  },
  "topic_new_slots": {
   "error": null,
-  "ok_at": "2026-12-08T17:21:45Z",
+  "ok_at": "2026-12-15T08:17:44Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:21:33Z"
+  "tried_at": "2026-12-15T08:17:34Z"
  },
  "topic_online_bingo": {
   "error": null,
@@ -943,15 +943,15 @@
  },
  "topic_playtech": {
   "error": null,
-  "ok_at": "2026-12-08T17:24:31Z",
+  "ok_at": "2026-12-15T08:20:55Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:24:20Z"
+  "tried_at": "2026-12-15T08:20:40Z"
  },
  "topic_plinko": {
   "error": null,
-  "ok_at": "2026-12-08T17:33:15Z",
+  "ok_at": "2026-12-15T08:27:57Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:33:03Z"
+  "tried_at": "2026-12-15T08:27:50Z"
  },
  "topic_poker": {
   "error": null,
@@ -961,15 +961,15 @@
  },
  "topic_poker_tournaments": {
   "error": null,
-  "ok_at": "2026-12-08T17:22:20Z",
+  "ok_at": "2026-12-15T08:18:22Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:22:10Z"
+  "tried_at": "2026-12-15T08:18:10Z"
  },
  "topic_pragmatic_play": {
   "error": null,
-  "ok_at": "2026-12-08T17:25:16Z",
+  "ok_at": "2026-12-15T08:21:32Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:25:03Z"
+  "tried_at": "2026-12-15T08:21:25Z"
  },
  "topic_progressive_jackpot": {
   "error": null,
@@ -979,9 +979,9 @@
  },
  "topic_rainbow_riches": {
   "error": null,
-  "ok_at": "2026-12-08T17:29:35Z",
+  "ok_at": "2026-12-15T08:25:44Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:29:26Z"
+  "tried_at": "2026-12-15T08:25:33Z"
  },
  "topic_roulette": {
   "error": null,
@@ -1003,15 +1003,15 @@
  },
  "topic_starburst_slot": {
   "error": null,
-  "ok_at": "2026-12-08T17:28:57Z",
+  "ok_at": "2026-12-15T08:25:08Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:27:29Z"
+  "tried_at": "2026-12-15T08:24:59Z"
  },
  "topic_sweet_bonanza": {
   "error": null,
-  "ok_at": "2026-12-08T17:27:18Z",
+  "ok_at": "2026-12-15T08:24:48Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:27:06Z"
+  "tried_at": "2026-12-15T08:24:41Z"
  },
  "topic_texas_holdem": {
   "error": null,
@@ -1021,117 +1021,117 @@
  },
  "topic_welcome_offer": {
   "error": null,
-  "ok_at": "2026-12-08T17:23:59Z",
+  "ok_at": "2026-12-15T08:20:07Z",
   "source": "google",
-  "tried_at": "2026-12-08T17:23:51Z"
+  "tried_at": "2026-12-15T08:19:59Z"
  },
  "yoy:/g/11bc57wn9x": {
   "error": null,
-  "ok_at": "2026-12-14T04:01:44Z",
+  "ok_at": "2026-12-15T07:30:44Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:00:25Z"
+  "tried_at": "2026-12-15T07:30:30Z"
  },
  "yoy:/m/019d6": {
   "error": null,
-  "ok_at": "2026-12-14T04:00:19Z",
+  "ok_at": "2026-12-15T07:30:22Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:00:05Z"
+  "tried_at": "2026-12-15T07:30:11Z"
  },
  "yoy:/m/01dknw": {
   "error": null,
-  "ok_at": "2026-12-14T04:05:25Z",
+  "ok_at": "2026-12-15T07:37:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:05:12Z"
+  "tried_at": "2026-12-15T07:35:29Z"
  },
  "yoy:/m/01h8pw": {
   "error": null,
-  "ok_at": "2026-12-14T07:43:53Z",
+  "ok_at": "2026-12-15T07:49:08Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:43:42Z"
+  "tried_at": "2026-12-15T07:48:52Z"
  },
  "yoy:/m/01mvp": {
   "error": null,
-  "ok_at": "2026-12-14T03:59:06Z",
+  "ok_at": "2026-12-15T07:29:13Z",
   "source": "google",
-  "tried_at": "2026-12-14T03:58:55Z"
+  "tried_at": "2026-12-15T07:29:02Z"
  },
  "yoy:/m/02m37y": {
   "error": null,
-  "ok_at": "2026-12-14T04:06:35Z",
+  "ok_at": "2026-12-15T07:38:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:06:21Z"
+  "tried_at": "2026-12-15T07:37:49Z"
  },
  "yoy:/m/02ztws": {
   "error": null,
-  "ok_at": "2026-12-14T07:45:59Z",
+  "ok_at": "2026-12-15T07:50:17Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:45:48Z"
+  "tried_at": "2026-12-15T07:50:08Z"
  },
  "yoy:/m/033_l8": {
   "error": null,
-  "ok_at": "2026-12-14T03:58:42Z",
+  "ok_at": "2026-12-15T07:28:53Z",
   "source": "google",
-  "tried_at": "2026-12-14T03:56:09Z"
+  "tried_at": "2026-12-15T07:27:33Z"
  },
  "yoy:/m/034dj": {
   "error": null,
-  "ok_at": "2026-12-14T04:09:36Z",
+  "ok_at": "2026-12-15T07:40:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:09:26Z"
+  "tried_at": "2026-12-15T07:40:49Z"
  },
  "yoy:/m/05p7kj": {
   "error": null,
-  "ok_at": "2026-12-14T04:05:44Z",
+  "ok_at": "2026-12-15T07:37:22Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:05:36Z"
+  "tried_at": "2026-12-15T07:37:12Z"
  },
  "yoy:/m/05r1j": {
   "error": null,
-  "ok_at": "2026-12-14T04:06:10Z",
+  "ok_at": "2026-12-15T07:37:40Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:05:58Z"
+  "tried_at": "2026-12-15T07:37:30Z"
  },
  "yoy:/m/05vjjv": {
   "error": null,
-  "ok_at": "2026-12-14T04:04:30Z",
+  "ok_at": "2026-12-15T07:34:39Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:04:23Z"
+  "tried_at": "2026-12-15T07:34:28Z"
  },
  "yoy:/m/06lpz": {
   "error": null,
-  "ok_at": "2026-12-14T03:59:53Z",
+  "ok_at": "2026-12-15T07:29:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T03:59:44Z"
+  "tried_at": "2026-12-15T07:29:49Z"
  },
  "yoy:/m/06wfzt": {
   "error": null,
-  "ok_at": "2026-12-14T04:09:58Z",
+  "ok_at": "2026-12-15T07:41:22Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:09:46Z"
+  "tried_at": "2026-12-15T07:41:10Z"
  },
  "yoy:/m/077hz": {
   "error": null,
-  "ok_at": "2026-12-14T04:03:22Z",
+  "ok_at": "2026-12-15T07:32:22Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:03:11Z"
+  "tried_at": "2026-12-15T07:32:13Z"
  },
  "yoy:/m/07cxd5": {
   "error": null,
-  "ok_at": "2026-12-14T07:45:39Z",
+  "ok_at": "2026-12-15T07:49:57Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:45:28Z"
+  "tried_at": "2026-12-15T07:49:47Z"
  },
  "yoy:/m/08kgr3": {
   "error": null,
-  "ok_at": "2026-12-14T07:45:16Z",
+  "ok_at": "2026-12-15T07:49:35Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:44:00Z"
+  "tried_at": "2026-12-15T07:49:21Z"
  },
  "yoy:/m/0k149": {
   "error": null,
-  "ok_at": "2026-12-14T04:06:55Z",
+  "ok_at": "2026-12-15T07:38:22Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:06:43Z"
+  "tried_at": "2026-12-15T07:38:10Z"
  },
  "yoy:best online casino uk": {
   "error": null,
@@ -1147,27 +1147,27 @@
  },
  "yoy:big bass bonanza": {
   "error": null,
-  "ok_at": "2026-12-14T04:12:58Z",
+  "ok_at": "2026-12-15T07:44:10Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:12:50Z"
+  "tried_at": "2026-12-15T07:44:03Z"
  },
  "yoy:big bass splash": {
   "error": null,
-  "ok_at": "2026-12-14T04:16:34Z",
+  "ok_at": "2026-12-15T07:47:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:16:23Z"
+  "tried_at": "2026-12-15T07:47:50Z"
  },
  "yoy:big time gaming": {
   "error": null,
-  "ok_at": "2026-12-14T04:12:42Z",
+  "ok_at": "2026-12-15T07:43:56Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:12:29Z"
+  "tried_at": "2026-12-15T07:43:48Z"
  },
  "yoy:bingo promotions": {
   "error": null,
-  "ok_at": "2026-12-14T04:08:57Z",
+  "ok_at": "2026-12-15T07:40:17Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:08:47Z"
+  "tried_at": "2026-12-15T07:40:06Z"
  },
  "yoy:bingo sites": {
   "error": null,
@@ -1177,21 +1177,21 @@
  },
  "yoy:blueprint gaming": {
   "error": null,
-  "ok_at": "2026-12-14T04:11:18Z",
+  "ok_at": "2026-12-15T07:42:34Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:11:05Z"
+  "tried_at": "2026-12-15T07:42:25Z"
  },
  "yoy:book of dead": {
   "error": null,
-  "ok_at": "2026-12-14T04:14:08Z",
+  "ok_at": "2026-12-15T07:45:35Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:13:55Z"
+  "tried_at": "2026-12-15T07:45:21Z"
  },
  "yoy:casino bonus": {
   "error": null,
-  "ok_at": "2026-12-14T04:07:59Z",
+  "ok_at": "2026-12-15T07:39:18Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:07:48Z"
+  "tried_at": "2026-12-15T07:39:09Z"
  },
  "yoy:casino games": {
   "error": null,
@@ -1201,21 +1201,21 @@
  },
  "yoy:casino offers": {
   "error": null,
-  "ok_at": "2026-12-14T04:08:14Z",
+  "ok_at": "2026-12-15T07:39:35Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:08:07Z"
+  "tried_at": "2026-12-15T07:39:28Z"
  },
  "yoy:casino promotions": {
   "error": null,
-  "ok_at": "2026-12-14T04:08:39Z",
+  "ok_at": "2026-12-15T07:39:54Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:08:25Z"
+  "tried_at": "2026-12-15T07:39:47Z"
  },
  "yoy:crazy time casino": {
-  "error": null,
+  "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
   "ok_at": "2026-12-14T04:15:55Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:15:46Z"
+  "tried_at": "2026-12-15T07:47:12Z"
  },
  "yoy:euromillions jackpot": {
   "error": null,
@@ -1231,21 +1231,21 @@
  },
  "yoy:evolution gaming": {
   "error": null,
-  "ok_at": "2026-12-14T04:12:01Z",
+  "ok_at": "2026-12-15T07:43:13Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:11:51Z"
+  "tried_at": "2026-12-15T07:43:01Z"
  },
  "yoy:eye of horus slot": {
-  "error": null,
+  "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-14T07:43:11Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:42:57Z"
+  "tried_at": "2026-12-15T07:46:28Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
-  "ok_at": "2026-12-14T04:14:50Z",
+  "ok_at": "2026-12-15T07:46:17Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:14:36Z"
+  "tried_at": "2026-12-15T07:46:05Z"
  },
  "yoy:free casino games": {
   "error": null,
@@ -1261,9 +1261,9 @@
  },
  "yoy:free spins": {
   "error": null,
-  "ok_at": "2026-12-14T04:07:39Z",
+  "ok_at": "2026-12-15T07:39:02Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:07:28Z"
+  "tried_at": "2026-12-15T07:38:52Z"
  },
  "yoy:free spins no deposit": {
   "error": null,
@@ -1279,9 +1279,9 @@
  },
  "yoy:gambling games": {
   "error": null,
-  "ok_at": "2026-12-14T04:10:13Z",
+  "ok_at": "2026-12-15T07:41:42Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:10:05Z"
+  "tried_at": "2026-12-15T07:41:32Z"
  },
  "yoy:gambling sites": {
   "error": null,
@@ -1291,51 +1291,51 @@
  },
  "yoy:gates of olympus": {
   "error": null,
-  "ok_at": "2026-12-14T04:13:18Z",
+  "ok_at": "2026-12-15T07:44:34Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:13:09Z"
+  "tried_at": "2026-12-15T07:44:23Z"
  },
  "yoy:ice fishing game": {
   "error": null,
-  "ok_at": "2026-12-14T07:43:30Z",
+  "ok_at": "2026-12-15T07:48:40Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:43:21Z"
+  "tried_at": "2026-12-15T07:48:26Z"
  },
  "yoy:instant wins": {
   "error": null,
-  "ok_at": "2026-12-14T07:46:21Z",
+  "ok_at": "2026-12-15T07:50:34Z",
   "source": "google",
-  "tried_at": "2026-12-14T07:46:09Z"
+  "tried_at": "2026-12-15T07:50:26Z"
  },
  "yoy:jackpot games": {
   "error": null,
-  "ok_at": "2026-12-14T04:05:02Z",
+  "ok_at": "2026-12-15T07:35:17Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:04:53Z"
+  "tried_at": "2026-12-15T07:35:07Z"
  },
  "yoy:jackpot slots": {
   "error": null,
-  "ok_at": "2026-12-14T04:04:44Z",
+  "ok_at": "2026-12-15T07:35:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:04:37Z"
+  "tried_at": "2026-12-15T07:34:50Z"
  },
  "yoy:lightning roulette": {
   "error": null,
-  "ok_at": "2026-12-14T04:15:34Z",
+  "ok_at": "2026-12-15T07:47:03Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:15:21Z"
+  "tried_at": "2026-12-15T07:46:49Z"
  },
  "yoy:live blackjack": {
   "error": null,
-  "ok_at": "2026-12-14T04:02:03Z",
+  "ok_at": "2026-12-15T07:31:08Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:01:50Z"
+  "tried_at": "2026-12-15T07:30:56Z"
  },
  "yoy:live casino": {
   "error": null,
-  "ok_at": "2026-12-14T03:59:34Z",
+  "ok_at": "2026-12-15T07:29:39Z",
   "source": "google",
-  "tried_at": "2026-12-14T03:59:20Z"
+  "tried_at": "2026-12-15T07:29:24Z"
  },
  "yoy:live casino uk": {
   "error": null,
@@ -1345,15 +1345,15 @@
  },
  "yoy:live game shows": {
   "error": null,
-  "ok_at": "2026-12-14T04:02:43Z",
+  "ok_at": "2026-12-15T07:31:44Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:02:29Z"
+  "tried_at": "2026-12-15T07:31:31Z"
  },
  "yoy:live roulette": {
   "error": null,
-  "ok_at": "2026-12-14T04:02:19Z",
+  "ok_at": "2026-12-15T07:31:22Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:02:11Z"
+  "tried_at": "2026-12-15T07:31:15Z"
  },
  "yoy:lottery results": {
   "error": null,
@@ -1369,27 +1369,27 @@
  },
  "yoy:macau": {
   "error": null,
-  "ok_at": "2026-12-14T04:02:57Z",
+  "ok_at": "2026-12-15T07:32:02Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:02:50Z"
+  "tried_at": "2026-12-15T07:31:55Z"
  },
  "yoy:megaways": {
   "error": null,
-  "ok_at": "2026-12-14T04:10:31Z",
+  "ok_at": "2026-12-15T07:41:58Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:10:23Z"
+  "tried_at": "2026-12-15T07:41:48Z"
  },
  "yoy:monopoly live": {
   "error": null,
-  "ok_at": "2026-12-14T04:16:16Z",
+  "ok_at": "2026-12-15T07:47:38Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:16:02Z"
+  "tried_at": "2026-12-15T07:47:28Z"
  },
  "yoy:netent": {
   "error": null,
-  "ok_at": "2026-12-14T04:12:20Z",
+  "ok_at": "2026-12-15T07:43:36Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:12:11Z"
+  "tried_at": "2026-12-15T07:43:27Z"
  },
  "yoy:new bingo sites": {
   "error": null,
@@ -1411,9 +1411,9 @@
  },
  "yoy:new slots": {
   "error": null,
-  "ok_at": "2026-12-14T04:04:13Z",
+  "ok_at": "2026-12-15T07:34:21Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:04:00Z"
+  "tried_at": "2026-12-15T07:34:11Z"
  },
  "yoy:online bingo sites": {
   "error": null,
@@ -1453,27 +1453,27 @@
  },
  "yoy:online scratchcards": {
   "error": null,
-  "ok_at": "2026-12-12T07:47:32Z",
+  "ok_at": "2026-12-15T08:30:26Z",
   "source": "google",
-  "tried_at": "2026-12-12T07:47:19Z"
+  "tried_at": "2026-12-15T08:30:12Z"
  },
  "yoy:online slots": {
   "error": null,
-  "ok_at": "2026-12-14T04:03:48Z",
+  "ok_at": "2026-12-15T07:34:00Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:03:36Z"
+  "tried_at": "2026-12-15T07:32:29Z"
  },
  "yoy:playtech": {
   "error": null,
-  "ok_at": "2026-12-14T04:10:55Z",
+  "ok_at": "2026-12-15T07:42:14Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:10:43Z"
+  "tried_at": "2026-12-15T07:42:06Z"
  },
  "yoy:plinko": {
   "error": null,
-  "ok_at": "2026-12-14T04:16:51Z",
+  "ok_at": "2026-12-15T07:48:14Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:16:43Z"
+  "tried_at": "2026-12-15T07:48:06Z"
  },
  "yoy:poker online uk": {
   "error": null,
@@ -1483,21 +1483,21 @@
  },
  "yoy:poker tournaments": {
   "error": null,
-  "ok_at": "2026-12-14T04:07:19Z",
+  "ok_at": "2026-12-15T07:38:44Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:07:08Z"
+  "tried_at": "2026-12-15T07:38:31Z"
  },
  "yoy:pragmatic play": {
   "error": null,
-  "ok_at": "2026-12-14T04:11:38Z",
+  "ok_at": "2026-12-15T07:42:50Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:11:29Z"
+  "tried_at": "2026-12-15T07:42:42Z"
  },
  "yoy:rainbow riches": {
   "error": null,
-  "ok_at": "2026-12-14T04:14:25Z",
+  "ok_at": "2026-12-15T07:45:54Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:14:18Z"
+  "tried_at": "2026-12-15T07:45:47Z"
  },
  "yoy:set for life results": {
   "error": null,
@@ -1519,15 +1519,15 @@
  },
  "yoy:starburst slot": {
   "error": null,
-  "ok_at": "2026-12-14T11:07:35Z",
+  "ok_at": "2026-12-15T07:45:09Z",
   "source": "google",
-  "tried_at": "2026-12-14T11:06:13Z"
+  "tried_at": "2026-12-15T07:45:02Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
-  "ok_at": "2026-12-14T04:13:42Z",
+  "ok_at": "2026-12-15T07:44:53Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:13:28Z"
+  "tried_at": "2026-12-15T07:44:46Z"
  },
  "yoy:texas holdem online": {
   "error": null,
@@ -1543,8 +1543,8 @@
  },
  "yoy:welcome offer": {
   "error": null,
-  "ok_at": "2026-12-14T04:09:18Z",
+  "ok_at": "2026-12-15T07:40:42Z",
   "source": "google",
-  "tried_at": "2026-12-14T04:09:10Z"
+  "tried_at": "2026-12-15T07:40:30Z"
  }
 }
