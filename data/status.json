@@ -1236,10 +1236,10 @@
   "tried_at": "2026-12-15T07:43:01Z"
  },
  "yoy:eye of horus slot": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-14T07:43:11Z",
+  "error": null,
+  "ok_at": "2026-12-15T14:41:03Z",
   "source": "google",
-  "tried_at": "2026-12-15T10:53:18Z"
+  "tried_at": "2026-12-15T14:39:34Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
