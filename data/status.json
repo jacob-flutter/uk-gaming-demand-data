@@ -660,10 +660,10 @@
   "tried_at": "2026-12-14T11:07:48Z"
  },
  "related:/m/05p7kj": {
-  "error": null,
+  "error": "google: ValueError: no related queries returned",
   "ok_at": "2026-12-13T10:41:12Z",
   "source": "google",
-  "tried_at": "2026-12-13T10:41:04Z"
+  "tried_at": "2026-12-16T10:10:58Z"
  },
  "related:/m/077hz": {
   "error": null,
@@ -1213,9 +1213,9 @@
  },
  "yoy:crazy time casino": {
   "error": null,
-  "ok_at": "2026-12-15T10:55:12Z",
+  "ok_at": "2026-12-16T10:10:44Z",
   "source": "google",
-  "tried_at": "2026-12-15T10:55:05Z"
+  "tried_at": "2026-12-16T10:09:09Z"
  },
  "yoy:euromillions jackpot": {
   "error": null,
