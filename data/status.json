@@ -468,190 +468,190 @@
   "tried_at": "2026-12-19T11:37:19Z"
  },
  "drivers:calendar": {
-  "error": "RuntimeError: euromillions 2026: <urlopen error timed out>; lotto 2026: <urlopen error timed out>",
-  "ok_at": "2026-12-17T13:45:17Z",
+  "error": null,
+  "ok_at": "2026-12-19T14:57:40Z",
   "source": "gov.uk + lottery.co.uk",
-  "tried_at": "2026-12-19T11:05:54Z"
+  "tried_at": "2026-12-19T14:57:34Z"
  },
  "q_best_online_casino_uk": {
   "error": null,
-  "ok_at": "2026-12-13T14:16:12Z",
+  "ok_at": "2026-12-19T15:05:33Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:16:05Z"
+  "tried_at": "2026-12-19T15:05:19Z"
  },
  "q_best_online_slots": {
   "error": null,
-  "ok_at": "2026-12-13T14:19:59Z",
+  "ok_at": "2026-12-19T15:10:21Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:19:49Z"
+  "tried_at": "2026-12-19T15:10:13Z"
  },
  "q_bingo_sites": {
   "error": null,
-  "ok_at": "2026-12-13T14:20:25Z",
+  "ok_at": "2026-12-19T15:10:46Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:20:12Z"
+  "tried_at": "2026-12-19T15:10:35Z"
  },
  "q_casino_games": {
   "error": null,
-  "ok_at": "2026-12-13T14:17:19Z",
+  "ok_at": "2026-12-19T15:07:44Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:17:07Z"
+  "tried_at": "2026-12-19T15:06:33Z"
  },
  "q_euromillions_jackpot": {
   "error": null,
-  "ok_at": "2026-12-13T14:25:14Z",
+  "ok_at": "2026-12-19T15:15:52Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:25:03Z"
+  "tried_at": "2026-12-19T15:15:42Z"
  },
  "q_euromillions_results": {
   "error": null,
-  "ok_at": "2026-12-13T14:24:52Z",
+  "ok_at": "2026-12-19T15:15:28Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:24:41Z"
+  "tried_at": "2026-12-19T15:15:16Z"
  },
  "q_free_casino_games": {
   "error": null,
-  "ok_at": "2026-12-13T14:17:38Z",
+  "ok_at": "2026-12-19T15:08:02Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:17:27Z"
+  "tried_at": "2026-12-19T15:07:50Z"
  },
  "q_free_poker": {
   "error": null,
-  "ok_at": "2026-12-13T14:21:50Z",
+  "ok_at": "2026-12-19T15:12:17Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:21:37Z"
+  "tried_at": "2026-12-19T15:12:07Z"
  },
  "q_free_spins_no_deposit": {
   "error": null,
-  "ok_at": "2026-12-13T14:22:52Z",
+  "ok_at": "2026-12-19T15:13:24Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:22:40Z"
+  "tried_at": "2026-12-19T15:13:10Z"
  },
  "q_free_spins_no_wagering": {
   "error": null,
-  "ok_at": "2026-12-13T14:23:07Z",
+  "ok_at": "2026-12-19T15:13:47Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:22:59Z"
+  "tried_at": "2026-12-19T15:13:37Z"
  },
  "q_gambling_sites": {
   "error": null,
-  "ok_at": "2026-12-13T14:23:31Z",
+  "ok_at": "2026-12-19T15:14:03Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:23:20Z"
+  "tried_at": "2026-12-19T15:13:54Z"
  },
  "q_live_casino_uk": {
   "error": null,
-  "ok_at": "2026-12-13T14:17:59Z",
+  "ok_at": "2026-12-19T15:08:22Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:17:46Z"
+  "tried_at": "2026-12-19T15:08:08Z"
  },
  "q_lottery_results": {
   "error": null,
-  "ok_at": "2026-12-13T14:24:10Z",
+  "ok_at": "2026-12-19T15:14:42Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:23:57Z"
+  "tried_at": "2026-12-19T15:14:30Z"
  },
  "q_lotto_results": {
   "error": null,
-  "ok_at": "2026-12-13T14:25:35Z",
+  "ok_at": "2026-12-19T15:16:15Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:25:24Z"
+  "tried_at": "2026-12-19T15:16:00Z"
  },
  "q_new_bingo_sites": {
   "error": null,
-  "ok_at": "2026-12-13T14:21:04Z",
+  "ok_at": "2026-12-19T15:11:36Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:20:57Z"
+  "tried_at": "2026-12-19T15:11:23Z"
  },
  "q_new_casino_sites": {
   "error": null,
-  "ok_at": "2026-12-13T14:16:54Z",
+  "ok_at": "2026-12-19T15:06:21Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:16:42Z"
+  "tried_at": "2026-12-19T15:06:14Z"
  },
  "q_new_slot_sites": {
   "error": null,
-  "ok_at": "2026-12-13T14:19:19Z",
+  "ok_at": "2026-12-19T15:09:44Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:19:07Z"
+  "tried_at": "2026-12-19T15:09:35Z"
  },
  "q_online_bingo_sites": {
   "error": null,
-  "ok_at": "2026-12-13T14:20:47Z",
+  "ok_at": "2026-12-19T15:11:10Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:20:39Z"
+  "tried_at": "2026-12-19T15:10:56Z"
  },
  "q_online_blackjack": {
   "error": null,
-  "ok_at": "2026-12-13T14:18:36Z",
+  "ok_at": "2026-12-19T15:09:01Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:18:26Z"
+  "tried_at": "2026-12-19T15:08:53Z"
  },
  "q_online_casino_uk": {
   "error": null,
-  "ok_at": "2026-12-13T14:16:28Z",
+  "ok_at": "2026-12-19T15:06:00Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:16:20Z"
+  "tried_at": "2026-12-19T15:05:46Z"
  },
  "q_online_gambling_uk": {
   "error": null,
-  "ok_at": "2026-12-13T14:23:49Z",
+  "ok_at": "2026-12-19T15:14:21Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:23:41Z"
+  "tried_at": "2026-12-19T15:14:10Z"
  },
  "q_online_poker_sites": {
   "error": null,
-  "ok_at": "2026-12-13T14:22:10Z",
+  "ok_at": "2026-12-19T15:12:41Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:21:58Z"
+  "tried_at": "2026-12-19T15:12:27Z"
  },
  "q_online_roulette": {
   "error": null,
-  "ok_at": "2026-12-13T14:18:17Z",
+  "ok_at": "2026-12-19T15:08:44Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:18:10Z"
+  "tried_at": "2026-12-19T15:08:36Z"
  },
  "q_online_scratchcards": {
   "error": null,
-  "ok_at": "2026-12-13T14:24:29Z",
+  "ok_at": "2026-12-19T15:15:03Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:24:17Z"
+  "tried_at": "2026-12-19T15:14:56Z"
  },
  "q_poker_online_uk": {
   "error": null,
-  "ok_at": "2026-12-13T14:21:26Z",
+  "ok_at": "2026-12-19T15:12:00Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:21:12Z"
+  "tried_at": "2026-12-19T15:11:49Z"
  },
  "q_set_for_life_results": {
   "error": null,
-  "ok_at": "2026-12-13T14:26:17Z",
+  "ok_at": "2026-12-19T15:16:59Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:26:06Z"
+  "tried_at": "2026-12-19T15:16:44Z"
  },
  "q_slot_games": {
   "error": null,
-  "ok_at": "2026-12-13T14:18:59Z",
+  "ok_at": "2026-12-19T15:09:23Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:18:46Z"
+  "tried_at": "2026-12-19T15:09:15Z"
  },
  "q_slot_sites_uk": {
   "error": null,
-  "ok_at": "2026-12-13T14:19:38Z",
+  "ok_at": "2026-12-19T15:10:03Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:19:30Z"
+  "tried_at": "2026-12-19T15:09:52Z"
  },
  "q_texas_holdem_online": {
   "error": null,
-  "ok_at": "2026-12-13T14:22:31Z",
+  "ok_at": "2026-12-19T15:13:04Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:22:23Z"
+  "tried_at": "2026-12-19T15:12:54Z"
  },
  "q_thunderball_results": {
   "error": null,
-  "ok_at": "2026-12-13T14:25:53Z",
+  "ok_at": "2026-12-19T15:16:34Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:25:45Z"
+  "tried_at": "2026-12-19T15:16:25Z"
  },
  "related:/m/01mvp": {
   "error": null,
@@ -660,10 +660,10 @@
   "tried_at": "2026-12-17T10:08:59Z"
  },
  "related:/m/05p7kj": {
-  "error": "google: ValueError: no related queries returned",
-  "ok_at": "2026-12-16T13:40:26Z",
+  "error": null,
+  "ok_at": "2026-12-19T15:17:23Z",
   "source": "google",
-  "tried_at": "2026-12-19T12:02:52Z"
+  "tried_at": "2026-12-19T15:17:13Z"
  },
  "related:/m/077hz": {
   "error": null,
@@ -685,9 +685,9 @@
  },
  "topic_baccarat": {
   "error": null,
-  "ok_at": "2026-12-13T14:12:43Z",
+  "ok_at": "2026-12-19T15:01:40Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:12:31Z"
+  "tried_at": "2026-12-19T15:01:32Z"
  },
  "topic_big_bass_bonanza": {
   "error": null,
@@ -709,9 +709,9 @@
  },
  "topic_bingo": {
   "error": null,
-  "ok_at": "2026-12-13T14:14:12Z",
+  "ok_at": "2026-12-19T15:03:12Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:13:58Z"
+  "tried_at": "2026-12-19T15:02:57Z"
  },
  "topic_bingo_promotions": {
   "error": null,
@@ -721,9 +721,9 @@
  },
  "topic_blackjack": {
   "error": null,
-  "ok_at": "2026-12-13T14:12:24Z",
+  "ok_at": "2026-12-19T15:01:20Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:12:16Z"
+  "tried_at": "2026-12-19T15:01:09Z"
  },
  "topic_blueprint_gaming": {
   "error": null,
@@ -793,9 +793,9 @@
  },
  "topic_free_spins": {
   "error": null,
-  "ok_at": "2026-12-13T14:14:46Z",
+  "ok_at": "2026-12-19T15:03:53Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:14:35Z"
+  "tried_at": "2026-12-19T15:03:45Z"
  },
  "topic_gambling": {
   "error": null,
@@ -853,9 +853,9 @@
  },
  "topic_live_casino": {
   "error": null,
-  "ok_at": "2026-12-13T14:11:42Z",
+  "ok_at": "2026-12-19T15:00:38Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:11:28Z"
+  "tried_at": "2026-12-19T15:00:26Z"
  },
  "topic_live_game_shows": {
   "error": null,
@@ -883,9 +883,9 @@
  },
  "topic_megaways": {
   "error": null,
-  "ok_at": "2026-12-13T14:15:31Z",
+  "ok_at": "2026-12-19T15:04:35Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:15:19Z"
+  "tried_at": "2026-12-19T15:04:21Z"
  },
  "topic_monopoly_live": {
   "error": null,
@@ -895,9 +895,9 @@
  },
  "topic_national_lottery": {
   "error": null,
-  "ok_at": "2026-12-13T14:15:51Z",
+  "ok_at": "2026-12-19T15:04:56Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:15:42Z"
+  "tried_at": "2026-12-19T15:04:45Z"
  },
  "topic_netent": {
   "error": null,
@@ -913,21 +913,21 @@
  },
  "topic_online_bingo": {
   "error": null,
-  "ok_at": "2026-12-13T14:14:29Z",
+  "ok_at": "2026-12-19T15:03:32Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:14:21Z"
+  "tried_at": "2026-12-19T15:03:19Z"
  },
  "topic_online_casino": {
   "error": null,
-  "ok_at": "2026-12-13T14:11:18Z",
+  "ok_at": "2026-12-19T15:00:12Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:09:52Z"
+  "tried_at": "2026-12-19T15:00:02Z"
  },
  "topic_online_gambling": {
   "error": null,
-  "ok_at": "2026-12-13T14:15:08Z",
+  "ok_at": "2026-12-19T15:04:13Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:14:56Z"
+  "tried_at": "2026-12-19T15:04:05Z"
  },
  "topic_online_poker": {
   "error": null,
@@ -937,9 +937,9 @@
  },
  "topic_online_slots": {
   "error": null,
-  "ok_at": "2026-12-13T14:13:31Z",
+  "ok_at": "2026-12-19T15:02:25Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:13:21Z"
+  "tried_at": "2026-12-19T15:02:12Z"
  },
  "topic_playtech": {
   "error": null,
@@ -973,9 +973,9 @@
  },
  "topic_progressive_jackpot": {
   "error": null,
-  "ok_at": "2026-12-13T14:13:49Z",
+  "ok_at": "2026-12-19T15:02:47Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:13:38Z"
+  "tried_at": "2026-12-19T15:02:33Z"
  },
  "topic_rainbow_riches": {
   "error": null,
@@ -985,9 +985,9 @@
  },
  "topic_roulette": {
   "error": null,
-  "ok_at": "2026-12-13T14:12:07Z",
+  "ok_at": "2026-12-19T15:01:02Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:11:54Z"
+  "tried_at": "2026-12-19T15:00:50Z"
  },
  "topic_scratchcard": {
   "error": null,
@@ -997,9 +997,9 @@
  },
  "topic_slot_machine": {
   "error": null,
-  "ok_at": "2026-12-13T14:13:11Z",
+  "ok_at": "2026-12-19T15:02:06Z",
   "source": "google",
-  "tried_at": "2026-12-13T14:12:56Z"
+  "tried_at": "2026-12-19T15:01:53Z"
  },
  "topic_starburst_slot": {
   "error": null,
@@ -1212,10 +1212,10 @@
   "tried_at": "2026-12-19T11:17:37Z"
  },
  "yoy:crazy time casino": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-18T06:37:50Z",
+  "error": null,
+  "ok_at": "2026-12-19T14:59:52Z",
   "source": "google",
-  "tried_at": "2026-12-19T11:25:17Z"
+  "tried_at": "2026-12-19T14:59:43Z"
  },
  "yoy:euromillions jackpot": {
   "error": null,
@@ -1323,7 +1323,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-16T06:47:37Z",
   "source": "google",
-  "tried_at": "2026-12-19T11:24:53Z"
+  "tried_at": "2026-12-19T14:59:16Z"
  },
  "yoy:live blackjack": {
   "error": null,
@@ -1521,7 +1521,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-17T10:08:06Z",
   "source": "google",
-  "tried_at": "2026-12-19T11:23:17Z"
+  "tried_at": "2026-12-19T14:57:40Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
@@ -1533,7 +1533,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-16T07:23:04Z",
   "source": "google",
-  "tried_at": "2026-12-19T11:59:04Z"
+  "tried_at": "2026-12-19T15:05:03Z"
  },
  "yoy:thunderball results": {
   "error": null,
