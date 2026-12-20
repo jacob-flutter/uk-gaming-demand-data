@@ -1212,10 +1212,10 @@
   "tried_at": "2026-12-20T11:17:18Z"
  },
  "yoy:crazy time casino": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-19T14:59:52Z",
+  "error": null,
+  "ok_at": "2026-12-20T17:34:31Z",
   "source": "google",
-  "tried_at": "2026-12-20T15:29:25Z"
+  "tried_at": "2026-12-20T17:34:22Z"
  },
  "yoy:euromillions jackpot": {
   "error": null,
@@ -1239,7 +1239,7 @@
   "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
   "ok_at": "2026-12-19T11:24:44Z",
   "source": "google",
-  "tried_at": "2026-12-20T15:29:06Z"
+  "tried_at": "2026-12-20T17:34:00Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1521,7 +1521,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-17T10:08:06Z",
   "source": "google",
-  "tried_at": "2026-12-20T15:27:30Z"
+  "tried_at": "2026-12-20T17:32:12Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
