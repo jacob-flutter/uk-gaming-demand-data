@@ -1236,10 +1236,10 @@
   "tried_at": "2026-12-20T11:20:45Z"
  },
  "yoy:eye of horus slot": {
-  "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
+  "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-19T11:24:44Z",
   "source": "google",
-  "tried_at": "2026-12-20T17:34:00Z"
+  "tried_at": "2026-12-21T03:08:54Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1453,9 +1453,9 @@
  },
  "yoy:online scratchcards": {
   "error": null,
-  "ok_at": "2026-12-18T07:06:37Z",
+  "ok_at": "2026-12-21T03:09:27Z",
   "source": "google",
-  "tried_at": "2026-12-18T07:06:24Z"
+  "tried_at": "2026-12-21T03:09:14Z"
  },
  "yoy:online slots": {
   "error": null,
@@ -1521,7 +1521,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-17T10:08:06Z",
   "source": "google",
-  "tried_at": "2026-12-20T17:32:12Z"
+  "tried_at": "2026-12-21T03:07:17Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
