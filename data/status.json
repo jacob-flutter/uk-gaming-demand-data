@@ -132,10 +132,10 @@
   "tried_at": "2026-12-21T14:16:36Z"
  },
  "cmp:mtd:bingo promotions": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-20T11:50:07Z",
+  "error": null,
+  "ok_at": "2026-12-21T18:57:44Z",
   "source": "google",
-  "tried_at": "2026-12-21T14:18:38Z"
+  "tried_at": "2026-12-21T18:57:31Z"
  },
  "cmp:mtd:casino bonus": {
   "error": null,
@@ -354,10 +354,10 @@
   "tried_at": "2026-12-21T14:03:52Z"
  },
  "cmp:week:bingo promotions": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-20T11:37:18Z",
+  "error": null,
+  "ok_at": "2026-12-21T18:57:18Z",
   "source": "google",
-  "tried_at": "2026-12-21T14:06:11Z"
+  "tried_at": "2026-12-21T18:57:05Z"
  },
  "cmp:week:casino bonus": {
   "error": null,
@@ -1164,10 +1164,10 @@
   "tried_at": "2026-12-21T13:50:24Z"
  },
  "yoy:bingo promotions": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-20T11:17:51Z",
+  "error": null,
+  "ok_at": "2026-12-21T18:55:40Z",
   "source": "google",
-  "tried_at": "2026-12-21T13:46:39Z"
+  "tried_at": "2026-12-21T18:54:13Z"
  },
  "yoy:bingo sites": {
   "error": null,
@@ -1212,10 +1212,10 @@
   "tried_at": "2026-12-21T13:46:20Z"
  },
  "yoy:crazy time casino": {
-  "error": null,
+  "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-20T17:34:31Z",
   "source": "google",
-  "tried_at": "2026-12-20T17:34:22Z"
+  "tried_at": "2026-12-21T18:56:44Z"
  },
  "yoy:euromillions jackpot": {
   "error": null,
@@ -1236,10 +1236,10 @@
   "tried_at": "2026-12-21T13:49:41Z"
  },
  "yoy:eye of horus slot": {
-  "error": "google: IndexError: list index out of range",
+  "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
   "ok_at": "2026-12-19T11:24:44Z",
   "source": "google",
-  "tried_at": "2026-12-21T13:53:17Z"
+  "tried_at": "2026-12-21T18:56:05Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1323,7 +1323,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-20T11:24:40Z",
   "source": "google",
-  "tried_at": "2026-12-21T13:53:36Z"
+  "tried_at": "2026-12-21T18:56:28Z"
  },
  "yoy:live blackjack": {
   "error": null,
@@ -1518,10 +1518,10 @@
   "tried_at": "2026-12-19T11:56:18Z"
  },
  "yoy:starburst slot": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-17T10:08:06Z",
+  "error": null,
+  "ok_at": "2026-12-21T18:55:57Z",
   "source": "google",
-  "tried_at": "2026-12-21T13:51:52Z"
+  "tried_at": "2026-12-21T18:55:48Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
