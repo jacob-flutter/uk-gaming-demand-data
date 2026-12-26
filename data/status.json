@@ -133,9 +133,9 @@
  },
  "cmp:mtd:bingo promotions": {
   "error": null,
-  "ok_at": "2026-12-25T16:38:44Z",
+  "ok_at": "2026-12-26T15:44:24Z",
   "source": "google",
-  "tried_at": "2026-12-25T16:38:32Z"
+  "tried_at": "2026-12-26T15:44:11Z"
  },
  "cmp:mtd:casino bonus": {
   "error": null,
@@ -355,9 +355,9 @@
  },
  "cmp:week:bingo promotions": {
   "error": null,
-  "ok_at": "2026-12-25T16:38:20Z",
+  "ok_at": "2026-12-26T15:44:00Z",
   "source": "google",
-  "tried_at": "2026-12-25T16:38:07Z"
+  "tried_at": "2026-12-26T15:43:47Z"
  },
  "cmp:week:casino bonus": {
   "error": null,
@@ -469,9 +469,9 @@
  },
  "drivers:calendar": {
   "error": null,
-  "ok_at": "2026-12-25T19:08:19Z",
+  "ok_at": "2026-12-26T15:41:10Z",
   "source": "gov.uk + lottery.co.uk",
-  "tried_at": "2026-12-25T19:08:13Z"
+  "tried_at": "2026-12-26T15:41:04Z"
  },
  "q_best_online_casino_uk": {
   "error": null,
@@ -1165,9 +1165,9 @@
  },
  "yoy:bingo promotions": {
   "error": null,
-  "ok_at": "2026-12-25T16:36:22Z",
+  "ok_at": "2026-12-26T15:42:40Z",
   "source": "google",
-  "tried_at": "2026-12-25T16:34:53Z"
+  "tried_at": "2026-12-26T15:41:10Z"
  },
  "yoy:bingo sites": {
   "error": null,
@@ -1212,10 +1212,10 @@
   "tried_at": "2026-12-26T12:11:18Z"
  },
  "yoy:crazy time casino": {
-  "error": null,
+  "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-25T16:37:55Z",
   "source": "google",
-  "tried_at": "2026-12-25T16:37:46Z"
+  "tried_at": "2026-12-26T15:43:25Z"
  },
  "yoy:euromillions jackpot": {
   "error": null,
@@ -1236,10 +1236,10 @@
   "tried_at": "2026-12-26T12:14:17Z"
  },
  "yoy:eye of horus slot": {
-  "error": null,
+  "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-25T19:10:40Z",
   "source": "google",
-  "tried_at": "2026-12-25T19:10:33Z"
+  "tried_at": "2026-12-26T15:42:48Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1320,10 +1320,10 @@
   "tried_at": "2026-12-26T12:07:26Z"
  },
  "yoy:lightning roulette": {
-  "error": null,
+  "error": "google: ValueError: daily response failed sanity checks (empty or all zero)",
   "ok_at": "2026-12-25T19:11:03Z",
   "source": "google",
-  "tried_at": "2026-12-25T19:10:50Z"
+  "tried_at": "2026-12-26T15:43:07Z"
  },
  "yoy:live blackjack": {
   "error": null,
