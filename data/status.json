@@ -1215,7 +1215,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-26T18:04:29Z",
   "source": "google",
-  "tried_at": "2026-12-27T16:08:38Z"
+  "tried_at": "2026-12-27T18:30:17Z"
  },
  "yoy:euromillions jackpot": {
   "error": null,
@@ -1323,7 +1323,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-25T19:11:03Z",
   "source": "google",
-  "tried_at": "2026-12-27T16:08:18Z"
+  "tried_at": "2026-12-27T18:30:04Z"
  },
  "yoy:live blackjack": {
   "error": null,
@@ -1521,7 +1521,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-26T12:16:32Z",
   "source": "google",
-  "tried_at": "2026-12-27T16:07:57Z"
+  "tried_at": "2026-12-27T18:28:31Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
