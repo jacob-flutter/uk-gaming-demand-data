@@ -1323,7 +1323,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-25T19:11:03Z",
   "source": "google",
-  "tried_at": "2026-12-28T20:11:18Z"
+  "tried_at": "2026-12-28T23:10:35Z"
  },
  "yoy:live blackjack": {
   "error": null,
@@ -1389,7 +1389,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-27T12:21:42Z",
   "source": "google",
-  "tried_at": "2026-12-28T20:10:42Z"
+  "tried_at": "2026-12-28T23:08:32Z"
  },
  "yoy:new bingo sites": {
   "error": null,
@@ -1521,7 +1521,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-26T12:16:32Z",
   "source": "google",
-  "tried_at": "2026-12-28T20:11:03Z"
+  "tried_at": "2026-12-28T23:10:12Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
