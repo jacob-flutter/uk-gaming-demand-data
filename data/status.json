@@ -468,10 +468,10 @@
   "tried_at": "2026-12-30T13:49:43Z"
  },
  "drivers:calendar": {
-  "error": "RuntimeError: euromillions 2026: <urlopen error timed out>; lotto 2026: <urlopen error timed out>",
-  "ok_at": "2026-12-29T13:59:21Z",
+  "error": null,
+  "ok_at": "2026-12-30T17:01:56Z",
   "source": "gov.uk + lottery.co.uk",
-  "tried_at": "2026-12-30T13:16:42Z"
+  "tried_at": "2026-12-30T17:01:51Z"
  },
  "q_best_online_casino_uk": {
   "error": null,
@@ -1239,7 +1239,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-28T15:01:09Z",
   "source": "google",
-  "tried_at": "2026-12-30T13:36:22Z"
+  "tried_at": "2026-12-30T17:03:35Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1323,7 +1323,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-29T17:15:22Z",
   "source": "google",
-  "tried_at": "2026-12-30T13:36:42Z"
+  "tried_at": "2026-12-30T17:03:49Z"
  },
  "yoy:live blackjack": {
   "error": null,
@@ -1386,10 +1386,10 @@
   "tried_at": "2026-12-30T13:37:27Z"
  },
  "yoy:netent": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-29T17:14:03Z",
+  "error": null,
+  "ok_at": "2026-12-30T17:03:27Z",
   "source": "google",
-  "tried_at": "2026-12-30T13:33:22Z"
+  "tried_at": "2026-12-30T17:01:56Z"
  },
  "yoy:new bingo sites": {
   "error": null,
