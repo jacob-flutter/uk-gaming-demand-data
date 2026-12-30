@@ -1236,10 +1236,10 @@
   "tried_at": "2026-12-30T13:32:56Z"
  },
  "yoy:eye of horus slot": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-28T15:01:09Z",
+  "error": null,
+  "ok_at": "2026-12-30T20:03:37Z",
   "source": "google",
-  "tried_at": "2026-12-30T17:03:35Z"
+  "tried_at": "2026-12-30T20:02:10Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1320,10 +1320,10 @@
   "tried_at": "2026-12-30T13:24:30Z"
  },
  "yoy:lightning roulette": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-29T17:15:22Z",
+  "error": null,
+  "ok_at": "2026-12-30T20:03:59Z",
   "source": "google",
-  "tried_at": "2026-12-30T17:03:49Z"
+  "tried_at": "2026-12-30T20:03:49Z"
  },
  "yoy:live blackjack": {
   "error": null,
