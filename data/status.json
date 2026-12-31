@@ -357,7 +357,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-30T13:49:29Z",
   "source": "google",
-  "tried_at": "2026-12-31T17:22:26Z"
+  "tried_at": "2026-12-31T20:30:56Z"
  },
  "cmp:week:casino bonus": {
   "error": null,
@@ -663,7 +663,7 @@
   "error": "google: ValueError: no related queries returned",
   "ok_at": "2026-12-28T15:03:06Z",
   "source": "google",
-  "tried_at": "2026-12-31T17:39:58Z"
+  "tried_at": "2026-12-31T20:31:17Z"
  },
  "related:/m/077hz": {
   "error": null,
@@ -1158,10 +1158,10 @@
   "tried_at": "2026-12-31T13:57:48Z"
  },
  "yoy:big time gaming": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-30T13:33:55Z",
+  "error": null,
+  "ok_at": "2026-12-31T20:30:06Z",
   "source": "google",
-  "tried_at": "2026-12-31T17:21:09Z"
+  "tried_at": "2026-12-31T20:28:32Z"
  },
  "yoy:bingo promotions": {
   "error": null,
@@ -1239,7 +1239,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-30T20:03:37Z",
   "source": "google",
-  "tried_at": "2026-12-31T17:21:48Z"
+  "tried_at": "2026-12-31T20:30:37Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1521,7 +1521,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-30T13:35:16Z",
   "source": "google",
-  "tried_at": "2026-12-31T17:21:29Z"
+  "tried_at": "2026-12-31T20:30:17Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
