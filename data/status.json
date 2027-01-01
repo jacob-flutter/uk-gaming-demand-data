@@ -471,7 +471,7 @@
   "error": "RuntimeError: euromillions 2027: no draws found in the page; lotto 2027: no draws found in the page",
   "ok_at": "2026-12-31T13:39:03Z",
   "source": "gov.uk + lottery.co.uk",
-  "tried_at": "2027-01-01T13:55:56Z"
+  "tried_at": "2027-01-01T17:23:04Z"
  },
  "q_best_online_casino_uk": {
   "error": null,
@@ -663,7 +663,7 @@
   "error": "google: ValueError: no related queries returned",
   "ok_at": "2026-12-28T15:03:06Z",
   "source": "google",
-  "tried_at": "2027-01-01T14:45:03Z"
+  "tried_at": "2027-01-01T17:26:18Z"
  },
  "related:/m/077hz": {
   "error": null,
@@ -1158,10 +1158,10 @@
   "tried_at": "2027-01-01T14:13:50Z"
  },
  "yoy:big time gaming": {
-  "error": null,
+  "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-31T20:30:06Z",
   "source": "google",
-  "tried_at": "2026-12-31T20:28:32Z"
+  "tried_at": "2027-01-01T17:24:44Z"
  },
  "yoy:bingo promotions": {
   "error": null,
@@ -1239,7 +1239,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-30T20:03:37Z",
   "source": "google",
-  "tried_at": "2027-01-01T14:12:38Z"
+  "tried_at": "2027-01-01T17:25:30Z"
  },
  "yoy:fishin frenzy": {
   "error": null,
@@ -1323,7 +1323,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-31T17:22:12Z",
   "source": "google",
-  "tried_at": "2027-01-01T14:12:55Z"
+  "tried_at": "2027-01-01T17:25:53Z"
  },
  "yoy:live blackjack": {
   "error": null,
@@ -1386,10 +1386,10 @@
   "tried_at": "2027-01-01T14:13:28Z"
  },
  "yoy:netent": {
-  "error": "google: IndexError: list index out of range",
-  "ok_at": "2026-12-31T13:54:20Z",
+  "error": null,
+  "ok_at": "2027-01-01T17:24:35Z",
   "source": "google",
-  "tried_at": "2027-01-01T14:09:44Z"
+  "tried_at": "2027-01-01T17:23:10Z"
  },
  "yoy:new bingo sites": {
   "error": null,
@@ -1521,7 +1521,7 @@
   "error": "google: IndexError: list index out of range",
   "ok_at": "2026-12-30T13:35:16Z",
   "source": "google",
-  "tried_at": "2027-01-01T14:11:02Z"
+  "tried_at": "2027-01-01T17:25:07Z"
  },
  "yoy:sweet bonanza": {
   "error": null,
